@@ -21,7 +21,7 @@ Each folder inside `plugins/` is an independent Antigravity plugin. Copy the the
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/<your-username>/antigravity-themes.git
+git clone https://github.com/nailulll/antigravity-themes.git
 $target = "$env:USERPROFILE\.gemini\config\plugins"
 New-Item -ItemType Directory -Force -Path $target | Out-Null
 
@@ -33,7 +33,7 @@ Copy-Item -Recurse -Force ".\antigravity-themes\plugins\event-horizon" $target
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/<your-username>/antigravity-themes.git
+git clone https://github.com/nailulll/antigravity-themes.git
 mkdir -p ~/.gemini/config/plugins
 
 # Copy one theme or both:

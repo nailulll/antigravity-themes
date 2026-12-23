@@ -4,10 +4,10 @@ A community collection of custom UI theme plugins for **Google Antigravity** —
 
 ## Available Themes
 
-| Theme | Folder | Modes | Style |
-| --- | --- | --- | --- |
-| **Starbit Odyssey** | `plugins/starbit-odyssey` | Dark & Light | Retro pixel-art space with animated SVG wallpapers across Home, Chat, and reading-column star-chart rails |
-| **Event Horizon** | `plugins/event-horizon` | Dark & Light | Retro pixel-art black hole with animated accretion disks, gravitationally lensed SVG wallpapers, soft borders, and time-dilation chat rails |
+| Theme | Folder | Modes | Dark Preview | Light Preview |
+| --- | --- | --- | :---: | :---: |
+| **Starbit Odyssey**<br>Retro pixel-art space with animated SVG wallpapers across Home, Chat, and star-chart rails | `plugins/starbit-odyssey` | Dark & Light | <img src="previews/starbit-odyssey-dark.png" alt="Starbit Odyssey Dark" width="260" /> | <img src="previews/starbit-odyssey-light.png" alt="Starbit Odyssey Light" width="260" /> |
+| **Event Horizon**<br>Retro pixel-art black hole with animated accretion disks, gravitational lensing, soft borders, and time-dilation chat rails | `plugins/event-horizon` | Dark & Light | <img src="previews/event-horizon-dark.png" alt="Event Horizon Dark" width="260" /> | <img src="previews/event-horizon-light.png" alt="Event Horizon Light" width="260" /> |
 
 ## Installation
 
@@ -64,6 +64,11 @@ antigravity-themes/
 │       ├── plugin.json
 │       ├── themes/
 │       └── assets/
+├── previews/
+│   ├── starbit-odyssey-dark.png
+│   ├── starbit-odyssey-light.png
+│   ├── event-horizon-dark.png
+│   └── event-horizon-light.png
 ├── scripts/
 │   └── validate.py
 ├── .github/workflows/

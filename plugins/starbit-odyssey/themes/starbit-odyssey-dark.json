@@ -1,0 +1,62 @@
+{
+  "id": "starbit-odyssey-dark",
+  "label": "Starbit Odyssey",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0E1A",
+    "foreground": "#E4ECFF",
+    "primary": "#5CE1E6",
+    "primaryForeground": "#08111E",
+    "codeForeground": "#FFBE6E",
+    "sidebar": "#080A14",
+    "card": "#12172A",
+    "homeGlow": "#5CE1E638",
+    "border": "#8AA0D91A",
+    "cardBorder": "#78A8C91F",
+    "link": "#6ECBFF",
+    "success": "#5CF2A0",
+    "warning": "#FFD166",
+    "error": "#FF6B8A",
+    "sidebarStrong": "#05070E",
+    "cardStrong": "#0E1324",
+    "borderStrong": "#8AA0D938",
+    "cardBorderStrong": "#6AC2D63D"
+  },
+  "syntax": {
+    "comment": "#8492C4",
+    "punctuation": "#9FB0DE",
+    "property": "#70D6FF",
+    "deleted": "#FF6B8A",
+    "inserted": "#5CF2A0",
+    "tag": "#FF7EB6",
+    "constant": "#FFBE6E",
+    "number": "#FFD166",
+    "string": "#7AF5B2",
+    "attrName": "#96E0FF",
+    "builtin": "#64F4DC",
+    "operator": "#D3A4FF",
+    "variable": "#E4ECFF",
+    "attrValue": "#7AF5B2",
+    "keyword": "#C792EA",
+    "function": "#5CE1E6",
+    "className": "#FFD166",
+    "regex": "#FF9F80"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

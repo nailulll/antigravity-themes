@@ -11,17 +11,33 @@ A community collection of custom UI theme plugins for **Google Antigravity** —
 
 ## Installation
 
+### Quick Install with AI Agent
+
+Copy and paste this prompt into your AI coding agent (Antigravity, Claude Code, Codex, Cursor, etc.):
+
+```text
+Install the Antigravity themes from https://github.com/nailulll/antigravity-themes into my global plugins directory (~/.gemini/config/plugins/ on macOS/Linux, or %USERPROFILE%\.gemini\config\plugins\ on Windows). Copy only the theme folders inside plugins/ (do not nest extra folders).
+```
+
+To install a specific theme only, replace the last sentence with:
+
+```text
+Install only the "event-horizon" theme from https://github.com/nailulll/antigravity-themes into my global Antigravity plugins directory (~/.gemini/config/plugins/ or %USERPROFILE%\.gemini\config\plugins\).
+```
+
+### Manual Install
+
 Each folder inside `plugins/` is an independent Antigravity plugin. Copy the theme folder(s) you want into your global Antigravity plugins directory:
 
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\`
 - **macOS / Linux:** `~/.gemini/config/plugins/`
 
-### Clone and copy
+#### Clone and copy
 
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/<your-username>/antigravity-themes.git
+git clone https://github.com/nailulll/antigravity-themes.git
 $target = "$env:USERPROFILE\.gemini\config\plugins"
 New-Item -ItemType Directory -Force -Path $target | Out-Null
 
@@ -33,7 +49,7 @@ Copy-Item -Recurse -Force ".\antigravity-themes\plugins\event-horizon" $target
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/<your-username>/antigravity-themes.git
+git clone https://github.com/nailulll/antigravity-themes.git
 mkdir -p ~/.gemini/config/plugins
 
 # Copy one theme or both:

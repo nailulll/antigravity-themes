@@ -13,7 +13,7 @@ A community collection of custom UI theme plugins for **Google Antigravity** —
 
 ### Quick Install with AI Agent
 
-Copy and paste this prompt into your AI coding agent (Antigravity, Claude Code, Codex, Cursor, etc.):
+Copy and paste this prompt into your AI coding agent in Antigravity:
 
 ```text
 Install the Antigravity themes from https://github.com/nailulll/antigravity-themes into my global plugins directory (~/.gemini/config/plugins/ on macOS/Linux, or %USERPROFILE%\.gemini\config\plugins\ on Windows). Copy only the theme folders inside plugins/ (do not nest extra folders).

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <pattern id="crt-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#36E87F" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Outer geometric CRT bezel frame (~10% transparent margin baked in) -->
+  <rect x="13" y="18" width="102" height="92" rx="10" fill="#0F1712" stroke="#19613B" stroke-width="3"/>
+  <rect x="17" y="22" width="94" height="84" rx="7" fill="none" stroke="#36E87F" stroke-opacity="0.42" stroke-width="1.25"/>
+  <!-- Inner recessed CRT screen glass -->
+  <rect x="22" y="27" width="84" height="74" rx="4" fill="#0A0F0C" stroke="#36E87F" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="22" y="27" width="84" height="74" rx="4" fill="url(#crt-scan)"/>
+  <!-- Precision graticule corner brackets & zero-axis baseline -->
+  <path d="M27 37 V32 H32 M96 32 H101 V37 M27 91 V96 H32 M96 96 H101 V91" fill="none" stroke="#36E87F" stroke-opacity="0.45" stroke-width="1.25" stroke-linecap="square"/>
+  <line x1="26" y1="68" x2="102" y2="68" stroke="#36E87F" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="64" y1="33" x2="64" y2="95" stroke="#36E87F" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 3"/>
+  <!-- Clean single-line oscilloscope pulse waveform -->
+  <path d="M27 68 H39 L44 68 L49 44 L55 86 L61 52 L67 74 L73 62 L78 68 H101" fill="none" stroke="#36E87F" stroke-opacity="0.24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 68 H39 L44 68 L49 44 L55 86 L61 52 L67 74 L73 62 L78 68 H101" fill="none" stroke="#36E87F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Small rectangular terminal block cursor -->
+  <rect x="88" y="36" width="8" height="12" rx="1" fill="#FFB648"/>
+</svg>

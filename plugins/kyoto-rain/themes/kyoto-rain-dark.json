@@ -1,0 +1,62 @@
+{
+  "id": "kyoto-rain-dark",
+  "label": "Kyoto Rain Dark",
+  "mode": "dark",
+  "seeds": {
+    "background": "#11141D",
+    "foreground": "#EAE6DF",
+    "primary": "#F2A93B",
+    "primaryForeground": "#16130E",
+    "codeForeground": "#8CD4DB",
+    "sidebar": "#171B26",
+    "card": "#1C2130",
+    "homeGlow": "#F2A93B2E",
+    "border": "#D8DFEE1F",
+    "cardBorder": "#E8D4B426",
+    "link": "#E58CA9",
+    "success": "#82CCA4",
+    "warning": "#F2BC57",
+    "error": "#F0808C",
+    "sidebarStrong": "#141824",
+    "cardStrong": "#212738",
+    "borderStrong": "#D8DFEE42",
+    "cardBorderStrong": "#E8C9964A"
+  },
+  "syntax": {
+    "comment": "#8B97AD",
+    "punctuation": "#A9B4C7",
+    "property": "#8CD4DB",
+    "deleted": "#F0808C",
+    "inserted": "#88CFA8",
+    "tag": "#E58CA9",
+    "constant": "#F2A93B",
+    "number": "#F2BC6B",
+    "string": "#97D1A9",
+    "attrName": "#EBBB73",
+    "builtin": "#7ACBD9",
+    "operator": "#C8D2E3",
+    "variable": "#EAE6DF",
+    "attrValue": "#97D1A9",
+    "keyword": "#E58CA9",
+    "function": "#7AC9D8",
+    "className": "#F2C57C",
+    "regex": "#D6A6EB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .rail-rain-a {
+        animation: railRainA 3.8s linear infinite;
+      }
+      .rail-rain-b {
+        animation: railRainB 5.2s linear infinite;
+      }
+      .side-glow-a {
+        animation: sidePulseA 8.5s ease-in-out infinite;
+      }
+      .side-glow-b {
+        animation: sidePulseB 10.2s ease-in-out infinite;
+      }
+
+      @keyframes railRainA {
+        0% { transform: translate(0px, -150px); }
+        100% { transform: translate(-42px, 210px); }
+      }
+      @keyframes railRainB {
+        0% { transform: translate(0px, -120px); }
+        100% { transform: translate(-34px, 175px); }
+      }
+      @keyframes sidePulseA {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes sidePulseB {
+        0%, 100% { opacity: 0.96; }
+        50% { opacity: 0.72; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rail-rain-a, .rail-rain-b, .side-glow-a, .side-glow-b {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="chatDarkBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E111A"/>
+      <stop offset="22%" stop-color="#11141D"/>
+      <stop offset="100%" stop-color="#11141D"/>
+    </linearGradient>
+    <radialGradient id="topCalmGlow" cx="50%" cy="0%" r="46%">
+      <stop offset="0%" stop-color="#3E5075" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#222C42" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftLanternMist" cx="0%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#D97836" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightLanternMist" cx="100%" cy="68%" r="34%">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#E58CA9" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftRailMaskGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightRailMaskGrad" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="leftRailMask">
+      <rect x="0" y="0" width="240" height="1000" fill="url(#leftRailMaskGrad)"/>
+    </mask>
+    <mask id="rightRailMask">
+      <rect x="1360" y="0" width="240" height="1000" fill="url(#rightRailMaskGrad)"/>
+    </mask>
+  </defs>
+
+  <!-- Calm dark indigo reading canvas -->
+  <rect width="1600" height="1000" fill="url(#chatDarkBg)"/>
+  <rect width="1600" height="1000" fill="url(#topCalmGlow)"/>
+
+  <!-- Soft outer-rail lantern ambience -->
+  <rect class="side-glow-a" x="0" y="0" width="380" height="1000" fill="url(#leftLanternMist)"/>
+  <rect class="side-glow-b" x="1220" y="0" width="380" height="1000" fill="url(#rightLanternMist)"/>
+
+  <!-- Minimal top-corner Kyoto eave hints strictly on outer rails -->
+  <path d="M0 0 L195 0 Q125 36 44 58 L0 66 Z" fill="#0B0E16" opacity="0.85"/>
+  <path d="M1600 0 L1405 0 Q1475 36 1556 58 L1600 66 Z" fill="#0B0E16" opacity="0.85"/>
+
+  <!-- Left outer-rail gentle rain streaks (soft-feathered mask) -->
+  <g mask="url(#leftRailMask)">
+    <g class="rail-rain-a" stroke="#9AC2D6" stroke-width="1.05" stroke-linecap="round" opacity="0.20">
+      <line x1="48" y1="20" x2="26" y2="115"/>
+      <line x1="126" y1="95" x2="104" y2="190"/>
+      <line x1="184" y1="185" x2="162" y2="280"/>
+      <line x1="68" y1="310" x2="46" y2="405"/>
+      <line x1="152" y1="430" x2="130" y2="525"/>
+      <line x1="92" y1="580" x2="70" y2="675"/>
+      <line x1="178" y1="690" x2="156" y2="785"/>
+      <line x1="56" y1="815" x2="34" y2="910"/>
+    </g>
+    <g class="rail-rain-b" stroke="#E8C794" stroke-width="0.9" stroke-linecap="round" opacity="0.14">
+      <line x1="94" y1="150" x2="76" y2="230"/>
+      <line x1="36" y1="480" x2="18" y2="560"/>
+      <line x1="142" y1="740" x2="124" y2="820"/>
+    </g>
+  </g>
+
+  <!-- Right outer-rail gentle rain streaks (soft-feathered mask) -->
+  <g mask="url(#rightRailMask)">
+    <g class="rail-rain-a" stroke="#9AC2D6" stroke-width="1.05" stroke-linecap="round" opacity="0.20">
+      <line x1="1446" y1="45" x2="1424" y2="140"/>
+      <line x1="1532" y1="135" x2="1510" y2="230"/>
+      <line x1="1474" y1="295" x2="1452" y2="390"/>
+      <line x1="1558" y1="415" x2="1536" y2="510"/>
+      <line x1="1440" y1="560" x2="1418" y2="655"/>
+      <line x1="1522" y1="680" x2="1500" y2="775"/>
+      <line x1="1468" y1="810" x2="1446" y2="905"/>
+    </g>
+    <g class="rail-rain-b" stroke="#E8C794" stroke-width="0.9" stroke-linecap="round" opacity="0.14">
+      <line x1="1504" y1="210" x2="1486" y2="290"/>
+      <line x1="1456" y1="465" x2="1438" y2="545"/>
+      <line x1="1548" y1="735" x2="1530" y2="815"/>
+    </g>
+  </g>
+</svg>

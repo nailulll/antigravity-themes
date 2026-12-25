@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .rail-mist-rain {
+        animation: railMistRain 4.8s linear infinite;
+      }
+      .rail-mist-drift {
+        animation: railMistDrift 26s ease-in-out infinite alternate;
+      }
+
+      @keyframes railMistRain {
+        0% { transform: translate(0px, -135px); }
+        100% { transform: translate(-36px, 185px); }
+      }
+      @keyframes railMistDrift {
+        0% { transform: translateY(-14px); opacity: 0.72; }
+        100% { transform: translateY(14px); opacity: 0.96; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rail-mist-rain, .rail-mist-drift {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="chatWashiBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="20%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#F6F3EC"/>
+    </linearGradient>
+    <radialGradient id="topWashiGlow" cx="50%" cy="0%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#F2ECE0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftMistWash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE1E5" stop-opacity="0.34"/>
+      <stop offset="62%" stop-color="#EAE5DA" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMistWash" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#DCE1E5" stop-opacity="0.34"/>
+      <stop offset="62%" stop-color="#EAE5DA" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vermilionWhisper" cx="0%" cy="24%" r="36%">
+      <stop offset="0%" stop-color="#C44530" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigoWhisper" cx="100%" cy="72%" r="36%">
+      <stop offset="0%" stop-color="#36527A" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftLightMaskGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightLightMaskGrad" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="leftLightRailMask">
+      <rect x="0" y="0" width="240" height="1000" fill="url(#leftLightMaskGrad)"/>
+    </mask>
+    <mask id="rightLightRailMask">
+      <rect x="1360" y="0" width="240" height="1000" fill="url(#rightLightMaskGrad)"/>
+    </mask>
+  </defs>
+
+  <!-- Calm warm washi reading canvas -->
+  <rect width="1600" height="1000" fill="url(#chatWashiBg)"/>
+  <rect width="1600" height="1000" fill="url(#topWashiGlow)"/>
+
+  <!-- Ultra-subtle paper fiber lines (barely perceptible) -->
+  <g stroke="#D9D1C1" stroke-width="0.8" opacity="0.16">
+    <line x1="0" y1="180" x2="1600" y2="180"/>
+    <line x1="0" y1="510" x2="1600" y2="510"/>
+    <line x1="0" y1="840" x2="1600" y2="840"/>
+  </g>
+
+  <!-- Outer side-rail morning mist washes -->
+  <g class="rail-mist-drift">
+    <rect x="0" y="0" width="260" height="1000" fill="url(#leftMistWash)"/>
+    <rect x="1340" y="0" width="260" height="1000" fill="url(#rightMistWash)"/>
+    <rect x="0" y="0" width="320" height="600" fill="url(#vermilionWhisper)"/>
+    <rect x="1280" y="400" width="320" height="600" fill="url(#indigoWhisper)"/>
+  </g>
+
+  <!-- Delicate top-corner wooden eave strokes strictly on outer rails -->
+  <path d="M0 0 L185 0 Q116 32 40 52 L0 60 Z" fill="#8A8275" opacity="0.16"/>
+  <path d="M1600 0 L1415 0 Q1484 32 1560 52 L1600 60 Z" fill="#8A8275" opacity="0.16"/>
+
+  <!-- Left outer-rail faint morning rain mist (soft-feathered mask) -->
+  <g mask="url(#leftLightRailMask)">
+    <g class="rail-mist-rain" stroke="#6E8296" stroke-width="0.95" stroke-linecap="round" opacity="0.14">
+      <line x1="54" y1="35" x2="36" y2="120"/>
+      <line x1="132" y1="125" x2="114" y2="210"/>
+      <line x1="78" y1="305" x2="60" y2="390"/>
+      <line x1="166" y1="435" x2="148" y2="520"/>
+      <line x1="96" y1="600" x2="78" y2="685"/>
+      <line x1="154" y1="765" x2="136" y2="850"/>
+    </g>
+  </g>
+
+  <!-- Right outer-rail faint morning rain mist (soft-feathered mask) -->
+  <g mask="url(#rightLightRailMask)">
+    <g class="rail-mist-rain" stroke="#6E8296" stroke-width="0.95" stroke-linecap="round" opacity="0.14">
+      <line x1="1450" y1="55" x2="1432" y2="140"/>
+      <line x1="1534" y1="165" x2="1516" y2="250"/>
+      <line x1="1474" y1="335" x2="1456" y2="420"/>
+      <line x1="1548" y1="490" x2="1530" y2="575"/>
+      <line x1="1444" y1="650" x2="1426" y2="735"/>
+      <line x1="1526" y1="805" x2="1508" y2="890"/>
+    </g>
+  </g>
+</svg>

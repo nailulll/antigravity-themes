@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style><![CDATA[
+      @keyframes crackPulseA {
+        0%, 100% { opacity: 0.34; }
+        50% { opacity: 0.72; }
+      }
+      @keyframes crackPulseB {
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.62; }
+      }
+      @keyframes sparkRiseA {
+        0% { transform: translateY(38px); opacity: 0; }
+        20% { opacity: 0.85; }
+        82% { opacity: 0.48; }
+        100% { transform: translateY(-76px); opacity: 0; }
+      }
+      @keyframes sparkRiseB {
+        0% { transform: translateY(44px); opacity: 0; }
+        22% { opacity: 0.78; }
+        78% { opacity: 0.42; }
+        100% { transform: translateY(-82px); opacity: 0; }
+      }
+      .crack-a { animation: crackPulseA 7.2s ease-in-out infinite; }
+      .crack-b { animation: crackPulseB 9.4s ease-in-out -3.8s infinite; }
+      .spark-a { animation: sparkRiseA 12.5s linear infinite; }
+      .spark-b { animation: sparkRiseB 15.5s linear -5.2s infinite; }
+      .spark-c { animation: sparkRiseA 18s linear -9.5s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .crack-a, .crack-b, .spark-a, .spark-b, .spark-c {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+
+    <radialGradient id="leftAura" cx="0%" cy="46%" r="100%">
+      <stop offset="0%" stop-color="#1CE08E" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#143225" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090C0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="rightAura" cx="100%" cy="54%" r="100%">
+      <stop offset="0%" stop-color="#D99B43" stop-opacity="0.12"/>
+      <stop offset="45%" stop-color="#1CE08E" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#090C0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="maskLeftH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="maskRightH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="maskV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="leftRailMask">
+      <rect x="0" y="0" width="230" height="1000" fill="url(#maskLeftH)"/>
+    </mask>
+    <mask id="rightRailMask">
+      <rect x="1370" y="0" width="230" height="1000" fill="url(#maskRightH)"/>
+    </mask>
+    <mask id="vertFadeMask">
+      <rect x="0" y="0" width="1600" height="1000" fill="url(#maskV)"/>
+    </mask>
+  </defs>
+
+  <!-- Clean matte obsidian center canvas -->
+  <rect width="1600" height="1000" fill="#090C0B"/>
+
+  <!-- Soft outer-rail ambient energy glows (center reading column stays completely matte) -->
+  <ellipse cx="40" cy="460" rx="220" ry="430" fill="url(#leftAura)"/>
+  <ellipse cx="1560" cy="540" rx="220" ry="430" fill="url(#rightAura)"/>
+
+  <g mask="url(#vertFadeMask)">
+    <!-- Left outer side rail: dimensional crack filaments & rising emerald/bronze sparks -->
+    <g mask="url(#leftRailMask)">
+      <g class="crack-a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M52,96 L64,186 L46,274 L74,368 L58,472 L82,566 L60,674 L78,786 L62,892"
+              stroke="#1CE08E" stroke-width="1.35"/>
+        <path d="M46,274 L98,312 L134,300" stroke="#1CE08E" stroke-width="0.9" opacity="0.72"/>
+        <path d="M58,472 L114,504 L148,536" stroke="#D99B43" stroke-width="0.95" opacity="0.7"/>
+        <path d="M60,674 L106,646 L138,656" stroke="#1CE08E" stroke-width="0.85" opacity="0.65"/>
+      </g>
+      <g class="crack-b" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M126,154 L112,248 L138,342 L116,448 L132,548 L108,652 L124,756"
+              stroke="#8FA39B" stroke-width="0.85" opacity="0.5"/>
+        <path d="M116,448 L82,422" stroke="#D99B43" stroke-width="0.8" opacity="0.65"/>
+      </g>
+      <g class="spark-a">
+        <circle cx="66" cy="340" r="1.6" fill="#1CE08E"/>
+        <circle cx="118" cy="540" r="1.4" fill="#E8B05C"/>
+        <circle cx="72" cy="760" r="1.5" fill="#7CEBC0"/>
+      </g>
+      <g class="spark-b">
+        <circle cx="96" cy="240" r="1.3" fill="#E8B05C"/>
+        <circle cx="54" cy="590" r="1.5" fill="#1CE08E"/>
+        <circle cx="132" cy="710" r="1.2" fill="#E4E6E1"/>
+      </g>
+      <g class="spark-c">
+        <circle cx="42" cy="430" r="1.3" fill="#1CE08E"/>
+        <circle cx="88" cy="830" r="1.4" fill="#D99B43"/>
+      </g>
+    </g>
+
+    <!-- Right outer side rail: dimensional crack filaments & rising emerald/bronze sparks -->
+    <g mask="url(#rightRailMask)">
+      <g class="crack-b" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1544,108 L1528,202 L1550,294 L1518,392 L1536,496 L1510,592 L1534,698 L1514,804 L1530,894"
+              stroke="#1CE08E" stroke-width="1.35"/>
+        <path d="M1550,294 L1496,332 L1462,320" stroke="#D99B43" stroke-width="0.95" opacity="0.74"/>
+        <path d="M1536,496 L1484,528 L1450,558" stroke="#1CE08E" stroke-width="0.9" opacity="0.68"/>
+        <path d="M1534,698 L1488,672 L1458,684" stroke="#D99B43" stroke-width="0.9" opacity="0.68"/>
+      </g>
+      <g class="crack-a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1474,174 L1488,270 L1462,366 L1484,468 L1466,574 L1490,678 L1472,782"
+              stroke="#8FA39B" stroke-width="0.85" opacity="0.48"/>
+        <path d="M1484,468 L1518,442" stroke="#1CE08E" stroke-width="0.8" opacity="0.62"/>
+      </g>
+      <g class="spark-b">
+        <circle cx="1526" cy="310" r="1.6" fill="#E8B05C"/>
+        <circle cx="1478" cy="520" r="1.5" fill="#1CE08E"/>
+        <circle cx="1532" cy="740" r="1.5" fill="#E8B05C"/>
+      </g>
+      <g class="spark-a">
+        <circle cx="1498" cy="220" r="1.3" fill="#1CE08E"/>
+        <circle cx="1546" cy="580" r="1.4" fill="#7CEBC0"/>
+        <circle cx="1468" cy="690" r="1.2" fill="#E4E6E1"/>
+      </g>
+      <g class="spark-c">
+        <circle cx="1552" cy="420" r="1.3" fill="#D99B43"/>
+        <circle cx="1508" cy="835" r="1.4" fill="#1CE08E"/>
+      </g>
+    </g>
+  </g>
+</svg>

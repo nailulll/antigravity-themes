@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style><![CDATA[
+      @keyframes colTickGlide {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(310px); }
+      }
+      @keyframes colTickGlideAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-290px); }
+      }
+      .col-tick-a {
+        animation: colTickGlide 34s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      }
+      .col-tick-b {
+        animation: colTickGlideAlt 38s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .col-tick-a, .col-tick-b {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+
+    <!-- Feathered vertical fade so margin markings dissolve cleanly at top/bottom with zero hard bar -->
+    <linearGradient id="colVertFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="86%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="colMask">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#colVertFade)"/>
+    </mask>
+  </defs>
+
+  <!-- Center reading column (x=64..1136) stays 100% pure, flat, and untouched -->
+  <g mask="url(#colMask)">
+    <!-- Left monograph outer margin ruler ticks & crosshairs (x=22..48) -->
+    <g stroke="#F4F4F5" stroke-width="0.9" stroke-opacity="0.14">
+      <line x1="28" y1="180" x2="40" y2="180"/>
+      <line x1="33" y1="240" x2="40" y2="240"/>
+      <line x1="28" y1="300" x2="40" y2="300"/>
+      <line x1="33" y1="360" x2="40" y2="360"/>
+      <line x1="28" y1="420" x2="40" y2="420"/>
+      <line x1="33" y1="480" x2="40" y2="480"/>
+      <line x1="28" y1="540" x2="40" y2="540"/>
+      <line x1="33" y1="600" x2="40" y2="600"/>
+      <line x1="28" y1="660" x2="40" y2="660"/>
+      <line x1="33" y1="720" x2="40" y2="720"/>
+      <line x1="28" y1="780" x2="40" y2="780"/>
+    </g>
+    <g stroke="#F4F4F5" stroke-width="0.9" stroke-opacity="0.2">
+      <path d="M24,300 H32 M28,294 V306"/>
+      <path d="M24,660 H32 M28,654 V666"/>
+    </g>
+    <g class="col-tick-a">
+      <line x1="24" y1="270" x2="44" y2="270" stroke="#F25C43" stroke-width="1.3" stroke-opacity="0.65"/>
+    </g>
+
+    <!-- Right monograph outer margin ruler ticks & crosshairs (x=1152..1178) -->
+    <g stroke="#F4F4F5" stroke-width="0.9" stroke-opacity="0.14">
+      <line x1="1160" y1="180" x2="1172" y2="180"/>
+      <line x1="1160" y1="240" x2="1167" y2="240"/>
+      <line x1="1160" y1="300" x2="1172" y2="300"/>
+      <line x1="1160" y1="360" x2="1167" y2="360"/>
+      <line x1="1160" y1="420" x2="1172" y2="420"/>
+      <line x1="1160" y1="480" x2="1167" y2="480"/>
+      <line x1="1160" y1="540" x2="1172" y2="540"/>
+      <line x1="1160" y1="600" x2="1167" y2="600"/>
+      <line x1="1160" y1="660" x2="1172" y2="660"/>
+      <line x1="1160" y1="720" x2="1167" y2="720"/>
+      <line x1="1160" y1="780" x2="1172" y2="780"/>
+    </g>
+    <g stroke="#F4F4F5" stroke-width="0.9" stroke-opacity="0.2">
+      <path d="M1168,300 H1176 M1172,294 V306"/>
+      <path d="M1168,660 H1176 M1172,654 V666"/>
+    </g>
+    <g class="col-tick-b">
+      <line x1="1156" y1="690" x2="1176" y2="690" stroke="#F25C43" stroke-width="1.2" stroke-opacity="0.54"/>
+    </g>
+  </g>
+</svg>

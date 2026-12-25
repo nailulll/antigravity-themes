@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes twinkleLight {
+      0%, 100% { opacity: 0.16; }
+      50% { opacity: 0.62; }
+    }
+    @keyframes sunAuraLight {
+      0%, 100% { opacity: 0.48; }
+      50% { opacity: 0.72; }
+    }
+    @keyframes gridScrollLight {
+      0%   { transform: translateY(0px);     opacity: 0; }
+      10%  { transform: translateY(3.4px);   opacity: 0.22; }
+      20%  { transform: translateY(7.6px);   opacity: 0.36; }
+      30%  { transform: translateY(12.7px);  opacity: 0.48; }
+      40%  { transform: translateY(19.4px);  opacity: 0.60; }
+      50%  { transform: translateY(28.2px);  opacity: 0.72; }
+      60%  { transform: translateY(40.4px);  opacity: 0.82; }
+      70%  { transform: translateY(58.6px);  opacity: 0.90; }
+      80%  { transform: translateY(88.6px);  opacity: 0.92; }
+      90%  { transform: translateY(146.8px); opacity: 0.78; }
+      95%  { transform: translateY(203.1px); opacity: 0.46; }
+      100% { transform: translateY(310px);   opacity: 0; }
+    }
+    .st-a { animation: twinkleLight 5.8s ease-in-out infinite; }
+    .st-b { animation: twinkleLight 7.4s ease-in-out infinite -2.8s; }
+    .aura { animation: sunAuraLight 8.2s ease-in-out infinite; }
+    .gh {
+      animation: gridScrollLight 13s linear infinite;
+      will-change: transform, opacity;
+    }
+    .h0  { animation-delay: 0s; }
+    .h1  { animation-delay: -1.083s; }
+    .h2  { animation-delay: -2.167s; }
+    .h3  { animation-delay: -3.25s; }
+    .h4  { animation-delay: -4.333s; }
+    .h5  { animation-delay: -5.417s; }
+    .h6  { animation-delay: -6.5s; }
+    .h7  { animation-delay: -7.583s; }
+    .h8  { animation-delay: -8.667s; }
+    .h9  { animation-delay: -9.75s; }
+    .h10 { animation-delay: -10.833s; }
+    .h11 { animation-delay: -11.917s; }
+    @media (prefers-reduced-motion: reduce) {
+      .st-a, .st-b, .aura, .gh {
+        animation-play-state: paused !important;
+      }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="skyLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2E7F8"/>
+      <stop offset="38%" stop-color="#F8EEF8"/>
+      <stop offset="72%" stop-color="#FCECEB"/>
+      <stop offset="92%" stop-color="#FDE1D9"/>
+      <stop offset="100%" stop-color="#FAD4D8"/>
+    </linearGradient>
+
+    <radialGradient id="sunHaloLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9E80" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#F06A9B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FAF4FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sunBodyLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE28A"/>
+      <stop offset="32%" stop-color="#FFB36B"/>
+      <stop offset="68%" stop-color="#F26B8A"/>
+      <stop offset="100%" stop-color="#C93474"/>
+    </linearGradient>
+
+    <linearGradient id="groundLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2E2F1"/>
+      <stop offset="35%" stop-color="#F7ECF7"/>
+      <stop offset="100%" stop-color="#FAF4FA"/>
+    </linearGradient>
+
+    <linearGradient id="horizonBeamLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C7489" stop-opacity="0.22"/>
+      <stop offset="30%" stop-color="#C4256E" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#E87A5D" stop-opacity="0.68"/>
+      <stop offset="70%" stop-color="#C4256E" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#0C7489" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="rayTealLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C7489" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#0C7489" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7B4E9A" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <linearGradient id="rayVioletLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A4C9E" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#8B58A8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8B58A8" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="horizLineLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B4E9A" stop-opacity="0.22"/>
+      <stop offset="28%" stop-color="#0C7489" stop-opacity="0.44"/>
+      <stop offset="50%" stop-color="#C4256E" stop-opacity="0.42"/>
+      <stop offset="72%" stop-color="#0C7489" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#7B4E9A" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <clipPath id="aboveHorizonL">
+      <rect x="0" y="0" width="1600" height="590"/>
+    </clipPath>
+
+    <clipPath id="belowHorizonL">
+      <rect x="0" y="590" width="1600" height="310"/>
+    </clipPath>
+
+    <mask id="sunSlicesLight">
+      <rect x="0" y="0" width="1600" height="590" fill="#FFFFFF"/>
+      <rect x="600" y="458" width="400" height="4" fill="#000000"/>
+      <rect x="600" y="481" width="400" height="6" fill="#000000"/>
+      <rect x="600" y="505" width="400" height="8.5" fill="#000000"/>
+      <rect x="600" y="531" width="400" height="11" fill="#000000"/>
+      <rect x="600" y="559" width="400" height="13.5" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Pastel sunrise sky -->
+  <rect x="0" y="0" width="1600" height="590" fill="url(#skyLight)"/>
+
+  <!-- Subtle morning geometric pinpoint stars -->
+  <g class="st-a">
+    <circle cx="164" cy="88" r="1.2" fill="#8C5BA6"/>
+    <circle cx="422" cy="72" r="1.1" fill="#0C7489"/>
+    <circle cx="648" cy="112" r="1.0" fill="#C4256E"/>
+    <circle cx="1012" cy="94" r="1.2" fill="#8C5BA6"/>
+    <circle cx="1316" cy="78" r="1.1" fill="#0C7489"/>
+    <circle cx="1484" cy="148" r="1.0" fill="#C4256E"/>
+  </g>
+  <g class="st-b">
+    <circle cx="286" cy="162" r="1.0" fill="#0C7489"/>
+    <circle cx="534" cy="146" r="1.1" fill="#8C5BA6"/>
+    <circle cx="1142" cy="168" r="1.0" fill="#C4256E"/>
+    <circle cx="1414" cy="212" r="1.1" fill="#8C5BA6"/>
+    <polygon points="422,68 424,72 422,76 420,72" fill="#0C7489" opacity="0.55"/>
+    <polygon points="1142,164 1144,168 1142,172 1140,168" fill="#C4256E" opacity="0.5"/>
+  </g>
+
+  <!-- Sliced coral-to-gold geometric sun and angular wireframe ridge -->
+  <g clip-path="url(#aboveHorizonL)">
+    <ellipse cx="800" cy="485" rx="420" ry="250" fill="url(#sunHaloLight)" class="aura"/>
+    <circle cx="800" cy="445" r="164" fill="url(#sunBodyLight)" mask="url(#sunSlicesLight)"/>
+
+    <!-- Hairline angular mountain ridge (Left flank) -->
+    <g stroke-linejoin="miter">
+      <polygon points="-20,590 120,446 250,590" fill="#F0E2F2" stroke="#0C7489" stroke-opacity="0.38" stroke-width="1.15"/>
+      <polygon points="120,446 205,512 250,590" fill="#E6D3EB" stroke="#0C7489" stroke-opacity="0.22" stroke-width="0.9"/>
+      <polygon points="190,590 340,418 492,590" fill="#F4E6F4" stroke="#C4256E" stroke-opacity="0.42" stroke-width="1.2"/>
+      <polygon points="340,418 416,526 492,590" fill="#EBD8EE" stroke="#C4256E" stroke-opacity="0.24" stroke-width="0.9"/>
+      <polygon points="435,590 548,494 646,590" fill="#F3E5F3" stroke="#8C5BA6" stroke-opacity="0.38" stroke-width="1.1"/>
+      <line x1="340" y1="418" x2="312" y2="590" stroke="#0C7489" stroke-opacity="0.2" stroke-width="0.9"/>
+      <line x1="548" y1="494" x2="532" y2="590" stroke="#0C7489" stroke-opacity="0.2" stroke-width="0.9"/>
+
+      <!-- Hairline angular mountain ridge (Right flank) -->
+      <polygon points="954,590 1052,498 1165,590" fill="#F3E5F3" stroke="#8C5BA6" stroke-opacity="0.38" stroke-width="1.1"/>
+      <polygon points="1108,590 1264,414 1412,590" fill="#F4E6F4" stroke="#C4256E" stroke-opacity="0.42" stroke-width="1.2"/>
+      <polygon points="1264,414 1188,524 1108,590" fill="#EBD8EE" stroke="#C4256E" stroke-opacity="0.24" stroke-width="0.9"/>
+      <polygon points="1348,590 1482,448 1620,590" fill="#F0E2F2" stroke="#0C7489" stroke-opacity="0.38" stroke-width="1.15"/>
+      <polygon points="1482,448 1396,516 1348,590" fill="#E6D3EB" stroke="#0C7489" stroke-opacity="0.22" stroke-width="0.9"/>
+      <line x1="1264" y1="414" x2="1294" y2="590" stroke="#0C7489" stroke-opacity="0.2" stroke-width="0.9"/>
+      <line x1="1052" y1="498" x2="1068" y2="590" stroke="#0C7489" stroke-opacity="0.2" stroke-width="0.9"/>
+    </g>
+  </g>
+
+  <!-- Lower third: understated pastel-teal/violet perspective grid -->
+  <g clip-path="url(#belowHorizonL)">
+    <rect x="0" y="590" width="1600" height="310" fill="url(#groundLight)"/>
+
+    <!-- Soft sunrise sheen on horizon -->
+    <ellipse cx="800" cy="594" rx="250" ry="30" fill="#F26B8A" opacity="0.14"/>
+
+    <!-- Radiating longitudinal perspective rays -->
+    <g stroke="url(#rayTealLight)" stroke-width="1.15">
+      <line x1="800" y1="590" x2="800" y2="900"/>
+      <line x1="800" y1="590" x2="620" y2="900"/>
+      <line x1="800" y1="590" x2="980" y2="900"/>
+      <line x1="800" y1="590" x2="440" y2="900"/>
+      <line x1="800" y1="590" x2="1160" y2="900"/>
+      <line x1="800" y1="590" x2="260" y2="900"/>
+      <line x1="800" y1="590" x2="1340" y2="900"/>
+      <line x1="800" y1="590" x2="80" y2="900"/>
+      <line x1="800" y1="590" x2="1520" y2="900"/>
+      <line x1="800" y1="590" x2="-120" y2="900"/>
+      <line x1="800" y1="590" x2="1720" y2="900"/>
+      <line x1="800" y1="590" x2="-360" y2="900"/>
+      <line x1="800" y1="590" x2="1960" y2="900"/>
+      <line x1="800" y1="590" x2="-660" y2="900"/>
+      <line x1="800" y1="590" x2="2260" y2="900"/>
+    </g>
+
+    <g stroke="url(#rayVioletLight)" stroke-width="1.1">
+      <line x1="800" y1="590" x2="710" y2="900"/>
+      <line x1="800" y1="590" x2="890" y2="900"/>
+      <line x1="800" y1="590" x2="530" y2="900"/>
+      <line x1="800" y1="590" x2="1070" y2="900"/>
+      <line x1="800" y1="590" x2="350" y2="900"/>
+      <line x1="800" y1="590" x2="1250" y2="900"/>
+    </g>
+
+    <!-- Infinite forward-scrolling horizontal grid lines -->
+    <g stroke="url(#horizLineLight)" stroke-width="1.25">
+      <line class="gh h0"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h1"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h2"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h3"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h4"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h5"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h6"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h7"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h8"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h9"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h10" x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h11" x1="0" y1="590" x2="1600" y2="590"/>
+    </g>
+  </g>
+
+  <!-- Refined horizon seam -->
+  <line x1="0" y1="590" x2="1600" y2="590" stroke="url(#horizonBeamLight)" stroke-width="1.6"/>
+</svg>

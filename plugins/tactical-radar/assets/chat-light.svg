@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style><![CDATA[
+      @keyframes pingRailA {
+        0%, 100% { opacity: 0.12; }
+        12% { opacity: 0.72; }
+        38% { opacity: 0.2; }
+      }
+      @keyframes pingRailB {
+        0%, 100% { opacity: 0.1; }
+        14% { opacity: 0.68; }
+        42% { opacity: 0.18; }
+      }
+      @keyframes scanTickA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(300px); }
+      }
+      @keyframes scanTickB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-280px); }
+      }
+      .ping-a { animation: pingRailA 12s ease-in-out infinite; }
+      .ping-b { animation: pingRailB 12s ease-in-out -6s infinite; }
+      .scan-a { animation: scanTickA 24s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+      .scan-b { animation: scanTickB 28s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .ping-a, .ping-b, .scan-a, .scan-b {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+
+    <linearGradient id="maskV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="maskLeftH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="maskRightH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <mask id="vertFade">
+      <rect x="0" y="0" width="1600" height="1000" fill="url(#maskV)"/>
+    </mask>
+    <mask id="leftRail">
+      <rect x="0" y="0" width="220" height="1000" fill="url(#maskLeftH)"/>
+    </mask>
+    <mask id="rightRail">
+      <rect x="1380" y="0" width="220" height="1000" fill="url(#maskRightH)"/>
+    </mask>
+  </defs>
+
+  <!-- Completely matte technical map-paper center canvas -->
+  <rect width="1600" height="1000" fill="#F1F4F2"/>
+
+  <g mask="url(#vertFade)">
+    <!-- Left outer telemetry rail -->
+    <g mask="url(#leftRail)" fill="none">
+      <circle cx="-160" cy="500" r="290" stroke="#1E3F66" stroke-width="1" stroke-opacity="0.11"/>
+      <circle cx="-160" cy="500" r="350" stroke="#1E3F66" stroke-width="1" stroke-opacity="0.08" stroke-dasharray="4 7"/>
+
+      <line x1="56" y1="100" x2="56" y2="900" stroke="#1E3F66" stroke-width="1" stroke-opacity="0.12"/>
+      <g stroke="#1E3F66" stroke-width="1" stroke-opacity="0.18">
+        <line x1="56" y1="140" x2="72" y2="140"/>
+        <line x1="56" y1="200" x2="64" y2="200"/>
+        <line x1="56" y1="260" x2="68" y2="260"/>
+        <line x1="56" y1="320" x2="64" y2="320"/>
+        <line x1="56" y1="380" x2="72" y2="380"/>
+        <line x1="56" y1="440" x2="64" y2="440"/>
+        <line x1="56" y1="500" x2="74" y2="500"/>
+        <line x1="56" y1="560" x2="64" y2="560"/>
+        <line x1="56" y1="620" x2="72" y2="620"/>
+        <line x1="56" y1="680" x2="64" y2="680"/>
+        <line x1="56" y1="740" x2="68" y2="740"/>
+        <line x1="56" y1="800" x2="64" y2="800"/>
+        <line x1="56" y1="860" x2="72" y2="860"/>
+      </g>
+
+      <g stroke="#1E3F66" stroke-width="1" stroke-opacity="0.22">
+        <path d="M112,260 H120 M116,256 V264"/>
+        <path d="M112,500 H120 M116,496 V504"/>
+        <path d="M112,740 H120 M116,736 V744"/>
+      </g>
+
+      <g class="scan-a">
+        <line x1="48" y1="290" x2="76" y2="290" stroke="#C2410C" stroke-width="1.3" stroke-opacity="0.64"/>
+        <circle cx="56" cy="290" r="2" fill="#C2410C" fill-opacity="0.78"/>
+      </g>
+
+      <circle cx="116" cy="390" r="2.2" fill="#1E3F66" class="ping-a"/>
+    </g>
+
+    <!-- Right outer telemetry rail -->
+    <g mask="url(#rightRail)" fill="none">
+      <circle cx="1760" cy="500" r="290" stroke="#1E3F66" stroke-width="1" stroke-opacity="0.11"/>
+      <circle cx="1760" cy="500" r="350" stroke="#1E3F66" stroke-width="1" stroke-opacity="0.08" stroke-dasharray="4 7"/>
+
+      <line x1="1544" y1="100" x2="1544" y2="900" stroke="#1E3F66" stroke-width="1" stroke-opacity="0.12"/>
+      <g stroke="#1E3F66" stroke-width="1" stroke-opacity="0.18">
+        <line x1="1528" y1="140" x2="1544" y2="140"/>
+        <line x1="1536" y1="200" x2="1544" y2="200"/>
+        <line x1="1532" y1="260" x2="1544" y2="260"/>
+        <line x1="1536" y1="320" x2="1544" y2="320"/>
+        <line x1="1528" y1="380" x2="1544" y2="380"/>
+        <line x1="1536" y1="440" x2="1544" y2="440"/>
+        <line x1="1526" y1="500" x2="1544" y2="500"/>
+        <line x1="1536" y1="560" x2="1544" y2="560"/>
+        <line x1="1528" y1="620" x2="1544" y2="620"/>
+        <line x1="1536" y1="680" x2="1544" y2="680"/>
+        <line x1="1532" y1="740" x2="1544" y2="740"/>
+        <line x1="1536" y1="800" x2="1544" y2="800"/>
+        <line x1="1528" y1="860" x2="1544" y2="860"/>
+      </g>
+
+      <g stroke="#1E3F66" stroke-width="1" stroke-opacity="0.22">
+        <path d="M1480,260 H1488 M1484,256 V264"/>
+        <path d="M1480,500 H1488 M1484,496 V504"/>
+        <path d="M1480,740 H1488 M1484,736 V744"/>
+      </g>
+
+      <g class="scan-b">
+        <line x1="1524" y1="690" x2="1552" y2="690" stroke="#1E3F66" stroke-width="1.2" stroke-opacity="0.56"/>
+        <circle cx="1544" cy="690" r="1.9" fill="#1E3F66" fill-opacity="0.72"/>
+      </g>
+
+      <circle cx="1484" cy="610" r="2.2" fill="#C2410C" class="ping-b"/>
+    </g>
+  </g>
+</svg>

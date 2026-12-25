@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style><![CDATA[
+      @keyframes railDatumA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(300px); }
+      }
+      @keyframes railDatumB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-280px); }
+      }
+      @keyframes railBlip {
+        0%, 100% { opacity: 0.14; }
+        16% { opacity: 0.78; }
+        44% { opacity: 0.22; }
+      }
+      .rail-datum-a { animation: railDatumA 26s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+      .rail-datum-b { animation: railDatumB 30s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+      .rail-blip-a { animation: railBlip 12s ease-in-out infinite; }
+      .rail-blip-b { animation: railBlip 12s ease-in-out -6s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .rail-datum-a, .rail-datum-b, .rail-blip-a, .rail-blip-b {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+
+    <linearGradient id="colVertFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="86%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="colFeather">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#colVertFade)"/>
+    </mask>
+  </defs>
+
+  <!-- Center reading column (x=64..1136) stays completely matte and distraction-free -->
+  <g mask="url(#colFeather)">
+    <!-- Left telemetry margin ticks & coordinate crosshairs -->
+    <g stroke="#7DD3FC" stroke-width="0.9" stroke-opacity="0.16">
+      <line x1="26" y1="190" x2="39" y2="190"/>
+      <line x1="32" y1="250" x2="39" y2="250"/>
+      <line x1="26" y1="310" x2="39" y2="310"/>
+      <line x1="32" y1="370" x2="39" y2="370"/>
+      <line x1="26" y1="430" x2="39" y2="430"/>
+      <line x1="32" y1="490" x2="39" y2="490"/>
+      <line x1="26" y1="550" x2="39" y2="550"/>
+      <line x1="32" y1="610" x2="39" y2="610"/>
+      <line x1="26" y1="670" x2="39" y2="670"/>
+      <line x1="32" y1="730" x2="39" y2="730"/>
+      <line x1="26" y1="790" x2="39" y2="790"/>
+    </g>
+    <g stroke="#7DD3FC" stroke-width="0.9" stroke-opacity="0.22">
+      <path d="M22,310 H30 M26,304 V316"/>
+      <path d="M22,670 H30 M26,664 V676"/>
+    </g>
+    <g class="rail-datum-a">
+      <line x1="22" y1="280" x2="43" y2="280" stroke="#F2A93B" stroke-width="1.3" stroke-opacity="0.65"/>
+    </g>
+    <ellipse cx="32" cy="490" rx="1.4" ry="2.4" fill="#38BDF8" class="rail-blip-a"/>
+
+    <!-- Right telemetry margin ticks & coordinate crosshairs -->
+    <g stroke="#7DD3FC" stroke-width="0.9" stroke-opacity="0.16">
+      <line x1="1161" y1="190" x2="1174" y2="190"/>
+      <line x1="1161" y1="250" x2="1168" y2="250"/>
+      <line x1="1161" y1="310" x2="1174" y2="310"/>
+      <line x1="1161" y1="370" x2="1168" y2="370"/>
+      <line x1="1161" y1="430" x2="1174" y2="430"/>
+      <line x1="1161" y1="490" x2="1168" y2="490"/>
+      <line x1="1161" y1="550" x2="1174" y2="550"/>
+      <line x1="1161" y1="610" x2="1168" y2="610"/>
+      <line x1="1161" y1="670" x2="1174" y2="670"/>
+      <line x1="1161" y1="730" x2="1168" y2="730"/>
+      <line x1="1161" y1="790" x2="1174" y2="790"/>
+    </g>
+    <g stroke="#7DD3FC" stroke-width="0.9" stroke-opacity="0.22">
+      <path d="M1170,310 H1178 M1174,304 V316"/>
+      <path d="M1170,670 H1178 M1174,664 V676"/>
+    </g>
+    <g class="rail-datum-b">
+      <line x1="1157" y1="680" x2="1178" y2="680" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.58"/>
+    </g>
+    <ellipse cx="1168" cy="550" rx="1.4" ry="2.4" fill="#F2A93B" class="rail-blip-b"/>
+  </g>
+</svg>

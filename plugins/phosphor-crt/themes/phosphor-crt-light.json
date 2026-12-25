@@ -1,0 +1,62 @@
+{
+  "id": "phosphor-crt-light",
+  "label": "Phosphor CRT Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFF3EA",
+    "foreground": "#18241C",
+    "primary": "#19613B",
+    "primaryForeground": "#F7FAF5",
+    "codeForeground": "#135332",
+    "sidebar": "#E3EAD9",
+    "card": "#F7F9F4",
+    "homeGlow": "#19613B18",
+    "border": "#18241C24",
+    "cardBorder": "#18241C2E",
+    "link": "#9E5508",
+    "success": "#16653B",
+    "warning": "#9E5508",
+    "error": "#B4232C",
+    "sidebarStrong": "#D8E2CB",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#18241C47",
+    "cardBorderStrong": "#18241C57"
+  },
+  "syntax": {
+    "comment": "#526A5B",
+    "punctuation": "#465B4E",
+    "property": "#125E63",
+    "deleted": "#B4232C",
+    "inserted": "#16653B",
+    "tag": "#19613B",
+    "constant": "#9E5508",
+    "number": "#8F4A06",
+    "string": "#2D5D2A",
+    "attrName": "#1A5C48",
+    "builtin": "#125E63",
+    "operator": "#8C4B08",
+    "variable": "#18241C",
+    "attrValue": "#2D5D2A",
+    "keyword": "#155735",
+    "function": "#0E5A68",
+    "className": "#7D450A",
+    "regex": "#A33D18"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

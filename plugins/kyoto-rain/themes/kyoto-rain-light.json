@@ -1,0 +1,62 @@
+{
+  "id": "kyoto-rain-light",
+  "label": "Kyoto Rain Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F3EC",
+    "foreground": "#1F232B",
+    "primary": "#C44530",
+    "primaryForeground": "#FFFDF9",
+    "codeForeground": "#1F5A63",
+    "sidebar": "#EDE8DC",
+    "card": "#FAF8F3",
+    "homeGlow": "#C445301A",
+    "border": "#26231E1F",
+    "cardBorder": "#26231E24",
+    "link": "#36527A",
+    "success": "#286449",
+    "warning": "#8E520E",
+    "error": "#B33025",
+    "sidebarStrong": "#E5DFD0",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#26231E40",
+    "cardBorderStrong": "#26231E4A"
+  },
+  "syntax": {
+    "comment": "#656057",
+    "punctuation": "#525763",
+    "property": "#215964",
+    "deleted": "#B33025",
+    "inserted": "#286449",
+    "tag": "#B53D2C",
+    "constant": "#8A4815",
+    "number": "#914C16",
+    "string": "#286346",
+    "attrName": "#7A4916",
+    "builtin": "#245573",
+    "operator": "#404754",
+    "variable": "#1F232B",
+    "attrValue": "#286346",
+    "keyword": "#A83B2B",
+    "function": "#2E4E78",
+    "className": "#683B73",
+    "regex": "#783B5A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .halo-l {
+        animation: haloBreathL 10s ease-in-out infinite;
+      }
+      .halo-r {
+        animation: haloBreathR 12s ease-in-out infinite;
+      }
+      .wisp-l {
+        animation: wispDriftA 14s ease-in-out infinite alternate;
+      }
+      .wisp-r {
+        animation: wispDriftB 16s ease-in-out infinite alternate;
+      }
+
+      @keyframes haloBreathL {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes haloBreathR {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.62; }
+      }
+      @keyframes wispDriftA {
+        0% { transform: translateY(-12px); opacity: 0.32; }
+        100% { transform: translateY(12px); opacity: 0.56; }
+      }
+      @keyframes wispDriftB {
+        0% { transform: translateY(12px); opacity: 0.30; }
+        100% { transform: translateY(-12px); opacity: 0.54; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .halo-l, .halo-r, .wisp-l, .wisp-r {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <!-- All glows use radialGradients fully contained inside the canvas so opacity reaches 0 before every edge -->
+    <radialGradient id="topCalmSheen" cx="50%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#D49A6A" stop-opacity="0.038"/>
+      <stop offset="55%" stop-color="#8CB87A" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftSoftGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D49A6A" stop-opacity="0.085"/>
+      <stop offset="48%" stop-color="#8CB87A" stop-opacity="0.032"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightSoftGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.085"/>
+      <stop offset="48%" stop-color="#D49A6A" stop-opacity="0.030"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="softFadeV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edgeFeatherMask">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#softFadeV)"/>
+    </mask>
+  </defs>
+
+  <!-- Imperceptible warm top sheen centered cleanly inside reading column -->
+  <ellipse cx="600" cy="70" rx="480" ry="110" fill="url(#topCalmSheen)" mask="url(#edgeFeatherMask)"/>
+
+  <!-- Seamless feathered ambient glows strictly inside outer rails (zero hard edges) -->
+  <ellipse class="halo-l" cx="38" cy="310" rx="34" ry="210" fill="url(#leftSoftGlow)"/>
+  <ellipse class="halo-r" cx="1162" cy="650" rx="34" ry="220" fill="url(#rightSoftGlow)"/>
+
+  <!-- Ultra-delicate floating warmth motes strictly within outer margin rails (unclipped) -->
+  <g mask="url(#edgeFeatherMask)">
+    <g class="wisp-l" fill="#C9B28B">
+      <ellipse cx="26" cy="235" rx="2.0" ry="3.2" opacity="0.40"/>
+      <ellipse cx="40" cy="318" rx="1.6" ry="2.6" opacity="0.34"/>
+      <ellipse cx="22" cy="408" rx="1.8" ry="2.8" opacity="0.32"/>
+      <ellipse cx="36" cy="545" rx="1.5" ry="2.4" opacity="0.28"/>
+    </g>
+    <g class="wisp-r" fill="#9BC48B">
+      <ellipse cx="1172" cy="540" rx="2.0" ry="3.2" opacity="0.38"/>
+      <ellipse cx="1158" cy="632" rx="1.6" ry="2.6" opacity="0.34"/>
+      <ellipse cx="1176" cy="725" rx="1.8" ry="2.8" opacity="0.30"/>
+      <ellipse cx="1164" cy="410" rx="1.5" ry="2.4" opacity="0.26"/>
+    </g>
+  </g>
+</svg>

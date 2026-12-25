@@ -1,0 +1,55 @@
+{
+  "id": "elemental-light",
+  "label": "Elemental",
+  "mode": "light",
+  "seeds": {
+    "background": "#f4f6f2",
+    "foreground": "#1e2a2e",
+    "primary": "#1f6f78",
+    "primaryForeground": "#f4fbfa",
+    "codeForeground": "#1d6069",
+    "sidebar": "#ebefe9",
+    "card": "#fbfcfa",
+    "homeGlow": "#4fb0a620",
+    "border": "#52666b24",
+    "cardBorder": "#52666b1a",
+    "borderStrong": "#455a6144",
+    "cardBorderStrong": "#455a6134",
+    "link": "#1f638a",
+    "success": "#1f7854",
+    "warning": "#99610c",
+    "error": "#b53c4c"
+  },
+  "syntax": {
+    "comment": "#607378",
+    "punctuation": "#687a80",
+    "property": "#1c637a",
+    "deleted": "#b53c4c",
+    "inserted": "#1f7854",
+    "tag": "#a63d60",
+    "constant": "#8f590f",
+    "number": "#a34d1d",
+    "string": "#1d6e50",
+    "attrName": "#6246a3",
+    "builtin": "#1d6285",
+    "operator": "#4a636b",
+    "variable": "#1e2a2e",
+    "attrValue": "#1d6e50",
+    "keyword": "#6e42ad",
+    "function": "#1d6a75",
+    "className": "#8c5c0c",
+    "regex": "#1a6c73"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/elemental-light-home.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/elemental-light-chat.svg",
+      "rendering": "pixelated",
+      "opacity": 0.9
+    }
+  }
+}

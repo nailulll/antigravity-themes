@@ -1,0 +1,7 @@
+{
+  "name": "tactical-radar",
+  "displayName": "Tactical Radar",
+  "description": "Paired dark and light themes inspired by an aerospace telemetry console, precision radar HUD, and minimalist command-center cartography.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}

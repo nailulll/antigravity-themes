@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style><![CDATA[
+      @keyframes seamShimmer {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes cloudDriftA {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(18px); }
+      }
+      @keyframes cloudDriftB {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-16px); }
+      }
+      @keyframes shardFloatA {
+        0% { transform: translate(0px, 24px) rotate(0deg); opacity: 0; }
+        22% { opacity: 0.68; }
+        80% { opacity: 0.48; }
+        100% { transform: translate(22px, -54px) rotate(12deg); opacity: 0; }
+      }
+      @keyframes shardFloatB {
+        0% { transform: translate(0px, 20px) rotate(0deg); opacity: 0; }
+        24% { opacity: 0.62; }
+        78% { opacity: 0.42; }
+        100% { transform: translate(-20px, -48px) rotate(-10deg); opacity: 0; }
+      }
+      .seam-shimmer { animation: seamShimmer 8s ease-in-out infinite; }
+      .cloud-a { animation: cloudDriftA 26s ease-in-out infinite; }
+      .cloud-b { animation: cloudDriftB 30s ease-in-out infinite; }
+      .shard-a { animation: shardFloatA 15s linear infinite; }
+      .shard-b { animation: shardFloatB 18s linear -6s infinite; }
+      .shard-c { animation: shardFloatA 21s linear -11s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .seam-shimmer, .cloud-a, .cloud-b, .shard-a, .shard-b, .shard-c {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+
+    <linearGradient id="overcastSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDE5E2"/>
+      <stop offset="44%" stop-color="#EAEFED"/>
+      <stop offset="100%" stop-color="#F3F5F4"/>
+    </linearGradient>
+
+    <radialGradient id="prismEmerald" cx="46%" cy="34%" r="48%">
+      <stop offset="0%" stop-color="#1A9E66" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#117A4B" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F3F5F4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="prismGold" cx="62%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#C88B2E" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#9E6316" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F3F5F4" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="silverPlanetArc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#90A39C" stop-opacity="0.06"/>
+      <stop offset="60%" stop-color="#5D746B" stop-opacity="0.22"/>
+      <stop offset="88%" stop-color="#117A4B" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#117A4B" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="bronzePlanetArc" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#9E6316" stop-opacity="0.06"/>
+      <stop offset="58%" stop-color="#A67432" stop-opacity="0.26"/>
+      <stop offset="88%" stop-color="#C88B2E" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#117A4B" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="prismSeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#117A4B" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#158F58" stop-opacity="0.62"/>
+      <stop offset="46%" stop-color="#1DB574" stop-opacity="0.86"/>
+      <stop offset="66%" stop-color="#C98829" stop-opacity="0.82"/>
+      <stop offset="85%" stop-color="#9E6316" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#9E6316" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="prismCore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="24%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="56%" stop-color="#F7FFFB" stop-opacity="0.96"/>
+      <stop offset="80%" stop-color="#FFF5DF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cloudBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9D4D0" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#C9D4D0" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#D7DFDC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C9D4D0" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="prismBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="fineBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+
+  <!-- Bright overcast silver-steel sky -->
+  <rect width="1600" height="900" fill="url(#overcastSky)"/>
+  <ellipse cx="720" cy="310" rx="740" ry="300" fill="url(#prismEmerald)"/>
+  <ellipse cx="990" cy="360" rx="600" ry="260" fill="url(#prismGold)"/>
+
+  <!-- Layered overcast steel cloud strata -->
+  <g class="cloud-a">
+    <ellipse cx="360" cy="175" rx="460" ry="64" fill="url(#cloudBand)"/>
+    <ellipse cx="1180" cy="140" rx="480" ry="56" fill="url(#cloudBand)"/>
+  </g>
+  <g class="cloud-b">
+    <ellipse cx="780" cy="260" rx="580" ry="52" fill="url(#cloudBand)"/>
+    <ellipse cx="1290" cy="395" rx="430" ry="48" fill="url(#cloudBand)"/>
+  </g>
+
+  <!-- Faint colliding planetary geometry etched in brushed steel -->
+  <g fill="none">
+    <circle cx="385" cy="90" r="470" stroke="url(#silverPlanetArc)" stroke-width="2.2"/>
+    <circle cx="385" cy="90" r="446" stroke="#6E827A" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="1235" cy="540" r="490" stroke="url(#bronzePlanetArc)" stroke-width="2.2"/>
+    <circle cx="1235" cy="540" r="462" stroke="#9E6316" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- Clean prismatic emerald-and-gold incursion seam across the horizon -->
+  <g class="seam-shimmer">
+    <path d="M-20,456 L220,428 L440,398 L655,360 L820,326 L1015,286 L1245,244 L1455,200 L1620,172"
+          fill="none" stroke="#18A368" stroke-width="18" stroke-linecap="round" opacity="0.18" filter="url(#prismBlur)"/>
+    <path d="M260,424 L560,382 L765,342 L955,302 L1190,256 L1540,186"
+          fill="none" stroke="#C88B2E" stroke-width="14" stroke-linecap="round" opacity="0.16" filter="url(#prismBlur)"/>
+
+    <!-- Clean faceted prismatic fracture -->
+    <path d="M-10,454 L214,428 L382,408 L544,380 L678,355 L804,324 L938,302 L1084,268 L1254,242 L1438,200 L1610,174"
+          fill="none" stroke="url(#prismSeam)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#fineBlur)"/>
+    <path d="M-10,454 L214,428 L382,408 L544,380 L678,355 L804,324 L938,302 L1084,268 L1254,242 L1438,200 L1610,174"
+          fill="none" stroke="url(#prismCore)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Fine secondary prismatic fractures -->
+    <path d="M544,380 L492,340 L436,318" fill="none" stroke="#117A4B" stroke-width="1.2" stroke-opacity="0.38" stroke-linecap="round"/>
+    <path d="M804,324 L762,276 L726,246" fill="none" stroke="#117A4B" stroke-width="1.3" stroke-opacity="0.44" stroke-linecap="round"/>
+    <path d="M938,302 L988,344 L1052,370" fill="none" stroke="#9E6316" stroke-width="1.2" stroke-opacity="0.38" stroke-linecap="round"/>
+    <path d="M1084,268 L1132,230 L1188,208" fill="none" stroke="#117A4B" stroke-width="1.1" stroke-opacity="0.35" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle drifting prismatic light shards -->
+  <g class="shard-a">
+    <polygon points="442,394 452,389 448,399" fill="#117A4B" opacity="0.45"/>
+    <polygon points="756,334 768,329 762,340" fill="#18A368" opacity="0.52"/>
+    <polygon points="1096,266 1106,261 1101,271" fill="#B5751D" opacity="0.46"/>
+  </g>
+  <g class="shard-b">
+    <polygon points="602,368 611,364 607,374" fill="#B5751D" opacity="0.44"/>
+    <polygon points="908,308 919,303 914,313" fill="#117A4B" opacity="0.48"/>
+    <polygon points="1272,238 1281,234 1277,243" fill="#C88B2E" opacity="0.44"/>
+  </g>
+  <g class="shard-c">
+    <polygon points="318,418 326,414 323,422" fill="#5D746B" opacity="0.38"/>
+    <polygon points="834,296 842,292 838,300" fill="#FFFFFF" opacity="0.82"/>
+    <polygon points="1174,258 1182,254 1179,262" fill="#117A4B" opacity="0.38"/>
+  </g>
+</svg>

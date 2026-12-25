@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .corner-mark {
+        animation: mark-fade 8s ease-in-out infinite;
+      }
+      @keyframes mark-fade {
+        0%, 100% { opacity: 0.32; }
+        50% { opacity: 0.14; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .corner-mark {
+          animation-play-state: paused !important;
+          opacity: 0.25;
+        }
+      }
+    </style>
+
+    <!-- Pure matte paper center; ultra-faint sage margin shading strictly on far outer edges -->
+    <linearGradient id="paper-edge-tint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE6D0" stop-opacity="0.5"/>
+      <stop offset="6%" stop-color="#EFF3EA" stop-opacity="0"/>
+      <stop offset="94%" stop-color="#EFF3EA" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#DCE6D0" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean, matte mainframe paper base -->
+  <rect width="1600" height="1000" fill="#EFF3EA"/>
+  <rect width="1600" height="1000" fill="url(#paper-edge-tint)"/>
+
+  <!-- Subtle outer sheet rules strictly along far edges -->
+  <line x1="14" y1="0" x2="14" y2="1000" stroke="#19613B" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="1586" y1="0" x2="1586" y2="1000" stroke="#19613B" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Minimalist corner registration marks -->
+  <g class="corner-mark" stroke="#19613B" stroke-width="1" fill="none">
+    <path d="M22 28 H34 M28 22 V34"/>
+    <path d="M1566 28 H1578 M1572 22 V34"/>
+  </g>
+</svg>

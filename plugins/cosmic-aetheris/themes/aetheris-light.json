@@ -1,0 +1,55 @@
+{
+  "id": "aetheris-light",
+  "label": "Aetheris",
+  "mode": "light",
+  "seeds": {
+    "background": "#f3f5fb",
+    "foreground": "#23293d",
+    "primary": "#3e5bb3",
+    "primaryForeground": "#f7f9ff",
+    "codeForeground": "#384e94",
+    "sidebar": "#ebeff8",
+    "card": "#fbfcff",
+    "homeGlow": "#7a95e824",
+    "border": "#5b668024",
+    "cardBorder": "#5b66801c",
+    "borderStrong": "#4e597345",
+    "cardBorderStrong": "#4e597336",
+    "link": "#3355b8",
+    "success": "#1f7a62",
+    "warning": "#9a6510",
+    "error": "#b83c58"
+  },
+  "syntax": {
+    "comment": "#68738c",
+    "punctuation": "#6c7791",
+    "property": "#2f579e",
+    "deleted": "#b83c58",
+    "inserted": "#1f7a62",
+    "tag": "#a83b64",
+    "constant": "#8f5c14",
+    "number": "#a34f24",
+    "string": "#1f725c",
+    "attrName": "#6445a8",
+    "builtin": "#1e688a",
+    "operator": "#536282",
+    "variable": "#23293d",
+    "attrValue": "#1f725c",
+    "keyword": "#6c42b5",
+    "function": "#2d53b3",
+    "className": "#8c5f10",
+    "regex": "#196e73"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/aetheris-light-home.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/aetheris-light-chat.svg",
+      "rendering": "pixelated",
+      "opacity": 0.9
+    }
+  }
+}

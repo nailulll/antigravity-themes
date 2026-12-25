@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes sunAura {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes gridScroll {
+      0%   { transform: translateY(0px);     opacity: 0; }
+      10%  { transform: translateY(3.4px);   opacity: 0.28; }
+      20%  { transform: translateY(7.6px);   opacity: 0.46; }
+      30%  { transform: translateY(12.7px);  opacity: 0.62; }
+      40%  { transform: translateY(19.4px);  opacity: 0.76; }
+      50%  { transform: translateY(28.2px);  opacity: 0.86; }
+      60%  { transform: translateY(40.4px);  opacity: 0.94; }
+      70%  { transform: translateY(58.6px);  opacity: 1; }
+      80%  { transform: translateY(88.6px);  opacity: 1; }
+      90%  { transform: translateY(146.8px); opacity: 0.88; }
+      95%  { transform: translateY(203.1px); opacity: 0.55; }
+      100% { transform: translateY(310px);   opacity: 0; }
+    }
+    .st-a { animation: twinkle 5.2s ease-in-out infinite; }
+    .st-b { animation: twinkle 6.8s ease-in-out infinite -2.4s; }
+    .st-c { animation: twinkle 8.4s ease-in-out infinite -4.9s; }
+    .aura { animation: sunAura 7.5s ease-in-out infinite; }
+    .gh {
+      animation: gridScroll 12s linear infinite;
+      will-change: transform, opacity;
+    }
+    .h0  { animation-delay: 0s; }
+    .h1  { animation-delay: -1s; }
+    .h2  { animation-delay: -2s; }
+    .h3  { animation-delay: -3s; }
+    .h4  { animation-delay: -4s; }
+    .h5  { animation-delay: -5s; }
+    .h6  { animation-delay: -6s; }
+    .h7  { animation-delay: -7s; }
+    .h8  { animation-delay: -8s; }
+    .h9  { animation-delay: -9s; }
+    .h10 { animation-delay: -10s; }
+    .h11 { animation-delay: -11s; }
+    @media (prefers-reduced-motion: reduce) {
+      .st-a, .st-b, .st-c, .aura, .gh {
+        animation-play-state: paused !important;
+      }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="skyDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090512"/>
+      <stop offset="42%" stop-color="#120C1F"/>
+      <stop offset="76%" stop-color="#22113B"/>
+      <stop offset="94%" stop-color="#3B1554"/>
+      <stop offset="100%" stop-color="#521963"/>
+    </linearGradient>
+
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF4D9D" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#FF4D9D" stop-opacity="0.16"/>
+      <stop offset="78%" stop-color="#38E8FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#120C1F" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sunBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF29C"/>
+      <stop offset="28%" stop-color="#FFBD59"/>
+      <stop offset="60%" stop-color="#FF5E8E"/>
+      <stop offset="86%" stop-color="#FF4D9D"/>
+      <stop offset="100%" stop-color="#C81E7D"/>
+    </linearGradient>
+
+    <linearGradient id="groundDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#23103C"/>
+      <stop offset="26%" stop-color="#150C26"/>
+      <stop offset="100%" stop-color="#120C1F"/>
+    </linearGradient>
+
+    <linearGradient id="horizonBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38E8FF" stop-opacity="0.35"/>
+      <stop offset="28%" stop-color="#FF4D9D" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#FFE18A" stop-opacity="0.98"/>
+      <stop offset="72%" stop-color="#FF4D9D" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38E8FF" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="rayCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4D9D" stop-opacity="0.55"/>
+      <stop offset="30%" stop-color="#38E8FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38E8FF" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="rayMagenta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4D9D" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#FF4D9D" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#38E8FF" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="horizLineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38E8FF" stop-opacity="0.45"/>
+      <stop offset="25%" stop-color="#38E8FF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FF4D9D" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#38E8FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38E8FF" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <clipPath id="aboveHorizon">
+      <rect x="0" y="0" width="1600" height="590"/>
+    </clipPath>
+
+    <clipPath id="belowHorizon">
+      <rect x="0" y="590" width="1600" height="310"/>
+    </clipPath>
+
+    <mask id="sunSlicesDark">
+      <rect x="0" y="0" width="1600" height="590" fill="#FFFFFF"/>
+      <rect x="600" y="458" width="400" height="4" fill="#000000"/>
+      <rect x="600" y="481" width="400" height="6" fill="#000000"/>
+      <rect x="600" y="505" width="400" height="8.5" fill="#000000"/>
+      <rect x="600" y="531" width="400" height="11" fill="#000000"/>
+      <rect x="600" y="559" width="400" height="13.5" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Night sky -->
+  <rect x="0" y="0" width="1600" height="590" fill="url(#skyDark)"/>
+
+  <!-- Sparse softly twinkling pinpoint stars -->
+  <g class="st-a">
+    <circle cx="118" cy="78" r="1.2" fill="#F2ECF9"/>
+    <circle cx="294" cy="142" r="1.0" fill="#7CEFFF"/>
+    <circle cx="468" cy="64" r="1.4" fill="#F2ECF9"/>
+    <circle cx="624" cy="118" r="1.0" fill="#FFD6EC"/>
+    <circle cx="982" cy="86" r="1.3" fill="#F2ECF9"/>
+    <circle cx="1186" cy="148" r="1.1" fill="#7CEFFF"/>
+    <circle cx="1374" cy="72" r="1.4" fill="#F2ECF9"/>
+    <circle cx="1512" cy="192" r="1.0" fill="#FFD6EC"/>
+    <circle cx="212" cy="276" r="1.1" fill="#F2ECF9"/>
+    <circle cx="1294" cy="264" r="1.2" fill="#7CEFFF"/>
+  </g>
+  <g class="st-b">
+    <circle cx="182" cy="186" r="1.3" fill="#7CEFFF"/>
+    <circle cx="386" cy="214" r="0.9" fill="#F2ECF9"/>
+    <circle cx="534" cy="162" r="1.2" fill="#FFBD59"/>
+    <circle cx="742" cy="74" r="1.0" fill="#F2ECF9"/>
+    <circle cx="884" cy="128" r="1.1" fill="#7CEFFF"/>
+    <circle cx="1096" cy="196" r="1.3" fill="#F2ECF9"/>
+    <circle cx="1248" cy="92" r="1.0" fill="#FFD6EC"/>
+    <circle cx="1446" cy="134" r="1.2" fill="#7CEFFF"/>
+    <circle cx="332" cy="342" r="1.0" fill="#F2ECF9"/>
+    <circle cx="1428" cy="316" r="1.1" fill="#F2ECF9"/>
+  </g>
+  <g class="st-c">
+    <circle cx="74" cy="238" r="1.0" fill="#FFD6EC"/>
+    <circle cx="256" cy="82" r="1.1" fill="#F2ECF9"/>
+    <circle cx="432" cy="288" r="1.2" fill="#7CEFFF"/>
+    <circle cx="678" cy="184" r="0.9" fill="#F2ECF9"/>
+    <circle cx="942" cy="192" r="1.0" fill="#FFBD59"/>
+    <circle cx="1142" cy="68" r="1.2" fill="#F2ECF9"/>
+    <circle cx="1338" cy="204" r="0.9" fill="#FFD6EC"/>
+    <circle cx="1548" cy="98" r="1.3" fill="#F2ECF9"/>
+    <polygon points="468,60 470,64 468,68 466,64" fill="#7CEFFF" opacity="0.8"/>
+    <polygon points="1186,144 1188,148 1186,152 1184,148" fill="#FF85C0" opacity="0.8"/>
+  </g>
+
+  <!-- Sun aura and sliced sun disc -->
+  <g clip-path="url(#aboveHorizon)">
+    <ellipse cx="800" cy="485" rx="430" ry="260" fill="url(#sunHalo)" class="aura"/>
+    <circle cx="800" cy="445" r="168" fill="url(#sunBody)" mask="url(#sunSlicesDark)"/>
+
+    <!-- Angular wireframe polygon mountain ridge (Left flank) -->
+    <g stroke-linejoin="miter">
+      <polygon points="-20,590 120,446 250,590" fill="#130C22" stroke="#38E8FF" stroke-opacity="0.58" stroke-width="1.3"/>
+      <polygon points="120,446 205,512 250,590" fill="#1A1030" stroke="#38E8FF" stroke-opacity="0.34" stroke-width="1"/>
+      <polygon points="190,590 340,418 492,590" fill="#120C1F" stroke="#FF4D9D" stroke-opacity="0.72" stroke-width="1.4"/>
+      <polygon points="340,418 416,526 492,590" fill="#1D1234" stroke="#FF4D9D" stroke-opacity="0.4" stroke-width="1"/>
+      <polygon points="435,590 548,494 646,590" fill="#140D25" stroke="#FF4D9D" stroke-opacity="0.62" stroke-width="1.25"/>
+      <line x1="340" y1="418" x2="312" y2="590" stroke="#38E8FF" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="548" y1="494" x2="532" y2="590" stroke="#38E8FF" stroke-opacity="0.28" stroke-width="1"/>
+
+      <!-- Angular wireframe polygon mountain ridge (Right flank) -->
+      <polygon points="954,590 1052,498 1165,590" fill="#140D25" stroke="#FF4D9D" stroke-opacity="0.62" stroke-width="1.25"/>
+      <polygon points="1108,590 1264,414 1412,590" fill="#120C1F" stroke="#FF4D9D" stroke-opacity="0.72" stroke-width="1.4"/>
+      <polygon points="1264,414 1188,524 1108,590" fill="#1D1234" stroke="#FF4D9D" stroke-opacity="0.4" stroke-width="1"/>
+      <polygon points="1348,590 1482,448 1620,590" fill="#130C22" stroke="#38E8FF" stroke-opacity="0.58" stroke-width="1.3"/>
+      <polygon points="1482,448 1396,516 1348,590" fill="#1A1030" stroke="#38E8FF" stroke-opacity="0.34" stroke-width="1"/>
+      <line x1="1264" y1="414" x2="1294" y2="590" stroke="#38E8FF" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="1052" y1="498" x2="1068" y2="590" stroke="#38E8FF" stroke-opacity="0.28" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Lower third: glowing cyan/magenta perspective grid -->
+  <g clip-path="url(#belowHorizon)">
+    <rect x="0" y="590" width="1600" height="310" fill="url(#groundDark)"/>
+
+    <!-- Subtle sun reflection strip on horizon plane -->
+    <ellipse cx="800" cy="596" rx="260" ry="38" fill="#FF4D9D" opacity="0.22"/>
+
+    <!-- Radiating longitudinal perspective rays from vanishing point (800, 590) -->
+    <g stroke="url(#rayCyan)" stroke-width="1.25">
+      <line x1="800" y1="590" x2="800" y2="900"/>
+      <line x1="800" y1="590" x2="620" y2="900"/>
+      <line x1="800" y1="590" x2="980" y2="900"/>
+      <line x1="800" y1="590" x2="440" y2="900"/>
+      <line x1="800" y1="590" x2="1160" y2="900"/>
+      <line x1="800" y1="590" x2="260" y2="900"/>
+      <line x1="800" y1="590" x2="1340" y2="900"/>
+      <line x1="800" y1="590" x2="80" y2="900"/>
+      <line x1="800" y1="590" x2="1520" y2="900"/>
+      <line x1="800" y1="590" x2="-120" y2="900"/>
+      <line x1="800" y1="590" x2="1720" y2="900"/>
+      <line x1="800" y1="590" x2="-360" y2="900"/>
+      <line x1="800" y1="590" x2="1960" y2="900"/>
+      <line x1="800" y1="590" x2="-660" y2="900"/>
+      <line x1="800" y1="590" x2="2260" y2="900"/>
+      <line x1="800" y1="590" x2="-1060" y2="900"/>
+      <line x1="800" y1="590" x2="2660" y2="900"/>
+    </g>
+
+    <!-- Accent magenta center-flank perspective rays -->
+    <g stroke="url(#rayMagenta)" stroke-width="1.35">
+      <line x1="800" y1="590" x2="710" y2="900"/>
+      <line x1="800" y1="590" x2="890" y2="900"/>
+      <line x1="800" y1="590" x2="530" y2="900"/>
+      <line x1="800" y1="590" x2="1070" y2="900"/>
+      <line x1="800" y1="590" x2="350" y2="900"/>
+      <line x1="800" y1="590" x2="1250" y2="900"/>
+    </g>
+
+    <!-- Infinite forward-scrolling horizontal perspective lines -->
+    <g stroke="url(#horizLineGrad)" stroke-width="1.45">
+      <line class="gh h0"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h1"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h2"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h3"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h4"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h5"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h6"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h7"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h8"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h9"  x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h10" x1="0" y1="590" x2="1600" y2="590"/>
+      <line class="gh h11" x1="0" y1="590" x2="1600" y2="590"/>
+    </g>
+  </g>
+
+  <!-- Crisp glowing horizon seam -->
+  <line x1="0" y1="590" x2="1600" y2="590" stroke="url(#horizonBeam)" stroke-width="2"/>
+</svg>

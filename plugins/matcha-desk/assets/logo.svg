@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Matcha Desk ceramic cup, steam curl, and tea leaf icon">
+  <defs>
+    <linearGradient id="badgeBg" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#1E2620"/>
+      <stop offset="100%" stop-color="#121713"/>
+    </linearGradient>
+    <linearGradient id="badgeRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#E8E4D9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D49A6A" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="warmHalo" cx="50%" cy="54%" r="44%">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#D49A6A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cupGlaze" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#F2EDE1"/>
+      <stop offset="55%" stop-color="#DCD4C2"/>
+      <stop offset="100%" stop-color="#B8AE98"/>
+    </linearGradient>
+    <linearGradient id="matchaLiquid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A5CF8E"/>
+      <stop offset="58%" stop-color="#6E9E60"/>
+      <stop offset="100%" stop-color="#4A7548"/>
+    </linearGradient>
+    <linearGradient id="woodCoaster" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#996441"/>
+      <stop offset="50%" stop-color="#C98D5E"/>
+      <stop offset="100%" stop-color="#875435"/>
+    </linearGradient>
+    <linearGradient id="teaLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A8D192"/>
+      <stop offset="100%" stop-color="#5B8C54"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square badge with ~10% margin for crisp display on both dark and light UI -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#badgeBg)" stroke="url(#badgeRim)" stroke-width="2"/>
+
+  <!-- Soft ambient matcha-warmth halo -->
+  <circle cx="64" cy="68" r="40" fill="url(#warmHalo)"/>
+
+  <!-- Gentle steam curls rising from cup -->
+  <g fill="none" stroke="#E8E4D9" stroke-linecap="round">
+    <path d="M56 50 C52 43 60 39 56 32 C54 28.5 56 26 58 24.5" stroke-width="2.1" opacity="0.72"/>
+    <path d="M68 48 C65 41.5 73 37.5 69.5 30.5 C68 27.5 70 25 72 23.5" stroke-width="1.8" opacity="0.52"/>
+  </g>
+
+  <!-- Warm wooden coaster beneath cup -->
+  <ellipse cx="64" cy="94" rx="29" ry="5.5" fill="url(#woodCoaster)" opacity="0.92"/>
+  <ellipse cx="64" cy="92.8" rx="26" ry="3.8" fill="#D9A373" opacity="0.45"/>
+
+  <!-- Handcrafted stoneware ceramic matcha cup (yunomi / chawan) -->
+  <path d="M38 59 C38 80 46 92 64 92 C82 92 90 80 90 59 Z" fill="url(#cupGlaze)"/>
+  <!-- Subtle stoneware rim and foot ring -->
+  <path d="M51 90.5 L77 90.5 L74.5 93.5 L53.5 93.5 Z" fill="#A49880"/>
+  <!-- Soft ceramic glaze ridge -->
+  <path d="M40.5 71 Q64 76.5 87.5 71" fill="none" stroke="#B6AB95" stroke-width="1.2" opacity="0.55"/>
+
+  <!-- Cup mouth & ceremonial matcha surface -->
+  <ellipse cx="64" cy="59" rx="26" ry="7.8" fill="#E8E1D2" stroke="#C9BFA9" stroke-width="1"/>
+  <ellipse cx="64" cy="59.4" rx="22.5" ry="5.8" fill="url(#matchaLiquid)"/>
+  <!-- Subtle matcha crema foam swirl -->
+  <path d="M52 59.5 Q60 56.8 68 59.8 Q73 61.2 78 59.2" fill="none" stroke="#D5EBC4" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
+
+  <!-- Botanical tea leaf motif nestled at bottom-right -->
+  <g transform="translate(83 78) rotate(-28)">
+    <path d="M0 14 C-7 8 -7 -4 0 -13 C7 -4 7 8 0 14 Z" fill="url(#teaLeaf)" stroke="#243825" stroke-width="1.1"/>
+    <path d="M0 12 L0 -9" fill="none" stroke="#DCECC9" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Incursion theme icon">
+  <defs>
+    <linearGradient id="bgPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141E19"/>
+      <stop offset="52%" stop-color="#0A0E0C"/>
+      <stop offset="100%" stop-color="#15130E"/>
+    </linearGradient>
+    <linearGradient id="armorRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9FB2AA" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#1CE08E" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D99B43" stop-opacity="0.78"/>
+    </linearGradient>
+    <radialGradient id="worldTop" cx="30%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#6A7F79" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#22302B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B110F" stop-opacity="0.98"/>
+    </radialGradient>
+    <radialGradient id="worldBot" cx="72%" cy="74%" r="65%">
+      <stop offset="0%" stop-color="#755930" stop-opacity="0.78"/>
+      <stop offset="52%" stop-color="#1F2D25" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0A100D" stop-opacity="0.98"/>
+    </radialGradient>
+    <radialGradient id="riftGlow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#1CE08E" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#D99B43" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1CE08E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="riftCore" x1="12%" y1="88%" x2="88%" y2="12%">
+      <stop offset="0%" stop-color="#D99B43"/>
+      <stop offset="32%" stop-color="#F6DFB0"/>
+      <stop offset="55%" stop-color="#1CE08E"/>
+      <stop offset="85%" stop-color="#A8FAD6"/>
+      <stop offset="100%" stop-color="#E4E6E1"/>
+    </linearGradient>
+    <linearGradient id="silverArc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4E6E1" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#1CE08E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1CE08E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bronzeArc" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#D99B43" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#F2C97D" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#D99B43" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="badgeClip">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+    <clipPath id="upperHalf">
+      <polygon points="0,0 128,0 128,16 86,44 64,62 40,80 0,108"/>
+    </clipPath>
+    <clipPath id="lowerHalf">
+      <polygon points="128,128 0,128 0,114 42,84 66,66 90,48 128,22"/>
+    </clipPath>
+    <filter id="glowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#badgeClip)">
+    <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bgPlate)"/>
+    <circle cx="64" cy="64" r="56" fill="url(#riftGlow)"/>
+
+    <!-- Upper-left colliding planetary body (brushed steel & emerald rim) -->
+    <g clip-path="url(#upperHalf)">
+      <circle cx="43" cy="41" r="40" fill="url(#worldTop)"/>
+      <circle cx="43" cy="41" r="40" fill="none" stroke="url(#silverArc)" stroke-width="2.2"/>
+      <path d="M10,50 A38,38 0 0,1 69,14" fill="none" stroke="#E4E6E1" stroke-opacity="0.22" stroke-width="1.2"/>
+      <path d="M16,64 A34,34 0 0,1 75,26" fill="none" stroke="#1CE08E" stroke-opacity="0.28" stroke-width="1"/>
+    </g>
+
+    <!-- Lower-right colliding planetary body (obsidian-bronze world) -->
+    <g clip-path="url(#lowerHalf)">
+      <circle cx="85" cy="87" r="40" fill="url(#worldBot)"/>
+      <circle cx="85" cy="87" r="40" fill="none" stroke="url(#bronzeArc)" stroke-width="2.2"/>
+      <path d="M58,113 A36,36 0 0,0 116,76" fill="none" stroke="#D99B43" stroke-opacity="0.3" stroke-width="1.2"/>
+      <path d="M50,96 A34,34 0 0,0 107,60" fill="none" stroke="#1CE08E" stroke-opacity="0.24" stroke-width="1"/>
+    </g>
+
+    <!-- Dimensional fracture halo -->
+    <path d="M14,109 L42,84 L55,75 L64,63 L77,55 L92,40 L114,20"
+          fill="none" stroke="#1CE08E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" filter="url(#glowBlur)"/>
+    <path d="M16,107 L44,83 L59,73 L68,61 L83,52 L98,37 L113,22"
+          fill="none" stroke="#D99B43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.48" filter="url(#glowBlur)"/>
+
+    <!-- Sharp dimensional fracture line + secondary branches -->
+    <path d="M14,109 L41,85 L54,77 L64,63 L76,55 L91,41 L114,19"
+          fill="none" stroke="url(#riftCore)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22,102 L42,85 L55,76 L64,63 L76,54 L91,41 L107,26"
+          fill="none" stroke="#F6FFF9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <path d="M54,77 L46,66 L36,62" fill="none" stroke="#1CE08E" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
+    <path d="M76,55 L88,61 L98,58" fill="none" stroke="#D99B43" stroke-width="1.4" stroke-linecap="round" opacity="0.82"/>
+
+    <!-- Micro dimensional shards -->
+    <polygon points="34,76 38,73 36,79" fill="#1CE08E" opacity="0.85"/>
+    <polygon points="94,49 99,47 95,53" fill="#E8B05C" opacity="0.88"/>
+    <circle cx="51" cy="57" r="1.4" fill="#E4E6E1" opacity="0.85"/>
+    <circle cx="80" cy="72" r="1.5" fill="#1CE08E" opacity="0.85"/>
+  </g>
+
+  <!-- Brushed steel outer bevel frame -->
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="none" stroke="url(#armorRim)" stroke-width="2.2"/>
+</svg>

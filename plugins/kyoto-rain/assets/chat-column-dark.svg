@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .col-rain {
+        animation: colRainFall 4.4s linear infinite;
+      }
+      .col-glow-l {
+        animation: colGlowL 8.5s ease-in-out infinite;
+      }
+      .col-glow-r {
+        animation: colGlowR 10s ease-in-out infinite;
+      }
+
+      @keyframes colRainFall {
+        0% { transform: translateY(-130px); }
+        100% { transform: translateY(170px); }
+      }
+      @keyframes colGlowL {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes colGlowR {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.62; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .col-rain, .col-glow-l, .col-glow-r {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <!-- All glows use radialGradients fully contained inside bounds so opacity reaches 0 before every edge -->
+    <radialGradient id="colTopGlow" cx="50%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.048"/>
+      <stop offset="52%" stop-color="#5C749E" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftLanternOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.095"/>
+      <stop offset="48%" stop-color="#D97836" stop-opacity="0.032"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightLanternOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.088"/>
+      <stop offset="48%" stop-color="#E58CA9" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rainFadeV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="rainSoftMask">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#rainFadeV)"/>
+    </mask>
+  </defs>
+
+  <!-- Center reading column stays completely clear except whisper-soft feathered top glow -->
+  <ellipse cx="600" cy="70" rx="480" ry="115" fill="url(#colTopGlow)" mask="url(#rainSoftMask)"/>
+
+  <!-- Seamless feathered lantern glows strictly inside outer rails (zero hard edges) -->
+  <ellipse class="col-glow-l" cx="38" cy="320" rx="34" ry="215" fill="url(#leftLanternOrb)"/>
+  <ellipse class="col-glow-r" cx="1162" cy="640" rx="34" ry="220" fill="url(#rightLanternOrb)"/>
+
+  <!-- Delicate vertical-feathered rain streaks strictly inside outer rails (unclipped horizontally) -->
+  <g mask="url(#rainSoftMask)">
+    <g class="col-rain" stroke="#9EC6DB" stroke-width="1.05" stroke-linecap="round" opacity="0.16">
+      <line x1="22" y1="60" x2="19" y2="138"/>
+      <line x1="42" y1="220" x2="39" y2="298"/>
+      <line x1="26" y1="420" x2="23" y2="498"/>
+      <line x1="46" y1="600" x2="43" y2="678"/>
+      <line x1="28" y1="780" x2="25" y2="858"/>
+
+      <line x1="1176" y1="95" x2="1173" y2="173"/>
+      <line x1="1156" y1="275" x2="1153" y2="353"/>
+      <line x1="1178" y1="470" x2="1175" y2="548"/>
+      <line x1="1158" y1="655" x2="1155" y2="733"/>
+      <line x1="1172" y1="825" x2="1169" y2="903"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <!-- Floating pixel embers -->
+  <rect x="12" y="2" width="1" height="1" fill="#FFD166"/>
+  <rect x="16" y="3" width="1" height="1" fill="#FF8A3D"/>
+  <rect x="7" y="4" width="1" height="1" fill="#FF8A3D"/>
+
+  <!-- Flame pixel outline -->
+  <rect x="11" y="3" width="2" height="1" fill="#1D1324"/>
+  <rect x="10" y="4" width="1" height="1" fill="#1D1324"/>
+  <rect x="13" y="4" width="1" height="2" fill="#1D1324"/>
+  <rect x="9" y="5" width="1" height="2" fill="#1D1324"/>
+  <rect x="14" y="6" width="1" height="1" fill="#1D1324"/>
+  <rect x="8" y="7" width="1" height="1" fill="#1D1324"/>
+  <rect x="15" y="7" width="1" height="2" fill="#1D1324"/>
+  <rect x="6" y="8" width="2" height="1" fill="#1D1324"/>
+  <rect x="5" y="9" width="1" height="4" fill="#1D1324"/>
+  <rect x="16" y="9" width="1" height="1" fill="#1D1324"/>
+  <rect x="17" y="10" width="1" height="3" fill="#1D1324"/>
+  <rect x="6" y="13" width="1" height="1" fill="#1D1324"/>
+  <rect x="16" y="13" width="1" height="1" fill="#1D1324"/>
+  <rect x="7" y="14" width="1" height="1" fill="#1D1324"/>
+  <rect x="15" y="14" width="1" height="1" fill="#1D1324"/>
+
+  <!-- Outer flame (ember crimson-orange) -->
+  <rect x="11" y="4" width="2" height="1" fill="#E84A27"/>
+  <rect x="10" y="5" width="3" height="1" fill="#E84A27"/>
+  <rect x="10" y="6" width="4" height="1" fill="#E84A27"/>
+  <rect x="9" y="7" width="6" height="1" fill="#E84A27"/>
+  <rect x="8" y="8" width="7" height="1" fill="#E84A27"/>
+  <rect x="6" y="9" width="10" height="1" fill="#E84A27"/>
+  <rect x="6" y="10" width="11" height="3" fill="#E84A27"/>
+  <rect x="7" y="13" width="9" height="1" fill="#E84A27"/>
+  <rect x="8" y="14" width="7" height="1" fill="#E84A27"/>
+
+  <!-- Mid flame (campfire orange) -->
+  <rect x="11" y="6" width="2" height="1" fill="#FF8A3D"/>
+  <rect x="10" y="7" width="4" height="1" fill="#FF8A3D"/>
+  <rect x="9" y="8" width="5" height="1" fill="#FF8A3D"/>
+  <rect x="7" y="9" width="8" height="1" fill="#FF8A3D"/>
+  <rect x="7" y="10" width="9" height="3" fill="#FF8A3D"/>
+  <rect x="8" y="13" width="7" height="1" fill="#FF8A3D"/>
+  <rect x="9" y="14" width="5" height="1" fill="#FF8A3D"/>
+
+  <!-- Inner flame (pixel gold) -->
+  <rect x="11" y="8" width="2" height="1" fill="#FFD166"/>
+  <rect x="10" y="9" width="4" height="1" fill="#FFD166"/>
+  <rect x="9" y="10" width="6" height="3" fill="#FFD166"/>
+  <rect x="9" y="13" width="5" height="1" fill="#FFD166"/>
+  <rect x="10" y="14" width="3" height="1" fill="#FFD166"/>
+
+  <!-- Core spark (warm cream) -->
+  <rect x="11" y="10" width="2" height="1" fill="#FFF6D6"/>
+  <rect x="10" y="11" width="3" height="2" fill="#FFF6D6"/>
+  <rect x="11" y="13" width="2" height="1" fill="#FFF6D6"/>
+
+  <!-- Crossed pixel logs outline -->
+  <rect x="3" y="15" width="4" height="1" fill="#1D1324"/>
+  <rect x="17" y="15" width="4" height="1" fill="#1D1324"/>
+  <rect x="7" y="16" width="3" height="1" fill="#1D1324"/>
+  <rect x="14" y="16" width="3" height="1" fill="#1D1324"/>
+  <rect x="2" y="16" width="1" height="2" fill="#1D1324"/>
+  <rect x="21" y="16" width="1" height="2" fill="#1D1324"/>
+  <rect x="3" y="18" width="3" height="1" fill="#1D1324"/>
+  <rect x="18" y="18" width="3" height="1" fill="#1D1324"/>
+  <rect x="5" y="19" width="2" height="1" fill="#1D1324"/>
+  <rect x="17" y="19" width="2" height="1" fill="#1D1324"/>
+  <rect x="3" y="20" width="2" height="1" fill="#1D1324"/>
+  <rect x="19" y="20" width="2" height="1" fill="#1D1324"/>
+  <rect x="2" y="19" width="1" height="2" fill="#1D1324"/>
+  <rect x="21" y="19" width="1" height="2" fill="#1D1324"/>
+  <rect x="3" y="21" width="6" height="1" fill="#1D1324"/>
+  <rect x="15" y="21" width="6" height="1" fill="#1D1324"/>
+  <rect x="9" y="20" width="6" height="1" fill="#1D1324"/>
+
+  <!-- Back crossed log (top-right to bottom-left) -->
+  <rect x="17" y="16" width="3" height="2" fill="#7B462C"/>
+  <rect x="15" y="17" width="3" height="2" fill="#7B462C"/>
+  <rect x="12" y="17" width="4" height="2" fill="#5D3321"/>
+  <rect x="9" y="18" width="5" height="2" fill="#5D3321"/>
+  <rect x="6" y="19" width="4" height="2" fill="#7B462C"/>
+  <rect x="3" y="19" width="3" height="2" fill="#7B462C"/>
+  <rect x="19" y="16" width="2" height="2" fill="#D49B6A"/>
+  <rect x="20" y="17" width="1" height="1" fill="#A6653E"/>
+  <rect x="3" y="19" width="2" height="2" fill="#D49B6A"/>
+  <rect x="3" y="20" width="1" height="1" fill="#A6653E"/>
+  <rect x="16" y="16" width="3" height="1" fill="#A6653E"/>
+  <rect x="6" y="19" width="3" height="1" fill="#A6653E"/>
+
+  <!-- Front crossed log (top-left to bottom-right) -->
+  <rect x="3" y="16" width="4" height="2" fill="#7B462C"/>
+  <rect x="6" y="17" width="4" height="2" fill="#7B462C"/>
+  <rect x="10" y="18" width="4" height="2" fill="#7B462C"/>
+  <rect x="14" y="19" width="4" height="2" fill="#7B462C"/>
+  <rect x="17" y="19" width="4" height="2" fill="#7B462C"/>
+  <!-- Front log highlights & bark shadow -->
+  <rect x="5" y="16" width="3" height="1" fill="#A6653E"/>
+  <rect x="8" y="17" width="4" height="1" fill="#A6653E"/>
+  <rect x="12" y="18" width="4" height="1" fill="#A6653E"/>
+  <rect x="16" y="19" width="3" height="1" fill="#A6653E"/>
+  <rect x="5" y="18" width="3" height="1" fill="#4E2B1F"/>
+  <rect x="9" y="19" width="4" height="1" fill="#4E2B1F"/>
+  <rect x="13" y="20" width="5" height="1" fill="#4E2B1F"/>
+  <!-- Front log cut ends -->
+  <rect x="3" y="16" width="2" height="2" fill="#D49B6A"/>
+  <rect x="3" y="17" width="1" height="1" fill="#A6653E"/>
+  <rect x="19" y="19" width="2" height="2" fill="#D49B6A"/>
+  <rect x="20" y="20" width="1" height="1" fill="#A6653E"/>
+
+  <!-- Warm glowing coals nestled between logs -->
+  <rect x="9" y="15" width="6" height="1" fill="#E84A27"/>
+  <rect x="10" y="15" width="4" height="1" fill="#FF8A3D"/>
+  <rect x="11" y="15" width="2" height="1" fill="#FFD166"/>
+  <rect x="10" y="16" width="4" height="1" fill="#FF6B2B"/>
+  <rect x="11" y="16" width="2" height="1" fill="#FF8A3D"/>
+</svg>

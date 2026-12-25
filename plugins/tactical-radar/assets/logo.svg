@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Tactical Radar theme icon">
+  <defs>
+    <radialGradient id="hudBg" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#14222D"/>
+      <stop offset="68%" stop-color="#0D141B"/>
+      <stop offset="100%" stop-color="#090E12"/>
+    </radialGradient>
+    <linearGradient id="sweepWedge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="62%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bezelRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+      <stop offset="52%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F2A93B" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="hudClip">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hudClip)">
+    <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#hudBg)"/>
+
+    <!-- Subtle orthogonal crosshair axes -->
+    <g stroke="#7DD3FC" stroke-width="1" stroke-opacity="0.24">
+      <line x1="16" y1="64" x2="112" y2="64"/>
+      <line x1="64" y1="16" x2="64" y2="112"/>
+    </g>
+
+    <!-- Concentric radar range rings -->
+    <circle cx="64" cy="64" r="44" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.42"/>
+    <circle cx="64" cy="64" r="30" fill="none" stroke="#7DD3FC" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="3 3"/>
+    <circle cx="64" cy="64" r="16" fill="none" stroke="#7DD3FC" stroke-width="1" stroke-opacity="0.34"/>
+
+    <!-- Azimuth perimeter ticks (every 30 deg on r=44, C=276.46, step=23.04) -->
+    <circle cx="64" cy="64" r="44" fill="none" stroke="#7DD3FC" stroke-width="4.5" stroke-opacity="0.48"
+            stroke-dasharray="1.2 21.84" transform="rotate(-90 64 64)"/>
+
+    <!-- Clean sweeping radar sector wedge (from -52 deg to 0 deg, pointing 12 o'clock) -->
+    <path d="M64,64 L29.3,36.9 A44,44 0 0,1 64,20 Z" fill="url(#sweepWedge)"/>
+    <path d="M64,64 L48.9,22.7 A44,44 0 0,1 64,20 Z" fill="#38BDF8" fill-opacity="0.2"/>
+    <!-- Sharp leading scan ray -->
+    <line x1="64" y1="64" x2="64" y2="20" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Center reticle origin -->
+    <circle cx="64" cy="64" r="2.6" fill="#E2E8EE"/>
+
+    <!-- Precision telemetry ping targets -->
+    <circle cx="85" cy="43" r="2.6" fill="#F2A93B"/>
+    <circle cx="85" cy="43" r="6" fill="none" stroke="#F2A93B" stroke-width="1" stroke-opacity="0.48"/>
+    <circle cx="48" cy="79" r="2" fill="#38BDF8" fill-opacity="0.82"/>
+  </g>
+
+  <!-- Crisp telemetry housing border -->
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="none" stroke="url(#bezelRim)" stroke-width="2"/>
+</svg>

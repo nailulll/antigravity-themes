@@ -1,0 +1,62 @@
+{
+  "id": "synthwave-horizon-light",
+  "label": "Synthwave Horizon Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF4FA",
+    "foreground": "#221533",
+    "primary": "#C4256E",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#8A1E6A",
+    "sidebar": "#F1E6F3",
+    "card": "#FFFFFF",
+    "homeGlow": "#E86CA82E",
+    "border": "#5A2A6E2E",
+    "cardBorder": "#5A2A6E38",
+    "link": "#0C7489",
+    "success": "#0E7A5F",
+    "warning": "#9E5300",
+    "error": "#C21F4B",
+    "sidebarStrong": "#E9D8EC",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#5A2A6E59",
+    "cardBorderStrong": "#5A2A6E66"
+  },
+  "syntax": {
+    "comment": "#6E5887",
+    "punctuation": "#5E4775",
+    "property": "#0A667A",
+    "deleted": "#C21F4B",
+    "inserted": "#0E7A5F",
+    "tag": "#C4256E",
+    "constant": "#7C26B8",
+    "number": "#B03052",
+    "string": "#9E5300",
+    "attrName": "#7C26B8",
+    "builtin": "#0C7489",
+    "operator": "#B01E65",
+    "variable": "#221533",
+    "attrValue": "#9E5300",
+    "keyword": "#C4256E",
+    "function": "#0C7489",
+    "className": "#7C26B8",
+    "regex": "#0E7A5F"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 0.85
+    }
+  }
+}

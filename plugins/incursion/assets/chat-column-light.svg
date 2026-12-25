@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style><![CDATA[
+      @keyframes railPulseA {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.48; }
+      }
+      @keyframes railPulseB {
+        0%, 100% { opacity: 0.18; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes railSparkA {
+        0% { transform: translateY(34px); opacity: 0; }
+        20% { opacity: 0.56; }
+        82% { opacity: 0.32; }
+        100% { transform: translateY(-68px); opacity: 0; }
+      }
+      @keyframes railSparkB {
+        0% { transform: translateY(38px); opacity: 0; }
+        22% { opacity: 0.5; }
+        78% { opacity: 0.28; }
+        100% { transform: translateY(-74px); opacity: 0; }
+      }
+      .rail-pulse-a { animation: railPulseA 7.8s ease-in-out infinite; }
+      .rail-pulse-b { animation: railPulseB 9.6s ease-in-out -3.8s infinite; }
+      .rail-spark-a { animation: railSparkA 13s linear infinite; }
+      .rail-spark-b { animation: railSparkB 16s linear -5.8s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .rail-pulse-a, .rail-pulse-b, .rail-spark-a, .rail-spark-b {
+          animation: none !important;
+        }
+      }
+    ]]></style>
+
+    <!-- Strictly 2D radial gradients fading to 0 opacity completely inside bounds -->
+    <radialGradient id="edgeGlowLeftLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#117A4B" stop-opacity="0.065"/>
+      <stop offset="48%" stop-color="#6E827A" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#F3F5F4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="edgeGlowRightLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9E6316" stop-opacity="0.06"/>
+      <stop offset="48%" stop-color="#6E827A" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#F3F5F4" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="colVertFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="86%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="colFeatherMask">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#colVertFade)"/>
+    </mask>
+  </defs>
+
+  <!-- Whisper-soft metallic edge auras fully contained inside outer side rails -->
+  <ellipse cx="42" cy="480" rx="38" ry="370" fill="url(#edgeGlowLeftLight)"/>
+  <ellipse cx="1158" cy="520" rx="38" ry="370" fill="url(#edgeGlowRightLight)"/>
+
+  <g mask="url(#colFeatherMask)">
+    <!-- Left reading-column outer rail -->
+    <g class="rail-pulse-a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M36,150 L43,245 L30,342 L45,442 L34,548 L44,650 L32,756 L40,848"
+            stroke="#117A4B" stroke-width="1" opacity="0.5"/>
+      <path d="M30,342 L50,370" stroke="#117A4B" stroke-width="0.7" opacity="0.4"/>
+      <path d="M34,548 L52,576" stroke="#9E6316" stroke-width="0.75" opacity="0.42"/>
+      <path d="M44,650 L24,678" stroke="#687B74" stroke-width="0.7" opacity="0.34"/>
+    </g>
+    <g class="rail-spark-a">
+      <ellipse cx="38" cy="310" rx="1.1" ry="2" fill="#117A4B"/>
+      <ellipse cx="48" cy="520" rx="1" ry="1.9" fill="#B5751D"/>
+      <ellipse cx="34" cy="725" rx="1.1" ry="2" fill="#189B62"/>
+    </g>
+    <g class="rail-spark-b">
+      <ellipse cx="28" cy="430" rx="1" ry="1.8" fill="#B5751D"/>
+      <ellipse cx="46" cy="660" rx="1" ry="1.9" fill="#117A4B"/>
+    </g>
+
+    <!-- Right reading-column outer rail -->
+    <g class="rail-pulse-b" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1164,158 L1156,254 L1170,352 L1154,454 L1166,558 L1155,662 L1168,764 L1160,852"
+            stroke="#117A4B" stroke-width="1" opacity="0.46"/>
+      <path d="M1170,352 L1150,382" stroke="#9E6316" stroke-width="0.75" opacity="0.44"/>
+      <path d="M1166,558 L1148,584" stroke="#117A4B" stroke-width="0.7" opacity="0.38"/>
+      <path d="M1155,662 L1174,690" stroke="#687B74" stroke-width="0.7" opacity="0.34"/>
+    </g>
+    <g class="rail-spark-b">
+      <ellipse cx="1162" cy="295" rx="1.1" ry="2" fill="#B5751D"/>
+      <ellipse cx="1152" cy="505" rx="1.1" ry="2" fill="#117A4B"/>
+      <ellipse cx="1166" cy="715" rx="1.1" ry="2" fill="#9E6316"/>
+    </g>
+    <g class="rail-spark-a">
+      <ellipse cx="1172" cy="415" rx="1" ry="1.8" fill="#117A4B"/>
+      <ellipse cx="1154" cy="645" rx="1" ry="1.9" fill="#189B62"/>
+    </g>
+  </g>
+</svg>

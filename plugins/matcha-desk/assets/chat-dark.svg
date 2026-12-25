@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .leaf-rail-l {
+        animation: railSwayL 13s ease-in-out infinite alternate;
+        transform-origin: 0px 180px;
+      }
+      .leaf-rail-r {
+        animation: railSwayR 14.5s ease-in-out infinite alternate;
+        transform-origin: 1600px 640px;
+      }
+      .ambient-l {
+        animation: glowBreathA 10s ease-in-out infinite;
+      }
+      .ambient-r {
+        animation: glowBreathB 12s ease-in-out infinite;
+      }
+
+      @keyframes railSwayL {
+        0% { transform: rotate(-1.6deg); }
+        100% { transform: rotate(1.9deg); }
+      }
+      @keyframes railSwayR {
+        0% { transform: rotate(1.7deg); }
+        100% { transform: rotate(-1.8deg); }
+      }
+      @keyframes glowBreathA {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes glowBreathB {
+        0%, 100% { opacity: 0.96; }
+        50% { opacity: 0.72; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .leaf-rail-l, .leaf-rail-r, .ambient-l, .ambient-r {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="chatDarkCanvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131814"/>
+      <stop offset="18%" stop-color="#151A16"/>
+      <stop offset="100%" stop-color="#151A16"/>
+    </linearGradient>
+    <radialGradient id="topWarmWash" cx="50%" cy="0%" r="44%">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.055"/>
+      <stop offset="60%" stop-color="#D49A6A" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftLampEdge" cx="0%" cy="24%" r="34%">
+      <stop offset="0%" stop-color="#D49A6A" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#8CB87A" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightMatchaEdge" cx="100%" cy="72%" r="34%">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.13"/>
+      <stop offset="52%" stop-color="#D49A6A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Paper-calm dark pine-charcoal canvas -->
+  <rect width="1600" height="1000" fill="url(#chatDarkCanvas)"/>
+  <rect width="1600" height="1000" fill="url(#topWarmWash)"/>
+
+  <!-- Soft outer-rail ambient lamp & matcha glows -->
+  <rect class="ambient-l" x="0" y="0" width="320" height="720" fill="url(#leftLampEdge)"/>
+  <rect class="ambient-r" x="1280" y="280" width="320" height="720" fill="url(#rightMatchaEdge)"/>
+
+  <!-- Slow-swaying botanical leaf silhouettes strictly on left outer rail -->
+  <g class="leaf-rail-l" opacity="0.58">
+    <path d="M-8 165 Q68 205 142 274" fill="none" stroke="#324433" stroke-width="2" stroke-linecap="round"/>
+    <path d="M36 188 C18 164 28 136 56 146 C66 162 56 184 36 188 Z" fill="#2A3A2C"/>
+    <path d="M78 214 C62 238 74 268 100 256 C108 238 96 216 78 214 Z" fill="#314433"/>
+    <path d="M112 242 C104 218 122 200 144 212 C150 228 132 244 112 242 Z" fill="#384E39"/>
+    <!-- Second lower-left subtle twig -->
+    <path d="M-8 660 Q54 644 118 678" fill="none" stroke="#2D3D2E" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="42" cy="642" rx="16" ry="10" transform="rotate(-18 42 642)" fill="#273628"/>
+    <ellipse cx="82" cy="672" rx="15" ry="9.5" transform="rotate(20 82 672)" fill="#2E4030"/>
+  </g>
+
+  <!-- Slow-swaying botanical leaf silhouettes strictly on right outer rail -->
+  <g class="leaf-rail-r" opacity="0.58">
+    <path d="M1608 615 Q1530 650 1458 720" fill="none" stroke="#324433" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1562 638 C1580 612 1568 586 1542 596 C1532 612 1542 634 1562 638 Z" fill="#2A3A2C"/>
+    <path d="M1520 666 C1536 690 1524 720 1498 708 C1490 690 1502 668 1520 666 Z" fill="#314433"/>
+    <path d="M1486 694 C1494 670 1476 652 1454 664 C1448 680 1466 696 1486 694 Z" fill="#384E39"/>
+    <!-- Subtle upper-right leaf silhouette -->
+    <path d="M1608 195 Q1546 218 1492 262" fill="none" stroke="#2D3D2E" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="1556" cy="204" rx="16" ry="10" transform="rotate(20 1556 204)" fill="#273628"/>
+    <ellipse cx="1518" cy="242" rx="15" ry="9.5" transform="rotate(-22 1518 242)" fill="#2F4131"/>
+  </g>
+</svg>

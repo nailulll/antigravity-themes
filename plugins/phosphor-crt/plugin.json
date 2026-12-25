@@ -1,0 +1,7 @@
+{
+  "name": "phosphor-crt",
+  "displayName": "Phosphor CRT",
+  "description": "Paired Dark and Light UI themes inspired by 1980s P31 phosphor green/amber CRT terminals and vintage mainframe greenbar dot-matrix fanfold paper.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}

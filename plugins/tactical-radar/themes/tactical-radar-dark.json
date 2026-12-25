@@ -1,0 +1,62 @@
+{
+  "id": "tactical-radar-dark",
+  "label": "Tactical Radar Dark",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1014",
+    "foreground": "#E2E8EE",
+    "primary": "#F2A93B",
+    "primaryForeground": "#110E08",
+    "codeForeground": "#7DD3FC",
+    "sidebar": "#11181F",
+    "card": "#162029",
+    "sidebarStrong": "#141D26",
+    "cardStrong": "#1C2935",
+    "homeGlow": "#38BDF824",
+    "border": "#7DD3FC26",
+    "cardBorder": "#38BDF82E",
+    "borderStrong": "#7DD3FC42",
+    "cardBorderStrong": "#38BDF84D",
+    "link": "#38BDF8",
+    "success": "#4ADE80",
+    "warning": "#F2A93B",
+    "error": "#FB7185"
+  },
+  "syntax": {
+    "comment": "#8298AC",
+    "punctuation": "#9DB0C2",
+    "property": "#67C8F9",
+    "deleted": "#FB7185",
+    "inserted": "#5EEAD4",
+    "tag": "#F87C8D",
+    "constant": "#F2B552",
+    "number": "#F2B552",
+    "string": "#6EE7B7",
+    "attrName": "#F2B552",
+    "builtin": "#38BDF8",
+    "operator": "#B6C5D3",
+    "variable": "#E2E8EE",
+    "attrValue": "#6EE7B7",
+    "keyword": "#38BDF8",
+    "function": "#F2A93B",
+    "className": "#A5D8F3",
+    "regex": "#FB8A70"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

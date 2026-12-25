@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .halo-light-l {
+        animation: haloLightL 11s ease-in-out infinite;
+      }
+      .halo-light-r {
+        animation: haloLightR 13s ease-in-out infinite;
+      }
+      .mote-light-l {
+        animation: moteLightA 15s ease-in-out infinite alternate;
+      }
+      .mote-light-r {
+        animation: moteLightB 17s ease-in-out infinite alternate;
+      }
+
+      @keyframes haloLightL {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes haloLightR {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.62; }
+      }
+      @keyframes moteLightA {
+        0% { transform: translateY(-10px); opacity: 0.24; }
+        100% { transform: translateY(10px); opacity: 0.44; }
+      }
+      @keyframes moteLightB {
+        0% { transform: translateY(10px); opacity: 0.22; }
+        100% { transform: translateY(-10px); opacity: 0.42; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .halo-light-l, .halo-light-r, .mote-light-l, .mote-light-r {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <radialGradient id="topPaperSoft" cx="50%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.32"/>
+      <stop offset="58%" stop-color="#EFEAE0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftSageHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3E6B48" stop-opacity="0.055"/>
+      <stop offset="52%" stop-color="#D8D2C2" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightClayHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B35C3E" stop-opacity="0.05"/>
+      <stop offset="52%" stop-color="#D5DDD4" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="softLightFadeV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="lightFeatherMask">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#softLightFadeV)"/>
+    </mask>
+  </defs>
+
+  <!-- Imperceptible sunlit stationery sheen centered inside reading column -->
+  <ellipse cx="600" cy="70" rx="480" ry="110" fill="url(#topPaperSoft)" mask="url(#lightFeatherMask)"/>
+
+  <!-- Seamless feathered ambient halos strictly inside outer rails (zero hard edges) -->
+  <ellipse class="halo-light-l" cx="38" cy="310" rx="34" ry="210" fill="url(#leftSageHalo)"/>
+  <ellipse class="halo-light-r" cx="1162" cy="650" rx="34" ry="220" fill="url(#rightClayHalo)"/>
+
+  <!-- Ultra-delicate unclipped botanical pollen/paper motes along outer rails -->
+  <g mask="url(#lightFeatherMask)">
+    <g class="mote-light-l" fill="#6F9472">
+      <ellipse cx="26" cy="240" rx="1.8" ry="2.8" opacity="0.34"/>
+      <ellipse cx="40" cy="328" rx="1.5" ry="2.4" opacity="0.28"/>
+      <ellipse cx="24" cy="422" rx="1.6" ry="2.6" opacity="0.26"/>
+    </g>
+    <g class="mote-light-r" fill="#B35C3E">
+      <ellipse cx="1172" cy="545" rx="1.8" ry="2.8" opacity="0.28"/>
+      <ellipse cx="1158" cy="640" rx="1.5" ry="2.4" opacity="0.24"/>
+      <ellipse cx="1174" cy="735" rx="1.6" ry="2.6" opacity="0.22"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .lamp-glow {
+        animation: lampBreath 9s ease-in-out infinite;
+      }
+      .steam-1 {
+        animation: steamRiseA 11s ease-in-out infinite;
+      }
+      .steam-2 {
+        animation: steamRiseB 13.5s ease-in-out infinite;
+        animation-delay: -4.5s;
+      }
+      .steam-3 {
+        animation: steamRiseA 15s ease-in-out infinite;
+        animation-delay: -8s;
+      }
+      .branch-left {
+        animation: swayLeft 11.5s ease-in-out infinite alternate;
+        transform-origin: 0px 80px;
+      }
+      .branch-left-low {
+        animation: swayLeftLow 13.5s ease-in-out infinite alternate;
+        transform-origin: 0px 360px;
+      }
+      .branch-right {
+        animation: swayRight 12.2s ease-in-out infinite alternate;
+        transform-origin: 1600px 60px;
+      }
+      .mote-1 { animation: moteFloat 16s ease-in-out infinite; }
+      .mote-2 { animation: moteFloat 20s ease-in-out infinite; animation-delay: -7s; }
+      .mote-3 { animation: moteFloat 18s ease-in-out infinite; animation-delay: -12s; }
+
+      @keyframes lampBreath {
+        0%, 100% { opacity: 0.84; }
+        50% { opacity: 1; }
+      }
+      @keyframes steamRiseA {
+        0% { transform: translate(0px, 28px) scaleX(0.95); opacity: 0; }
+        22% { opacity: 0.42; }
+        65% { transform: translate(-12px, -55px) scaleX(1.06); opacity: 0.28; }
+        100% { transform: translate(8px, -130px) scaleX(1.12); opacity: 0; }
+      }
+      @keyframes steamRiseB {
+        0% { transform: translate(0px, 24px) scaleX(1.04); opacity: 0; }
+        24% { opacity: 0.34; }
+        68% { transform: translate(14px, -62px) scaleX(0.94); opacity: 0.22; }
+        100% { transform: translate(-6px, -145px) scaleX(1.1); opacity: 0; }
+      }
+      @keyframes swayLeft {
+        0% { transform: rotate(-1.6deg); }
+        100% { transform: rotate(2.1deg); }
+      }
+      @keyframes swayLeftLow {
+        0% { transform: rotate(1.4deg); }
+        100% { transform: rotate(-1.8deg); }
+      }
+      @keyframes swayRight {
+        0% { transform: rotate(1.8deg); }
+        100% { transform: rotate(-1.9deg); }
+      }
+      @keyframes moteFloat {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.22; }
+        50% { transform: translate(16px, -24px); opacity: 0.52; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .lamp-glow, .steam-1, .steam-2, .steam-3,
+        .branch-left, .branch-left-low, .branch-right,
+        .mote-1, .mote-2, .mote-3 {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="roomWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101511"/>
+      <stop offset="52%" stop-color="#151A16"/>
+      <stop offset="86%" stop-color="#19201A"/>
+      <stop offset="100%" stop-color="#151A16"/>
+    </linearGradient>
+    <radialGradient id="deskLampHalo" cx="18%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#F0C987" stop-opacity="0.26"/>
+      <stop offset="38%" stop-color="#D49A6A" stop-opacity="0.11"/>
+      <stop offset="72%" stop-color="#8CB87A" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cupAmbient" cx="84%" cy="54%" r="28%">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#D49A6A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#151A16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="woodDesk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#29231D"/>
+      <stop offset="18%" stop-color="#201C18"/>
+      <stop offset="100%" stop-color="#141814"/>
+    </linearGradient>
+    <linearGradient id="cupBody" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#4A4D45"/>
+      <stop offset="55%" stop-color="#353932"/>
+      <stop offset="100%" stop-color="#252924"/>
+    </linearGradient>
+    <linearGradient id="matchaRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8CB87A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5E8A54" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="steamStroke" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#E8E4D9" stop-opacity="0.05"/>
+      <stop offset="35%" stop-color="#E8E4D9" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#E8E4D9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep pine-charcoal evening room -->
+  <rect width="1600" height="900" fill="url(#roomWall)"/>
+
+  <!-- Cozy warm desk-lamp glow from upper-left -->
+  <g class="lamp-glow">
+    <rect width="1600" height="900" fill="url(#deskLampHalo)"/>
+    <!-- Minimalist wooden/brass lamp shade edge in far upper-left -->
+    <path d="M110 0 L245 0 L292 66 Q205 84 118 66 Z" fill="#231F1A" opacity="0.88"/>
+    <ellipse cx="205" cy="68" rx="80" ry="12" fill="#F0C67F" opacity="0.32"/>
+  </g>
+
+  <!-- Subtle matcha warmth behind ceramic cup area -->
+  <rect width="1600" height="900" fill="url(#cupAmbient)"/>
+
+  <!-- Soft drifting dust/warmth motes in lamp cone -->
+  <g fill="#E8D4A8">
+    <circle class="mote-1" cx="275" cy="185" r="2.2" opacity="0.32"/>
+    <circle class="mote-2" cx="385" cy="245" r="1.8" opacity="0.26"/>
+    <circle class="mote-3" cx="215" cy="310" r="2" opacity="0.28"/>
+  </g>
+
+  <!-- Cozy wooden desk shelf / tabletop edge (positioned above Home fade-out at 85%) -->
+  <g>
+    <path d="M1080 520 L1600 492 L1600 900 L1035 900 Z" fill="url(#woodDesk)" opacity="0.92"/>
+    <line x1="1080" y1="520" x2="1600" y2="492" stroke="#D49A6A" stroke-width="1.5" opacity="0.24"/>
+    <!-- Subtle stationery notebook corner resting on left desk edge -->
+    <path d="M0 505 L310 530 L270 900 L0 900 Z" fill="#1E241E" opacity="0.82"/>
+    <line x1="0" y1="505" x2="310" y2="530" stroke="#8CB87A" stroke-width="1.2" opacity="0.20"/>
+    <path d="M32 548 L240 564 L228 650 L20 634 Z" fill="#283028" opacity="0.65"/>
+  </g>
+
+  <!-- Minimalist ceramic matcha cup (yunomi) in right corner -->
+  <g>
+    <!-- Soft shadow on desk -->
+    <ellipse cx="1348" cy="516" rx="68" ry="11" fill="#0B0E0C" opacity="0.65"/>
+    <!-- Wooden saucer/coaster -->
+    <ellipse cx="1346" cy="511" rx="60" ry="9" fill="#5E412D" opacity="0.82"/>
+    <!-- Ceramic cup silhouette -->
+    <path d="M1298 424 C1298 482 1312 508 1346 508 C1380 508 1394 482 1394 424 Z" fill="url(#cupBody)" stroke="#5E655A" stroke-width="1.1"/>
+    <!-- Subtle handmade stoneware ridge -->
+    <path d="M1302 456 Q1346 467 1390 456" fill="none" stroke="#6B7366" stroke-width="1" opacity="0.45"/>
+    <!-- Cup rim and matcha surface -->
+    <ellipse cx="1346" cy="424" rx="48" ry="11.5" fill="#464B43" stroke="#7A8275" stroke-width="1"/>
+    <ellipse cx="1346" cy="424.5" rx="42" ry="8.5" fill="url(#matchaRim)"/>
+
+    <!-- Delicate slow-curling steam rising into upper-right calm air -->
+    <path class="steam-1" d="M1332 406 C1320 368 1352 340 1334 294 C1320 258 1344 228 1332 192" fill="none" stroke="url(#steamStroke)" stroke-width="3.2" stroke-linecap="round"/>
+    <path class="steam-2" d="M1358 402 C1372 362 1338 332 1356 286 C1368 250 1348 220 1362 184" fill="none" stroke="url(#steamStroke)" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="steam-3" d="M1344 398 C1336 355 1364 316 1345 270 C1334 240 1354 212 1346 176" fill="none" stroke="url(#steamStroke)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Gentle swaying botanical leaves framing outer left edge -->
+  <g class="branch-left" fill="#2A382B" opacity="0.88">
+    <path d="M-12 72 Q96 118 226 202" fill="none" stroke="#3B4D3C" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M46 98 C22 72 34 38 68 48 C82 64 70 92 46 98 Z" fill="#324434"/>
+    <path d="M98 124 C78 148 92 186 124 174 C136 154 122 128 98 124 Z" fill="#3B503C"/>
+    <path d="M132 142 C118 110 138 82 168 96 C178 118 158 140 132 142 Z" fill="#2E3F30"/>
+    <path d="M174 168 C156 196 174 232 204 218 C214 196 198 172 174 168 Z" fill="#3E543E"/>
+    <path d="M214 195 C210 172 232 158 252 174 C252 194 232 204 214 195 Z" fill="#4B664A" opacity="0.85"/>
+  </g>
+
+  <!-- Lower-left subtle eucalyptus sprig -->
+  <g class="branch-left-low" fill="#243126" opacity="0.72">
+    <path d="M-10 356 Q72 340 158 372" fill="none" stroke="#364737" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="48" cy="336" rx="18" ry="12" transform="rotate(-18 48 336)" fill="#2F4031"/>
+    <ellipse cx="88" cy="368" rx="17" ry="11" transform="rotate(24 88 368)" fill="#374C38"/>
+    <ellipse cx="128" cy="346" rx="15" ry="10" transform="rotate(-12 128 346)" fill="#3C523D"/>
+    <ellipse cx="164" cy="376" rx="13" ry="8.5" transform="rotate(14 164 376)" fill="#455E45"/>
+  </g>
+
+  <!-- Gentle swaying botanical leaves framing outer right edge -->
+  <g class="branch-right" fill="#2A382B" opacity="0.86">
+    <path d="M1612 58 Q1495 104 1378 186" fill="none" stroke="#3B4D3C" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M1546 86 C1568 58 1554 28 1522 38 C1510 56 1522 82 1546 86 Z" fill="#334535"/>
+    <path d="M1496 112 C1516 138 1502 176 1470 164 C1458 144 1472 118 1496 112 Z" fill="#3C523D"/>
+    <path d="M1458 134 C1472 102 1450 74 1422 90 C1412 112 1432 132 1458 134 Z" fill="#2F4031"/>
+    <path d="M1418 160 C1434 188 1416 222 1388 208 C1378 186 1394 164 1418 160 Z" fill="#425942"/>
+    <path d="M1382 184 C1384 162 1362 150 1344 166 C1344 184 1364 194 1382 184 Z" fill="#4D684C" opacity="0.82"/>
+  </g>
+</svg>

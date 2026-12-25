@@ -1,0 +1,62 @@
+{
+  "id": "campfire-16bit-light",
+  "label": "Campfire 16-Bit Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3F7FC",
+    "foreground": "#1B2436",
+    "primary": "#2855B8",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#9E3F10",
+    "sidebar": "#E6EEF8",
+    "card": "#FBFDFF",
+    "sidebarStrong": "#DCE7F5",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#4C84E824",
+    "border": "#1B24361F",
+    "cardBorder": "#2855B824",
+    "borderStrong": "#1B24363D",
+    "cardBorderStrong": "#2855B842",
+    "link": "#C45B1A",
+    "success": "#1B7540",
+    "warning": "#9C5700",
+    "error": "#C9303E"
+  },
+  "syntax": {
+    "comment": "#5A6B84",
+    "punctuation": "#4C5D77",
+    "property": "#0E708A",
+    "deleted": "#C9303E",
+    "inserted": "#1B7540",
+    "tag": "#B54B14",
+    "constant": "#9C5700",
+    "number": "#B54B14",
+    "string": "#1B7540",
+    "attrName": "#9C5700",
+    "builtin": "#0E708A",
+    "operator": "#6B3FA0",
+    "variable": "#1B2436",
+    "attrValue": "#1B7540",
+    "keyword": "#6B3FA0",
+    "function": "#2855B8",
+    "className": "#9C5700",
+    "regex": "#B54B14"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "chem-pixel-lab",
+  "displayName": "Elemental (Chem Pixel Lab)",
+  "description": "Retro pixel-art Dark and Light themes inspired by chemical elements, periodic tiles, Bohr atoms, and bubbling lab glassware.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}

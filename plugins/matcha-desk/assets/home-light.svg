@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .shadow-sway-a {
+        animation: shadowSwayA 14s ease-in-out infinite alternate;
+        transform-origin: 0px 40px;
+      }
+      .shadow-sway-b {
+        animation: shadowSwayB 16s ease-in-out infinite alternate;
+        transform-origin: 1600px 60px;
+      }
+      .sprig-l {
+        animation: sprigSwayL 11s ease-in-out infinite alternate;
+        transform-origin: 0px 90px;
+      }
+      .sprig-r {
+        animation: sprigSwayR 12.5s ease-in-out infinite alternate;
+        transform-origin: 1600px 80px;
+      }
+      .light-steam-1 {
+        animation: lightSteamA 12s ease-in-out infinite;
+      }
+      .light-steam-2 {
+        animation: lightSteamB 14.5s ease-in-out infinite;
+        animation-delay: -5.5s;
+      }
+
+      @keyframes shadowSwayA {
+        0% { transform: rotate(-1.5deg) translateX(-6px); opacity: 0.72; }
+        100% { transform: rotate(2deg) translateX(8px); opacity: 0.92; }
+      }
+      @keyframes shadowSwayB {
+        0% { transform: rotate(1.6deg) translateX(6px); opacity: 0.68; }
+        100% { transform: rotate(-1.8deg) translateX(-8px); opacity: 0.88; }
+      }
+      @keyframes sprigSwayL {
+        0% { transform: rotate(-1.4deg); }
+        100% { transform: rotate(1.8deg); }
+      }
+      @keyframes sprigSwayR {
+        0% { transform: rotate(1.5deg); }
+        100% { transform: rotate(-1.7deg); }
+      }
+      @keyframes lightSteamA {
+        0% { transform: translate(0px, 24px); opacity: 0; }
+        25% { opacity: 0.42; }
+        70% { transform: translate(-10px, -54px); opacity: 0.24; }
+        100% { transform: translate(6px, -124px); opacity: 0; }
+      }
+      @keyframes lightSteamB {
+        0% { transform: translate(0px, 20px); opacity: 0; }
+        28% { opacity: 0.34; }
+        72% { transform: translate(12px, -58px); opacity: 0.18; }
+        100% { transform: translate(-6px, -132px); opacity: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .shadow-sway-a, .shadow-sway-b, .sprig-l, .sprig-r,
+        .light-steam-1, .light-steam-2 {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="paperCanvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF9F3"/>
+      <stop offset="50%" stop-color="#F6F4EC"/>
+      <stop offset="85%" stop-color="#EFECE2"/>
+      <stop offset="100%" stop-color="#F6F4EC"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F8EEDB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="morningGlow" cx="24%" cy="16%" r="44%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#F2EAD9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steamLight" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#9CA89A" stop-opacity="0.06"/>
+      <stop offset="38%" stop-color="#8B9989" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="deskLightEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFD7C6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ECE7DB" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm sunlit oat stationery paper canvas -->
+  <rect width="1600" height="900" fill="url(#paperCanvas)"/>
+  <rect width="1600" height="900" fill="url(#morningGlow)"/>
+
+  <!-- Tactile stationery micro-rules (ultra-faint horizontal laid-paper lines) -->
+  <g stroke="#D4CEBE" stroke-width="0.85" opacity="0.24">
+    <line x1="0" y1="115" x2="1600" y2="115"/>
+    <line x1="0" y1="255" x2="1600" y2="255"/>
+    <line x1="0" y1="395" x2="1600" y2="395"/>
+    <line x1="0" y1="535" x2="1600" y2="535"/>
+  </g>
+
+  <!-- Soft diagonal morning window-light shafts -->
+  <g opacity="0.65">
+    <polygon points="0,0 440,0 760,520 260,520" fill="url(#sunBeam)"/>
+    <polygon points="560,0 840,0 1120,460 820,460" fill="url(#sunBeam)" opacity="0.55"/>
+  </g>
+
+  <!-- Soft dappled botanical leaf shadows on stationery surface -->
+  <g class="shadow-sway-a" fill="#8C9989" opacity="0.13">
+    <ellipse cx="148" cy="146" rx="54" ry="22" transform="rotate(-24 148 146)"/>
+    <ellipse cx="222" cy="212" rx="48" ry="19" transform="rotate(18 222 212)"/>
+    <ellipse cx="105" cy="264" rx="44" ry="18" transform="rotate(-14 105 264)"/>
+    <ellipse cx="284" cy="138" rx="38" ry="16" transform="rotate(-32 284 138)"/>
+    <ellipse cx="186" cy="316" rx="42" ry="16" transform="rotate(22 186 316)"/>
+  </g>
+  <g class="shadow-sway-b" fill="#8C9989" opacity="0.11">
+    <ellipse cx="1450" cy="168" rx="52" ry="20" transform="rotate(24 1450 168)"/>
+    <ellipse cx="1376" cy="236" rx="46" ry="18" transform="rotate(-20 1376 236)"/>
+    <ellipse cx="1496" cy="292" rx="42" ry="16" transform="rotate(16 1496 292)"/>
+    <ellipse cx="1312" cy="154" rx="36" ry="15" transform="rotate(30 1312 154)"/>
+  </g>
+
+  <!-- Subtle wooden desk edge and ceramic matcha cup motif in right corner -->
+  <g>
+    <path d="M1125 516 L1600 490 L1600 900 L1085 900 Z" fill="url(#deskLightEdge)"/>
+    <line x1="1125" y1="516" x2="1600" y2="490" stroke="#B35C3E" stroke-width="1.2" opacity="0.18"/>
+    <!-- Subtle saucer shadow -->
+    <ellipse cx="1352" cy="511" rx="58" ry="8.5" fill="#C4B9A5" opacity="0.45"/>
+    <!-- Minimalist ceramic stoneware cup in airy muted tones -->
+    <path d="M1308 428 C1308 480 1322 504 1352 504 C1382 504 1396 480 1396 428 Z" fill="#EFEBE0" stroke="#B8B09E" stroke-width="1.3"/>
+    <ellipse cx="1352" cy="428" rx="44" ry="10.5" fill="#F8F5EC" stroke="#B8B09E" stroke-width="1.2"/>
+    <ellipse cx="1352" cy="428.5" rx="37.5" ry="7.6" fill="#5D8C63" opacity="0.62"/>
+    <!-- Subtle curling morning steam wisps -->
+    <path class="light-steam-1" d="M1339 412 C1328 378 1356 350 1341 308 C1329 274 1350 246 1340 212" fill="none" stroke="url(#steamLight)" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="light-steam-2" d="M1364 408 C1376 372 1346 344 1362 300 C1372 268 1354 240 1366 206" fill="none" stroke="url(#steamLight)" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Calm botanical sprigs framing outer left edge -->
+  <g class="sprig-l" opacity="0.52">
+    <path d="M-10 82 Q92 126 218 206" fill="none" stroke="#5A7A5F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M44 106 C22 80 34 48 66 58 C80 74 68 100 44 106 Z" fill="#6F9472"/>
+    <path d="M96 130 C78 154 90 190 122 178 C134 158 120 134 96 130 Z" fill="#82A884"/>
+    <path d="M130 148 C116 118 136 90 164 104 C174 126 154 146 130 148 Z" fill="#638767"/>
+    <path d="M170 174 C154 200 170 234 200 220 C210 198 194 176 170 174 Z" fill="#8FB38E"/>
+    <path d="M210 198 C206 176 228 164 246 178 C246 196 226 206 210 198 Z" fill="#A0BF9D"/>
+  </g>
+
+  <!-- Calm botanical sprigs framing outer right edge -->
+  <g class="sprig-r" opacity="0.50">
+    <path d="M1610 74 Q1498 118 1384 196" fill="none" stroke="#5A7A5F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M1548 100 C1570 74 1556 44 1526 54 C1514 72 1524 96 1548 100 Z" fill="#739876"/>
+    <path d="M1498 126 C1518 150 1504 186 1474 174 C1462 154 1476 130 1498 126 Z" fill="#86AB87"/>
+    <path d="M1462 146 C1476 116 1456 90 1428 104 C1418 126 1438 144 1462 146 Z" fill="#668A6A"/>
+    <path d="M1422 172 C1438 198 1422 230 1394 218 C1384 196 1400 176 1422 172 Z" fill="#92B591"/>
+    <path d="M1386 194 C1388 172 1366 162 1350 176 C1350 192 1370 202 1386 194 Z" fill="#A3C2A0"/>
+  </g>
+</svg>

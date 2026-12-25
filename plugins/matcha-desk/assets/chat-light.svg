@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .sprig-chat-l {
+        animation: chatSwayL 13.5s ease-in-out infinite alternate;
+        transform-origin: 0px 185px;
+      }
+      .sprig-chat-r {
+        animation: chatSwayR 15s ease-in-out infinite alternate;
+        transform-origin: 1600px 640px;
+      }
+      .sun-rail {
+        animation: sunBreath 12s ease-in-out infinite;
+      }
+
+      @keyframes chatSwayL {
+        0% { transform: rotate(-1.5deg); }
+        100% { transform: rotate(1.7deg); }
+      }
+      @keyframes chatSwayR {
+        0% { transform: rotate(1.6deg); }
+        100% { transform: rotate(-1.7deg); }
+      }
+      @keyframes sunBreath {
+        0%, 100% { opacity: 0.74; }
+        50% { opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .sprig-chat-l, .sprig-chat-r, .sun-rail {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="chatWashiPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F2"/>
+      <stop offset="16%" stop-color="#F6F4EC"/>
+      <stop offset="100%" stop-color="#F6F4EC"/>
+    </linearGradient>
+    <radialGradient id="topPaperSheen" cx="50%" cy="0%" r="44%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#EFEBE0" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftSunRail" cx="0%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#E8D7B8" stop-opacity="0.24"/>
+      <stop offset="52%" stop-color="#3E6B48" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightClayRail" cx="100%" cy="74%" r="34%">
+      <stop offset="0%" stop-color="#B35C3E" stop-opacity="0.075"/>
+      <stop offset="52%" stop-color="#3E6B48" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#F6F4EC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Calm warm oat stationery paper canvas -->
+  <rect width="1600" height="1000" fill="url(#chatWashiPaper)"/>
+  <rect width="1600" height="1000" fill="url(#topPaperSheen)"/>
+
+  <!-- Whisper-fine laid stationery lines (imperceptible behind prose) -->
+  <g stroke="#D9D4C4" stroke-width="0.75" opacity="0.16">
+    <line x1="0" y1="220" x2="1600" y2="220"/>
+    <line x1="0" y1="560" x2="1600" y2="560"/>
+    <line x1="0" y1="880" x2="1600" y2="880"/>
+  </g>
+
+  <!-- Soft ambient sunlight & sage washes strictly on outer rails -->
+  <g class="sun-rail">
+    <rect x="0" y="0" width="320" height="720" fill="url(#leftSunRail)"/>
+    <rect x="1280" y="280" width="320" height="720" fill="url(#rightClayRail)"/>
+  </g>
+
+  <!-- Slow-swaying leaf silhouettes strictly on left outer rail -->
+  <g class="sprig-chat-l" opacity="0.34">
+    <path d="M-8 170 Q66 208 138 274" fill="none" stroke="#5A7A5F" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M36 192 C18 168 28 142 54 152 C64 166 54 188 36 192 Z" fill="#6F9472"/>
+    <path d="M76 218 C62 240 72 270 98 258 C106 240 94 220 76 218 Z" fill="#82A884"/>
+    <path d="M110 246 C102 222 120 206 140 218 C146 232 128 248 110 246 Z" fill="#92B591"/>
+    <!-- Lower-left soft botanical shadow -->
+    <path d="M-8 670 Q54 654 116 686" fill="none" stroke="#6E8770" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="42" cy="652" rx="16" ry="10" transform="rotate(-18 42 652)" fill="#88A188"/>
+    <ellipse cx="80" cy="680" rx="15" ry="9.5" transform="rotate(20 80 680)" fill="#9BB39A"/>
+  </g>
+
+  <!-- Slow-swaying leaf silhouettes strictly on right outer rail -->
+  <g class="sprig-chat-r" opacity="0.34">
+    <path d="M1608 620 Q1532 654 1462 722" fill="none" stroke="#5A7A5F" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M1562 642 C1580 616 1568 592 1544 602 C1534 616 1544 638 1562 642 Z" fill="#6F9472"/>
+    <path d="M1522 670 C1536 694 1526 722 1500 710 C1492 694 1504 672 1522 670 Z" fill="#82A884"/>
+    <path d="M1488 698 C1496 674 1478 656 1458 668 C1452 684 1470 700 1488 698 Z" fill="#92B591"/>
+    <!-- Upper-right soft botanical shadow -->
+    <path d="M1608 195 Q1546 218 1492 260" fill="none" stroke="#6E8770" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="1556" cy="204" rx="16" ry="10" transform="rotate(20 1556 204)" fill="#88A188"/>
+    <ellipse cx="1518" cy="242" rx="15" ry="9.5" transform="rotate(-22 1518 242)" fill="#9BB39A"/>
+  </g>
+</svg>

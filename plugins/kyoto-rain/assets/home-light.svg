@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .mist-a {
+        animation: mistA 32s ease-in-out infinite alternate;
+      }
+      .mist-b {
+        animation: mistB 40s ease-in-out infinite alternate;
+      }
+      .rain-mist {
+        animation: rainMist 4.6s linear infinite;
+      }
+      .rain-mist-far {
+        animation: rainMistFar 6.2s linear infinite;
+      }
+      .petal-l1 { animation: petalFloatA 20s linear infinite; }
+      .petal-l2 { animation: petalFloatB 24s linear infinite; animation-delay: -7s; }
+      .petal-l3 { animation: petalFloatA 27s linear infinite; animation-delay: -14s; }
+      .petal-l4 { animation: petalFloatB 22s linear infinite; animation-delay: -4s; }
+      .petal-l5 { animation: petalFloatA 25s linear infinite; animation-delay: -18s; }
+      .lantern-soft {
+        animation: softGlow 7.5s ease-in-out infinite;
+      }
+
+      @keyframes mistA {
+        0% { transform: translateX(-36px); opacity: 0.72; }
+        100% { transform: translateX(36px); opacity: 0.92; }
+      }
+      @keyframes mistB {
+        0% { transform: translateX(30px); opacity: 0.58; }
+        100% { transform: translateX(-30px); opacity: 0.82; }
+      }
+      @keyframes rainMist {
+        0% { transform: translate(0px, -130px); }
+        100% { transform: translate(-48px, 195px); }
+      }
+      @keyframes rainMistFar {
+        0% { transform: translate(0px, -100px); }
+        100% { transform: translate(-36px, 155px); }
+      }
+      @keyframes petalFloatA {
+        0% { transform: translate(90px, -35px) rotate(0deg); opacity: 0; }
+        14% { opacity: 0.65; }
+        52% { transform: translate(-55px, 245px) rotate(120deg); opacity: 0.55; }
+        86% { opacity: 0.28; }
+        100% { transform: translate(-195px, 490px) rotate(245deg); opacity: 0; }
+      }
+      @keyframes petalFloatB {
+        0% { transform: translate(75px, -25px) rotate(20deg); opacity: 0; }
+        16% { opacity: 0.58; }
+        54% { transform: translate(-80px, 230px) rotate(-105deg); opacity: 0.48; }
+        88% { opacity: 0.22; }
+        100% { transform: translate(-215px, 470px) rotate(-225deg); opacity: 0; }
+      }
+      @keyframes softGlow {
+        0%, 100% { opacity: 0.68; }
+        50% { opacity: 0.88; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .mist-a, .mist-b, .rain-mist, .rain-mist-far,
+        .petal-l1, .petal-l2, .petal-l3, .petal-l4, .petal-l5, .lantern-soft {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <linearGradient id="washiSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="46%" stop-color="#F6F3EC"/>
+      <stop offset="80%" stop-color="#EFEADF"/>
+      <stop offset="100%" stop-color="#F6F3EC"/>
+    </linearGradient>
+    <radialGradient id="morningSun" cx="62%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#F7E8D8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9D0D6" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#EFEADF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8C0C4" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#EDE7DA" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="mistLayer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F3" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#FAF8F3" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="woodEave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#756E64" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#8A8276" stop-opacity="0.24"/>
+    </linearGradient>
+    <radialGradient id="vermilionGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C44530" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#D97A5F" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm washi paper morning canvas -->
+  <rect width="1600" height="900" fill="url(#washiSky)"/>
+  <rect width="1600" height="900" fill="url(#morningSun)"/>
+
+  <!-- Whisper-fine washi paper fiber lines -->
+  <g stroke="#CFC6B4" stroke-width="0.9" opacity="0.22">
+    <line x1="0" y1="128" x2="1600" y2="128"/>
+    <line x1="0" y1="274" x2="1600" y2="274"/>
+    <line x1="0" y1="432" x2="1600" y2="432"/>
+  </g>
+
+  <!-- Distant Kyoto Higashiyama mountain ridges in sumi-ink wash -->
+  <path d="M0 398 Q230 302 490 348 T980 322 T1380 356 T1600 318 L1600 900 L0 900 Z" fill="url(#hillFar)"/>
+  <path d="M0 456 Q260 395 560 428 T1120 408 T1600 442 L1600 900 L0 900 Z" fill="url(#hillMid)"/>
+
+  <!-- Soft drifting morning mist (far) -->
+  <g class="mist-a">
+    <rect x="-80" y="310" width="1760" height="170" fill="url(#mistLayer)"/>
+    <ellipse cx="470" cy="402" rx="420" ry="54" fill="#FCFBF7" opacity="0.62"/>
+    <ellipse cx="1180" cy="378" rx="460" ry="60" fill="#FCFBF7" opacity="0.58"/>
+  </g>
+
+  <!-- Faint distant pagoda silhouette emerging from morning mist -->
+  <g fill="#7F878E" opacity="0.30">
+    <rect x="1229" y="212" width="3.5" height="44" rx="1"/>
+    <path d="M1196 270 Q1231 260 1266 270 L1257 274 L1205 274 Z"/>
+    <rect x="1214" y="273" width="34" height="19"/>
+    <path d="M1190 298 Q1231 287 1272 298 L1262 303 L1200 303 Z"/>
+    <rect x="1210" y="302" width="42" height="22"/>
+    <path d="M1182 331 Q1231 319 1280 331 L1268 336 L1194 336 Z"/>
+    <rect x="1205" y="335" width="52" height="26"/>
+    <path d="M1174 368 Q1231 354 1288 368 L1274 374 L1188 374 Z"/>
+    <rect x="1199" y="373" width="64" height="82"/>
+  </g>
+
+  <!-- Airy wooden eaves framing the left and right edges -->
+  <g fill="url(#woodEave)">
+    <!-- Top-left wooden eave -->
+    <path d="M0 0 L325 0 Q222 52 96 82 L0 94 Z"/>
+    <path d="M0 91 Q118 76 244 44" fill="none" stroke="#6B6358" stroke-width="1.6" opacity="0.45"/>
+    <!-- Top-right wooden eave -->
+    <path d="M1600 0 L1275 0 Q1378 52 1504 82 L1600 94 Z"/>
+    <path d="M1600 91 Q1482 76 1356 44" fill="none" stroke="#6B6358" stroke-width="1.6" opacity="0.45"/>
+    <!-- Lower-left distant roofline -->
+    <path d="M0 448 Q165 478 330 498 L314 508 L0 508 Z" opacity="0.72"/>
+    <rect x="0" y="506" width="270" height="394" opacity="0.45"/>
+    <!-- Lower-right distant roofline -->
+    <path d="M1600 462 Q1445 488 1295 508 L1312 518 L1600 518 Z" opacity="0.72"/>
+    <rect x="1335" y="516" width="265" height="384" opacity="0.45"/>
+  </g>
+
+  <!-- Subtle traditional vermilion paper-lantern accents under side eaves -->
+  <g class="lantern-soft">
+    <circle cx="152" cy="160" r="78" fill="url(#vermilionGlow)"/>
+    <line x1="152" y1="74" x2="152" y2="132" stroke="#7A7267" stroke-width="1.6" opacity="0.6"/>
+    <ellipse cx="152" cy="158" rx="15" ry="21" fill="#D4654E" opacity="0.58"/>
+    <rect x="144" y="135" width="16" height="3.8" rx="1.8" fill="#595249" opacity="0.65"/>
+    <rect x="145.5" y="177" width="13" height="3.5" rx="1.6" fill="#595249" opacity="0.65"/>
+
+    <circle cx="1448" cy="166" r="78" fill="url(#vermilionGlow)"/>
+    <line x1="1448" y1="74" x2="1448" y2="138" stroke="#7A7267" stroke-width="1.6" opacity="0.6"/>
+    <ellipse cx="1448" cy="164" rx="15" ry="21" fill="#D4654E" opacity="0.54"/>
+    <rect x="1440" y="141" width="16" height="3.8" rx="1.8" fill="#595249" opacity="0.65"/>
+    <rect x="1441.5" y="183" width="13" height="3.5" rx="1.6" fill="#595249" opacity="0.65"/>
+  </g>
+
+  <!-- Soft drifting morning mist (near) -->
+  <g class="mist-b">
+    <rect x="-80" y="425" width="1760" height="190" fill="url(#mistLayer)"/>
+    <ellipse cx="320" cy="510" rx="390" ry="48" fill="#FCFBF7" opacity="0.68"/>
+    <ellipse cx="1270" cy="498" rx="410" ry="52" fill="#FCFBF7" opacity="0.66"/>
+  </g>
+
+  <!-- Faint drifting morning rain mist streaks -->
+  <g class="rain-mist-far" stroke="#7C8D9E" stroke-width="0.95" stroke-linecap="round" opacity="0.14">
+    <line x1="140" y1="40" x2="122" y2="112"/>
+    <line x1="350" y1="100" x2="332" y2="172"/>
+    <line x1="590" y1="55" x2="572" y2="127"/>
+    <line x1="840" y1="115" x2="822" y2="187"/>
+    <line x1="1095" y1="45" x2="1077" y2="117"/>
+    <line x1="1340" y1="105" x2="1322" y2="177"/>
+    <line x1="1520" y1="60" x2="1502" y2="132"/>
+    <line x1="250" y1="270" x2="232" y2="342"/>
+    <line x1="710" y1="285" x2="692" y2="357"/>
+    <line x1="1210" y1="265" x2="1192" y2="337"/>
+    <line x1="460" y1="435" x2="442" y2="507"/>
+    <line x1="990" y1="425" x2="972" y2="497"/>
+  </g>
+  <g class="rain-mist" stroke="#6E8296" stroke-width="1.1" stroke-linecap="round" opacity="0.16">
+    <line x1="210" y1="15" x2="188" y2="100"/>
+    <line x1="485" y1="85" x2="463" y2="170"/>
+    <line x1="775" y1="30" x2="753" y2="115"/>
+    <line x1="1040" y1="95" x2="1018" y2="180"/>
+    <line x1="1385" y1="35" x2="1363" y2="120"/>
+    <line x1="315" y1="245" x2="293" y2="330"/>
+    <line x1="910" y1="255" x2="888" y2="340"/>
+    <line x1="1465" y1="240" x2="1443" y2="325"/>
+    <line x1="615" y1="410" x2="593" y2="495"/>
+    <line x1="1155" y1="420" x2="1133" y2="505"/>
+  </g>
+
+  <!-- Subtle floating sakura petals -->
+  <g fill="#D98B9E">
+    <g class="petal-l1">
+      <path d="M275 76 C280.5 71.5 286.8 73.5 287.6 79 C284.4 79.4 283.3 81 283.6 83 C278.2 83.4 273.8 80 275 76 Z" opacity="0.62"/>
+    </g>
+    <g class="petal-l2">
+      <path d="M620 48 C624.8 44.2 630.2 46 631 50.8 C628.2 51.1 627.2 52.5 627.5 54.2 C622.8 54.5 619 51.5 620 48 Z" fill="#E3A4B3" opacity="0.58"/>
+    </g>
+    <g class="petal-l3">
+      <path d="M1015 62 C1020.2 58 1026 59.8 1026.8 64.8 C1023.9 65.1 1022.9 66.6 1023.2 68.4 C1018.2 68.8 1014.1 65.6 1015 62 Z" opacity="0.56"/>
+    </g>
+    <g class="petal-l4">
+      <path d="M1345 96 C1350.5 91.5 1356.8 93.8 1357.6 99.2 C1354.4 99.6 1353.3 101.2 1353.6 103.2 C1348.2 103.6 1343.8 100.2 1345 96 Z" fill="#E3A4B3" opacity="0.64"/>
+    </g>
+    <g class="petal-l5">
+      <path d="M455 152 C459.8 148.2 465.2 150 466 154.8 C463.2 155.1 462.2 156.5 462.5 158.2 C457.8 158.5 454 155.5 455 152 Z" opacity="0.52"/>
+    </g>
+  </g>
+</svg>

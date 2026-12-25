@@ -1,0 +1,62 @@
+{
+  "id": "matcha-desk-light",
+  "label": "Matcha Desk Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F4EC",
+    "foreground": "#232B24",
+    "primary": "#3E6B48",
+    "primaryForeground": "#FBFBF7",
+    "codeForeground": "#245B50",
+    "sidebar": "#ECE8DC",
+    "card": "#FAF8F2",
+    "homeGlow": "#3E6B481A",
+    "border": "#363D341F",
+    "cardBorder": "#363D3424",
+    "link": "#B35C3E",
+    "success": "#2E6642",
+    "warning": "#8F5614",
+    "error": "#AD3B2E",
+    "sidebarStrong": "#E3DFD1",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#363D3440",
+    "cardBorderStrong": "#363D344A"
+  },
+  "syntax": {
+    "comment": "#626A60",
+    "punctuation": "#505952",
+    "property": "#245B50",
+    "deleted": "#AD3B2E",
+    "inserted": "#2F6642",
+    "tag": "#A34E34",
+    "constant": "#8C5318",
+    "number": "#915616",
+    "string": "#32633D",
+    "attrName": "#7D4F1B",
+    "builtin": "#255866",
+    "operator": "#424C44",
+    "variable": "#232B24",
+    "attrValue": "#32633D",
+    "keyword": "#A64A32",
+    "function": "#285952",
+    "className": "#6B4568",
+    "regex": "#784256"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

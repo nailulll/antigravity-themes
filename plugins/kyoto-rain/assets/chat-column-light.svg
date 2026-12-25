@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .col-mist-rain {
+        animation: colMistFall 5.2s linear infinite;
+      }
+      .col-mist-l {
+        animation: colMistBreathL 10s ease-in-out infinite;
+      }
+      .col-mist-r {
+        animation: colMistBreathR 11.5s ease-in-out infinite;
+      }
+
+      @keyframes colMistFall {
+        0% { transform: translateY(-125px); }
+        100% { transform: translateY(165px); }
+      }
+      @keyframes colMistBreathL {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes colMistBreathR {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.62; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .col-mist-rain, .col-mist-l, .col-mist-r {
+          animation: none !important;
+          animation-play-state: paused !important;
+        }
+      }
+    </style>
+
+    <radialGradient id="colLightTop" cx="50%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#EFE9DB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftLightOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C44530" stop-opacity="0.052"/>
+      <stop offset="52%" stop-color="#D8CFC0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightLightOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#36527A" stop-opacity="0.05"/>
+      <stop offset="52%" stop-color="#D5DCE2" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lightRainFadeV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="lightRainMask">
+      <rect x="0" y="0" width="1200" height="1000" fill="url(#lightRainFadeV)"/>
+    </mask>
+  </defs>
+
+  <!-- Center reading column stays completely calm and distraction-free -->
+  <ellipse cx="600" cy="70" rx="480" ry="115" fill="url(#colLightTop)" mask="url(#lightRainMask)"/>
+
+  <!-- Seamless feathered morning mist & vermilion/indigo halos strictly inside outer rails -->
+  <ellipse class="col-mist-l" cx="38" cy="320" rx="34" ry="215" fill="url(#leftLightOrb)"/>
+  <ellipse class="col-mist-r" cx="1162" cy="640" rx="34" ry="220" fill="url(#rightLightOrb)"/>
+
+  <!-- Faint vertical-feathered morning rain mist streaks strictly inside outer rails -->
+  <g mask="url(#lightRainMask)">
+    <g class="col-mist-rain" stroke="#6E8296" stroke-width="0.95" stroke-linecap="round" opacity="0.13">
+      <line x1="24" y1="65" x2="21" y2="140"/>
+      <line x1="44" y1="230" x2="41" y2="305"/>
+      <line x1="28" y1="430" x2="25" y2="505"/>
+      <line x1="46" y1="615" x2="43" y2="690"/>
+      <line x1="30" y1="795" x2="27" y2="870"/>
+
+      <line x1="1174" y1="100" x2="1171" y2="175"/>
+      <line x1="1156" y1="285" x2="1153" y2="360"/>
+      <line x1="1176" y1="485" x2="1173" y2="560"/>
+      <line x1="1158" y1="670" x2="1155" y2="745"/>
+      <line x1="1170" y1="835" x2="1167" y2="910"/>
+    </g>
+  </g>
+</svg>

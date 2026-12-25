@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes railGlideDark {
+      0%   { transform: translateY(110px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      50%  { transform: translateY(450px); opacity: 0.92; }
+      88%  { opacity: 0.72; }
+      100% { transform: translateY(790px); opacity: 0; }
+    }
+    @keyframes railGlideDarkRev {
+      0%   { transform: translateY(790px); opacity: 0; }
+      12%  { opacity: 0.68; }
+      50%  { transform: translateY(450px); opacity: 0.88; }
+      88%  { opacity: 0.68; }
+      100% { transform: translateY(110px); opacity: 0; }
+    }
+    .glide-l {
+      animation: railGlideDark 18s ease-in-out infinite;
+      will-change: transform, opacity;
+    }
+    .glide-r {
+      animation: railGlideDarkRev 18s ease-in-out infinite -9s;
+      will-change: transform, opacity;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glide-l, .glide-r {
+        animation-play-state: paused !important;
+      }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="railLineCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38E8FF" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#38E8FF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38E8FF" stop-opacity="0.32"/>
+      <stop offset="85%" stop-color="#38E8FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38E8FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="railLineMag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4D9D" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FF4D9D" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#FF4D9D" stop-opacity="0.3"/>
+      <stop offset="82%" stop-color="#FF4D9D" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FF4D9D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean, matte, distraction-free reading surface -->
+  <rect x="0" y="0" width="1600" height="900" fill="#120C1F"/>
+
+  <!-- Outer Left Rail (strictly x <= 56) -->
+  <g>
+    <line x1="22" y1="40" x2="22" y2="860" stroke="url(#railLineCyan)" stroke-width="1"/>
+    <line x1="34" y1="80" x2="34" y2="820" stroke="url(#railLineMag)" stroke-width="1"/>
+    <!-- Subtle horizon ticks -->
+    <g stroke="#38E8FF" stroke-opacity="0.28" stroke-width="1">
+      <line x1="16" y1="150" x2="28" y2="150"/>
+      <line x1="16" y1="250" x2="28" y2="250"/>
+      <line x1="16" y1="350" x2="28" y2="350"/>
+      <line x1="12" y1="450" x2="42" y2="450" stroke="#FF4D9D" stroke-opacity="0.48"/>
+      <line x1="16" y1="550" x2="28" y2="550"/>
+      <line x1="16" y1="650" x2="28" y2="650"/>
+      <line x1="16" y1="750" x2="28" y2="750"/>
+    </g>
+    <!-- Slow-gliding perspective marker -->
+    <g class="glide-l">
+      <polygon points="22,-6 27,0 22,6 17,0" fill="none" stroke="#38E8FF" stroke-width="1.2"/>
+      <line x1="28" y1="0" x2="40" y2="0" stroke="#FFBD59" stroke-width="1.1" stroke-opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- Outer Right Rail (strictly x >= 1544) -->
+  <g>
+    <line x1="1578" y1="40" x2="1578" y2="860" stroke="url(#railLineCyan)" stroke-width="1"/>
+    <line x1="1566" y1="80" x2="1566" y2="820" stroke="url(#railLineMag)" stroke-width="1"/>
+    <!-- Subtle horizon ticks -->
+    <g stroke="#38E8FF" stroke-opacity="0.28" stroke-width="1">
+      <line x1="1572" y1="150" x2="1584" y2="150"/>
+      <line x1="1572" y1="250" x2="1584" y2="250"/>
+      <line x1="1572" y1="350" x2="1584" y2="350"/>
+      <line x1="1558" y1="450" x2="1588" y2="450" stroke="#FF4D9D" stroke-opacity="0.48"/>
+      <line x1="1572" y1="550" x2="1584" y2="550"/>
+      <line x1="1572" y1="650" x2="1584" y2="650"/>
+      <line x1="1572" y1="750" x2="1584" y2="750"/>
+    </g>
+    <!-- Slow-gliding perspective marker -->
+    <g class="glide-r">
+      <polygon points="1578,-6 1583,0 1578,6 1573,0" fill="none" stroke="#38E8FF" stroke-width="1.2"/>
+      <line x1="1560" y1="0" x2="1572" y2="0" stroke="#FFBD59" stroke-width="1.1" stroke-opacity="0.85"/>
+    </g>
+  </g>
+</svg>

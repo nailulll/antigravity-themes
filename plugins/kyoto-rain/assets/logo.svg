@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Kyoto Rain lantern and raindrop icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#192033"/>
+      <stop offset="100%" stop-color="#0E121C"/>
+    </linearGradient>
+    <radialGradient id="lanternHalo" cx="50%" cy="49%" r="44%">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#E07338" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#11141D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lanternBody" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FFF2C2"/>
+      <stop offset="42%" stop-color="#F5B449"/>
+      <stop offset="82%" stop-color="#D96B32"/>
+      <stop offset="100%" stop-color="#B8432A"/>
+    </radialGradient>
+    <linearGradient id="rainGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9BE0E6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8CD4DB" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#8CD4DB" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E58CA9" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square badge with ~10% built-in margin for clean contrast on both themes -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bgGrad)" stroke="url(#rimGrad)" stroke-width="2"/>
+
+  <!-- Subtle Kyoto eave arc at top -->
+  <path d="M24 34 Q64 26 104 34" fill="none" stroke="#36425E" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Warm ambient lantern glow -->
+  <circle cx="64" cy="63" r="42" fill="url(#lanternHalo)"/>
+
+  <!-- Fine rain streaks -->
+  <g stroke="#8CD4DB" stroke-linecap="round" opacity="0.45">
+    <line x1="34" y1="30" x2="29" y2="46" stroke-width="1.6"/>
+    <line x1="99" y1="32" x2="94" y2="48" stroke-width="1.6"/>
+    <line x1="30" y1="74" x2="26" y2="87" stroke-width="1.4" opacity="0.7"/>
+    <line x1="101" y1="68" x2="96" y2="82" stroke-width="1.5" opacity="0.8"/>
+  </g>
+
+  <!-- Stylized raindrops -->
+  <path d="M36 53 C36 53 31.5 60.5 31.5 64 C31.5 66.6 33.5 68.5 36 68.5 C38.5 68.5 40.5 66.6 40.5 64 C40.5 60.5 36 53 36 53 Z" fill="url(#rainGrad)"/>
+  <path d="M93 58 C93 58 89.2 64.2 89.2 67.2 C89.2 69.3 90.9 71 93 71 C95.1 71 96.8 69.3 96.8 67.2 C96.8 64.2 93 58 93 58 Z" fill="url(#rainGrad)" opacity="0.9"/>
+
+  <!-- Hanging cord -->
+  <line x1="64" y1="28" x2="64" y2="39" stroke="#C9B38C" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="64" cy="36" r="2.2" fill="#E8C688"/>
+
+  <!-- Chochin paper lantern body -->
+  <ellipse cx="64" cy="64" rx="20" ry="24" fill="url(#lanternBody)"/>
+
+  <!-- Bamboo rib curves -->
+  <g fill="none" stroke="#8C331E" stroke-width="1.2" opacity="0.42">
+    <path d="M46.5 54 Q64 58.5 81.5 54"/>
+    <path d="M44.3 64 Q64 68.8 83.7 64"/>
+    <path d="M46.5 74 Q64 78.5 81.5 74"/>
+  </g>
+
+  <!-- Inner warm candle highlight -->
+  <ellipse cx="64" cy="61" rx="7.5" ry="10.5" fill="#FFF7D6" opacity="0.55"/>
+
+  <!-- Lacquered top and bottom rims -->
+  <rect x="53" y="38.5" width="22" height="5" rx="2.5" fill="#231D1A" stroke="#5E4D42" stroke-width="0.9"/>
+  <rect x="54.5" y="84.5" width="19" height="4.5" rx="2.2" fill="#231D1A" stroke="#5E4D42" stroke-width="0.9"/>
+
+  <!-- Vermilion lantern tassel -->
+  <line x1="64" y1="89" x2="64" y2="95" stroke="#C44530" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 94 L60.8 103.5 M64 94 L64 104.5 M64 94 L67.2 103.5" stroke="#D9533D" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Drifting sakura petal accent -->
+  <path d="M84 43 C87 40 91 41.5 91.5 45 C89.5 45.2 88.8 46.2 89 47.5 C85.5 47.8 83 45.6 84 43 Z" fill="#E58CA9" opacity="0.92"/>
+  <path d="M40 87 C42.4 85 45.4 86 45.7 88.6 C44.2 88.8 43.7 89.5 43.8 90.5 C41.2 90.7 39.2 89 40 87 Z" fill="#E58CA9" opacity="0.72"/>
+</svg>

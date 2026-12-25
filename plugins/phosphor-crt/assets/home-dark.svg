@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .crt-sweep {
+        animation: sweep-down 10s linear infinite;
+      }
+      .osc-primary {
+        animation: wave-scroll 12s linear infinite;
+      }
+      .osc-secondary {
+        animation: wave-scroll-slow 18s linear infinite;
+      }
+      .term-cursor {
+        animation: cursor-blink 1.2s steps(2, start) infinite;
+      }
+      @keyframes sweep-down {
+        0% { transform: translateY(-220px); }
+        100% { transform: translateY(960px); }
+      }
+      @keyframes wave-scroll {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-400px); }
+      }
+      @keyframes wave-scroll-slow {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-400px); }
+      }
+      @keyframes cursor-blink {
+        0%, 49% { opacity: 0.88; }
+        50%, 100% { opacity: 0.08; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .crt-sweep,
+        .osc-primary,
+        .osc-secondary,
+        .term-cursor {
+          animation-play-state: paused !important;
+        }
+        .crt-sweep {
+          opacity: 0;
+        }
+        .term-cursor {
+          opacity: 0.75;
+        }
+      }
+    </style>
+
+    <radialGradient id="crt-glass" cx="50%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#112017"/>
+      <stop offset="55%" stop-color="#0A0F0C"/>
+      <stop offset="100%" stop-color="#060A08"/>
+    </radialGradient>
+
+    <linearGradient id="sweep-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#36E87F" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#36E87F" stop-opacity="0.025"/>
+      <stop offset="88%" stop-color="#36E87F" stop-opacity="0.065"/>
+      <stop offset="96%" stop-color="#9EEFC0" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#36E87F" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="osc-band-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="12%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="88%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <mask id="osc-edge-mask">
+      <rect x="0" y="0" width="1600" height="900" fill="url(#osc-band-fade)"/>
+    </mask>
+
+    <!-- Ultra-subtle full-bleed horizontal scanlines (~0.06 phosphor opacity) -->
+    <pattern id="crt-scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0.5" x2="4" y2="0.5" stroke="#36E87F" stroke-opacity="0.06" stroke-width="1"/>
+      <line x1="0" y1="2.5" x2="4" y2="2.5" stroke="#000000" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+
+    <!-- Subtle geometric crosshair graticule -->
+    <pattern id="crt-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 H0 V80" fill="none" stroke="#36E87F" stroke-opacity="0.032" stroke-width="1"/>
+      <path d="M77 80 H80 V77 M0 3 V0 H3" fill="none" stroke="#36E87F" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+
+    <!-- Lower oscilloscope fine graticule -->
+    <pattern id="osc-graticule" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#36E87F" stroke-opacity="0.075" stroke-width="1"/>
+      <line x1="20" y1="0" x2="20" y2="3" stroke="#36E87F" stroke-opacity="0.11" stroke-width="1"/>
+      <line x1="0" y1="20" x2="3" y2="20" stroke="#36E87F" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+
+    <!-- Repeating 400px period mathematical sine + calibration pulse trace -->
+    <g id="wave-unit-primary">
+      <path d="M0 0 C22 -24 44 -24 66 0 C88 24 110 24 132 0 L152 0 L164 -44 L176 38 L188 -22 L200 14 L212 0 L240 0 C266 -18 294 -18 320 0 C346 18 374 18 400 0" fill="none"/>
+    </g>
+    <g id="wave-unit-secondary">
+      <path d="M0 0 C33 16 67 16 100 0 C133 -16 167 -16 200 0 C233 16 267 16 300 0 C333 -16 367 -16 400 0" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- Base obsidian CRT glass -->
+  <rect width="1600" height="900" fill="url(#crt-glass)"/>
+
+  <!-- Full-field low-opacity technical graticule -->
+  <rect width="1600" height="900" fill="url(#crt-grid)"/>
+
+  <!-- Lower oscilloscope graticule panel near bottom edge (visible above Home fade) -->
+  <g mask="url(#osc-edge-mask)">
+    <rect x="64" y="510" width="1472" height="240" fill="#0D1811" fill-opacity="0.34"/>
+    <rect x="64" y="510" width="1472" height="240" fill="url(#osc-graticule)"/>
+    <line x1="64" y1="510" x2="1536" y2="510" stroke="#36E87F" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="64" y1="630" x2="1536" y2="630" stroke="#36E87F" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 5"/>
+    <line x1="64" y1="750" x2="1536" y2="750" stroke="#36E87F" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- Axis calibration ticks along zero-line -->
+    <g stroke="#36E87F" stroke-opacity="0.28" stroke-width="1">
+      <line x1="160" y1="624" x2="160" y2="636"/>
+      <line x1="320" y1="624" x2="320" y2="636"/>
+      <line x1="480" y1="624" x2="480" y2="636"/>
+      <line x1="640" y1="624" x2="640" y2="636"/>
+      <line x1="800" y1="618" x2="800" y2="642"/>
+      <line x1="960" y1="624" x2="960" y2="636"/>
+      <line x1="1120" y1="624" x2="1120" y2="636"/>
+      <line x1="1280" y1="624" x2="1280" y2="636"/>
+      <line x1="1440" y1="624" x2="1440" y2="636"/>
+    </g>
+
+    <!-- Animated secondary P3 amber reference sine trace -->
+    <g transform="translate(0, 630)">
+      <g class="osc-secondary" stroke="#FFB648" stroke-opacity="0.24" stroke-width="1.25" stroke-dasharray="4 4">
+        <use href="#wave-unit-secondary" x="0"/>
+        <use href="#wave-unit-secondary" x="400"/>
+        <use href="#wave-unit-secondary" x="800"/>
+        <use href="#wave-unit-secondary" x="1200"/>
+        <use href="#wave-unit-secondary" x="1600"/>
+      </g>
+    </g>
+
+    <!-- Animated primary P31 phosphor green pulse/sine trace + soft bloom -->
+    <g transform="translate(0, 630)">
+      <g class="osc-primary" stroke="#36E87F" stroke-opacity="0.14" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#wave-unit-primary" x="0"/>
+        <use href="#wave-unit-primary" x="400"/>
+        <use href="#wave-unit-primary" x="800"/>
+        <use href="#wave-unit-primary" x="1200"/>
+        <use href="#wave-unit-primary" x="1600"/>
+      </g>
+      <g class="osc-primary" stroke="#36E87F" stroke-opacity="0.52" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#wave-unit-primary" x="0"/>
+        <use href="#wave-unit-primary" x="400"/>
+        <use href="#wave-unit-primary" x="800"/>
+        <use href="#wave-unit-primary" x="1200"/>
+        <use href="#wave-unit-primary" x="1600"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Soft translucent vertical CRT refresh sweep band (10s linear loop) -->
+  <rect class="crt-sweep" x="0" y="0" width="1600" height="200" fill="url(#sweep-grad)"/>
+
+  <!-- Full-bleed horizontal scanlines -->
+  <rect width="1600" height="900" fill="url(#crt-scanlines)"/>
+
+  <!-- Precision corner registration brackets -->
+  <g fill="none" stroke="#36E87F" stroke-opacity="0.34" stroke-width="1.25">
+    <path d="M36 60 V36 H60"/>
+    <path d="M1540 36 H1564 V60"/>
+    <path d="M36 840 V864 H60"/>
+    <path d="M1540 864 H1564 V840"/>
+  </g>
+
+  <!-- Top-left technical calibration ruler ticks -->
+  <g stroke="#36E87F" stroke-opacity="0.26" stroke-width="1">
+    <line x1="72" y1="36" x2="148" y2="36"/>
+    <line x1="72" y1="36" x2="72" y2="42"/>
+    <line x1="91" y1="36" x2="91" y2="40"/>
+    <line x1="110" y1="36" x2="110" y2="43"/>
+    <line x1="129" y1="36" x2="129" y2="40"/>
+    <line x1="148" y1="36" x2="148" y2="42"/>
+  </g>
+
+  <!-- Tiny blinking terminal block cursor in upper-right corner -->
+  <g>
+    <path d="M1500 45 L1507 50 L1500 55" fill="none" stroke="#36E87F" stroke-opacity="0.48" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect class="term-cursor" x="1513" y="43" width="9" height="14" rx="1" fill="#36E87F"/>
+    <rect x="1528" y="43" width="3" height="14" rx="0.5" fill="#FFB648" fill-opacity="0.55"/>
+  </g>
+</svg>

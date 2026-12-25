@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antigravity Themes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-view="home" data-mode="dark">
+  <div class="shell">
+    <!-- Global Slim Topbar -->
+    <header class="titlebar">
+      <div class="titlebar-left">
+        <button class="icon-btn mobile-only" id="mobileMenuBtn" type="button" aria-label="Toggle sidebar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <div class="brand-group">
+          <svg class="brand-mark" width="18" height="16" viewBox="0 0 28 24" fill="currentColor" aria-hidden="true">
+            <path d="M14 2C11.3 2 9.4 4.8 7.5 9.2L3.2 19.6c-.5 1.2.4 2.4 1.6 2.4.7 0 1.3-.4 1.6-1l2.8-5.4c1.3-2.5 2.7-4 4.8-4s3.5 1.5 4.8 4l2.8 5.4c.3.6.9 1 1.6 1 1.2 0 2.1-1.2 1.6-2.4L20.5 9.2C18.6 4.8 16.7 2 14 2z"/>
+          </svg>
+          <span class="brand-name">Antigravity</span>
+        </div>
+
+        <button class="icon-btn desktop-only" id="collapseSidebarBtn" type="button" title="Toggle sidebar" aria-label="Toggle sidebar">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+        </button>
+        <button class="icon-btn desktop-only" id="focusSearchBtn" type="button" title="Search themes" aria-label="Search themes">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </div>
+
+      <div class="titlebar-main">
+        <div class="breadcrumb" id="breadcrumb">
+          <span class="crumb-muted">antigravity-themes</span>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-active" id="activeTitle">Loading…</span>
+        </div>
+
+        <div class="titlebar-actions">
+          <div class="seg-control" role="group" aria-label="Preview view">
+            <button type="button" class="seg-btn active" data-view-btn="home">Home</button>
+            <button type="button" class="seg-btn" data-view-btn="chat">Chat</button>
+          </div>
+
+          <div class="seg-control" role="group" aria-label="Color mode">
+            <button type="button" class="seg-btn active" data-mode-btn="dark" title="Dark mode">Dark</button>
+            <button type="button" class="seg-btn" data-mode-btn="light" title="Light mode">Light</button>
+          </div>
+
+          <button class="icon-btn" id="paletteBtn" type="button" title="Inspect color palette & syntax tokens" aria-label="Inspect palette" aria-expanded="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18 2 2 0 0 0 1.5-3.3 1.5 1.5 0 0 1 1.1-2.5H17a4 4 0 0 0 4-4c0-4.5-4-8.2-9-8.2z"/><circle cx="7.5" cy="11.5" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15.5" cy="8.5" r="1"/></svg>
+          </button>
+          <a class="icon-btn" href="https://github.com/nailulll/antigravity-themes" target="_blank" rel="noopener noreferrer" title="Open on GitHub" aria-label="Open on GitHub">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </a>
+          <div class="avatar-ring" title="Antigravity Themes Preview">
+            <img class="avatar-logo" id="activeLogo" src="" alt="" hidden />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Workspace Row -->
+    <div class="workspace">
+      <!-- Left Sidebar -->
+      <aside class="sidebar" id="sidebar" aria-label="Themes navigation">
+        <button class="new-conv-btn" id="newConvBtn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          <span>New Conversation</span>
+        </button>
+
+        <div class="nav-group">
+          <button class="nav-row" id="navHomeBtn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Home Mode</span>
+          </button>
+          <button class="nav-row" id="navChatBtn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>Chat Mode</span>
+          </button>
+          <button class="nav-row" id="navPluginsBtn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+            <span>Palette Tokens</span>
+          </button>
+        </div>
+
+        <div class="sidebar-section-head">
+          <span>Themes</span>
+          <span class="section-count" id="themeCount">0</span>
+        </div>
+
+        <div class="search-wrap" id="searchWrap" hidden>
+          <input id="searchInput" type="search" placeholder="Filter themes…" autocomplete="off" aria-label="Filter themes" />
+        </div>
+
+        <div class="status-group-label">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+          <span>Available</span>
+        </div>
+
+        <nav class="theme-list" id="themeList" aria-label="Available themes"></nav>
+
+        <div class="sidebar-footer">
+          <button class="nav-row" id="settingsPaletteBtn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Settings</span>
+          </button>
+
+          <button class="install-select-btn" id="copyInstallBtn" type="button">
+            <span class="install-select-left">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy install prompt</span>
+            </span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+
+          <button class="nav-row subtle-row" id="copyAllBtn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>
+            <span>Install all themes</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+      <!-- Rounded Main Inset Canvas (matches Antigravity) -->
+      <main class="canvas" id="canvas">
+        <div class="wp-layer wp-home" id="wpHome" aria-hidden="true"></div>
+        <div class="wp-layer wp-chat" id="wpChat" aria-hidden="true"></div>
+        <div class="wp-glow" aria-hidden="true"></div>
+        <div class="wp-fade" aria-hidden="true"></div>
+
+        <!-- Home View -->
+        <section class="home-view" id="homeView" aria-label="Home mode preview">
+          <div class="home-hero">
+            <svg class="hero-mark" width="88" height="76" viewBox="0 0 88 76" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="heroGrad" x1="44" y1="6" x2="44" y2="72" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="currentColor" stop-opacity="0.34"/>
+                  <stop offset="68%" stop-color="currentColor" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="currentColor" stop-opacity="0.03"/>
+                </linearGradient>
+              </defs>
+              <path d="M44 6C35 6 28.5 15.5 22.2 30.8L8.2 66.2c-1.4 3.5 1.1 7.3 4.9 7.3 2.1 0 4-1.2 4.9-3.1l9.1-18.8C31.5 42.6 36.7 37 44 37s12.5 5.6 16.9 14.6l9.1 18.8c.9 1.9 2.8 3.1 4.9 3.1 3.8 0 6.3-3.8 4.9-7.3L65.8 30.8C59.5 15.5 53 6 44 6z" fill="url(#heroGrad)"/>
+            </svg>
+            <h1 class="home-greeting" id="homeGreeting">Hey, what should we build today?</h1>
+          </div>
+
+          <div class="home-composer-wrap">
+            <div class="composer-tray">
+              <div class="composer-meta">
+                <button type="button" class="meta-chip" id="metaThemeChip" title="Switch mode">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                  <span id="metaModeLabel">Dark</span>
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <button type="button" class="meta-chip" id="metaRepoChip" title="Switch to Chat mode">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                  <span id="metaFolderLabel">antigravity-themes</span>
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <span class="meta-chip static-chip">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+                  <span>main</span>
+                </span>
+              </div>
+
+              <form class="composer-box" onsubmit="return false;">
+                <input class="composer-input" type="text" placeholder="Ask anything, @ to mention, / for actions" aria-label="Prompt input" />
+                <div class="composer-toolbar">
+                  <div class="toolbar-left">
+                    <button type="button" class="tool-icon-btn" title="Add attachment" aria-label="Add">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                    <button type="button" class="model-pill" id="homeModelBtn" title="Switch to Chat mode">
+                      <span class="spark-dot" aria-hidden="true">✦</span>
+                      <strong>Gemini Helium</strong>
+                      <span class="model-tier">High</span>
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </div>
+                  <div class="toolbar-right">
+                    <span class="mode-pill-mini">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                      <span>Turbo</span>
+                    </span>
+                    <button type="button" class="tool-icon-btn" aria-label="Voice input">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg>
+                    </button>
+                    <button type="submit" class="round-send-btn round-send-solid" id="homeSendBtn" title="Open Chat mode" aria-label="Send">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12v4M10 8v8M14 5v14M18 10v4"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chat View -->
+        <section class="chat-view" id="chatView" aria-label="Chat mode preview" hidden>
+          <!-- Subtle left reading-rail progress dots (like real Antigravity) -->
+          <div class="rail-dots" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span class="active"></span>
+          </div>
+
+          <div class="chat-column">
+            <div class="wp-chat-column" id="wpChatColumn" aria-hidden="true"></div>
+
+            <div class="chat-scroll">
+              <!-- Top Diff Summary Card -->
+              <div class="diff-summary-wrap">
+                <div class="diff-summary-card">
+                  <div class="diff-summary-left">
+                    <span class="diff-files" id="diffFiles">2 files changed</span>
+                    <span class="diff-stat-add" id="diffAdd">+42</span>
+                    <span class="diff-stat-del" id="diffDel">-8</span>
+                    <span class="trace-chev">›</span>
+                  </div>
+                  <button type="button" class="review-btn" id="chatPaletteTrigger">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+                    <span>Review</span>
+                  </button>
+                </div>
+                <div class="msg-actions">
+                  <button type="button" class="action-icon" aria-label="Copy"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+                  <button type="button" class="action-icon" aria-label="Revert"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+                  <button type="button" class="action-icon" aria-label="Like"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></button>
+                  <button type="button" class="action-icon" aria-label="Dislike"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg></button>
+                  <span class="action-time" id="diffTime">8m ago</span>
+                </div>
+              </div>
+
+              <!-- User Bubble (Right aligned, clean, just like Antigravity) -->
+              <div class="user-row">
+                <div class="user-bubble" id="userPromptText">
+                  Add a sliding-window rate limiter to the public API middleware
+                </div>
+              </div>
+
+              <!-- Assistant Response (Unboxed prose directly on canvas!) -->
+              <div class="assistant-block">
+                <div class="trace-line" id="workedLine">Worked for 11s <span class="trace-chev">›</span></div>
+                <div class="trace-line">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+                  <span id="traceLineText">Ran unit tests (6/6 passed)</span>
+                </div>
+
+                <p class="prose" id="assistantProse"></p>
+
+                <ul class="prose-list" id="assistantBullets"></ul>
+
+                <div class="code-card">
+                  <div class="code-header">
+                    <span id="codeFilename">src/middleware/rateLimit.ts</span>
+                    <span class="code-lang">TypeScript</span>
+                  </div>
+                  <pre class="code-block" id="syntaxPreview"></pre>
+                </div>
+
+                <div class="trace-line muted-foot" id="assistantFoot">6 tests passing</div>
+
+                <div class="msg-actions">
+                  <button type="button" class="action-icon" aria-label="Copy"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+                  <button type="button" class="action-icon" aria-label="Revert"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+                  <button type="button" class="action-icon" aria-label="Like"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></button>
+                  <button type="button" class="action-icon" aria-label="Dislike"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg></button>
+                  <span class="action-time">1m ago</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Anchored Chat Composer (identical to real Antigravity) -->
+            <div class="chat-composer-wrap">
+              <div class="composer-tray compact-tray">
+                <form class="composer-box" onsubmit="return false;">
+                  <input class="composer-input" type="text" placeholder="Ask anything, @ to mention, / for actions" aria-label="Reply input" />
+                  <div class="composer-toolbar">
+                    <div class="toolbar-left">
+                      <button type="button" class="tool-icon-btn" aria-label="Add">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                      </button>
+                      <span class="model-pill">
+                        <span class="spark-dot" aria-hidden="true">✦</span>
+                        <strong>Gemini Helium</strong>
+                        <span class="model-tier">Medium</span>
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                      </span>
+                    </div>
+                    <div class="toolbar-right">
+                      <span class="mode-pill-mini">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        <span>Auto</span>
+                      </span>
+                      <button type="button" class="tool-icon-btn" aria-label="Voice input">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg>
+                      </button>
+                      <button type="submit" class="round-send-btn round-send-soft" aria-label="Send">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Palette Drawer -->
+        <aside class="palette-drawer" id="paletteDrawer" hidden aria-label="Theme color palette">
+          <div class="palette-header">
+            <h2>Color Seeds</h2>
+            <button type="button" class="close-btn" id="closePaletteBtn" aria-label="Close palette">×</button>
+          </div>
+          <div class="swatch-grid" id="swatchGrid"></div>
+          <div class="palette-header syntax-header">
+            <h2>Syntax Tokens</h2>
+          </div>
+          <div class="swatch-grid" id="syntaxGrid"></div>
+        </aside>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

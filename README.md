@@ -88,26 +88,30 @@ To revert anytime, switch back to `Default` under **Settings > Appearance > Pres
 
 ```text
 antigravity-themes/
-├── plugins/
+├── plugins/                  # 19 themes (one folder = one plugin)
 │   ├── starbit-odyssey/
+│   │   ├── plugin.json
+│   │   ├── themes/           # *-dark.json, *-light.json
+│   │   └── assets/           # home/chat wallpaper SVGs & logo.svg
+│   ├── event-horizon/
 │   │   ├── plugin.json
 │   │   ├── themes/
 │   │   └── assets/
-│   └── event-horizon/
-│       ├── plugin.json
-│       ├── themes/
-│       └── assets/
-├── previews/
+│   └── ...                   # 17 more themes with the same structure
+├── previews/                 # dark & light screenshot per theme (38 .png files)
 │   ├── starbit-odyssey-dark.png
 │   ├── starbit-odyssey-light.png
-│   ├── event-horizon-dark.png
-│   └── event-horizon-light.png
+│   └── ...
+├── site/                     # static landing page (index.html, app.js, styles.css)
 ├── scripts/
-│   └── validate.py
+│   ├── build_site.py         # builds the GitHub Pages site from site/ and plugins/
+│   └── validate.py           # validates plugins, theme JSON, and SVG
 ├── .github/workflows/
-│   └── validate.yml
+│   ├── validate.yml          # runs validate.py on push to main and pull requests
+│   └── pages.yml             # deploys the site to GitHub Pages
 ├── CONTRIBUTING.md
-└── LICENSE
+├── LICENSE
+└── README.md
 ```
 
 ## Contributing

@@ -1,0 +1,62 @@
+{
+  "id": "dune-oasis-dark",
+  "label": "Dune Oasis Dark",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16121A",
+    "foreground": "#F4EBDD",
+    "primary": "#F2B84B",
+    "primaryForeground": "#1A1205",
+    "codeForeground": "#F2C97D",
+    "sidebar": "#1E1824",
+    "card": "#261F2E",
+    "homeGlow": "#F2B84B26",
+    "border": "#D8B89226",
+    "cardBorder": "#E2C29B33",
+    "link": "#45D9C4",
+    "success": "#56DBA8",
+    "warning": "#F2B84B",
+    "error": "#F07C56",
+    "sidebarStrong": "#191420",
+    "cardStrong": "#2D2538",
+    "borderStrong": "#E2C29B52",
+    "cardBorderStrong": "#E8C9A266"
+  },
+  "syntax": {
+    "comment": "#A899B4",
+    "punctuation": "#C9BAAD",
+    "property": "#E5C390",
+    "deleted": "#F07C56",
+    "inserted": "#56DBA8",
+    "tag": "#F07C56",
+    "constant": "#F09A6A",
+    "number": "#F09A6A",
+    "string": "#45D9C4",
+    "attrName": "#F2B84B",
+    "builtin": "#6AD9E8",
+    "operator": "#D8B892",
+    "variable": "#F4EBDD",
+    "attrValue": "#45D9C4",
+    "keyword": "#C493FF",
+    "function": "#F2B84B",
+    "className": "#FFD27D",
+    "regex": "#EB94BA"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "clockwork-spire-dark",
+  "label": "Clockwork Spire Dark",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141210",
+    "foreground": "#F0E8DA",
+    "primary": "#E8A849",
+    "primaryForeground": "#171005",
+    "codeForeground": "#F0C674",
+    "sidebar": "#1C1815",
+    "card": "#241F1A",
+    "sidebarStrong": "#171411",
+    "cardStrong": "#2B251F",
+    "homeGlow": "#E8A84926",
+    "border": "#C8944438",
+    "cardBorder": "#D9A45242",
+    "borderStrong": "#D9A45266",
+    "cardBorderStrong": "#E8A84973",
+    "link": "#5AC2B0",
+    "success": "#6EC286",
+    "warning": "#E8A849",
+    "error": "#E8687A"
+  },
+  "syntax": {
+    "comment": "#9E9384",
+    "punctuation": "#B8C2CC",
+    "property": "#5AC2B0",
+    "deleted": "#E8687A",
+    "inserted": "#6EC286",
+    "tag": "#E07A4F",
+    "constant": "#F0C674",
+    "number": "#E07A4F",
+    "string": "#8FD19E",
+    "attrName": "#E8A849",
+    "builtin": "#5AC2B0",
+    "operator": "#D4B895",
+    "variable": "#F0E8DA",
+    "attrValue": "#8FD19E",
+    "keyword": "#E8687A",
+    "function": "#E8A849",
+    "className": "#F0C674",
+    "regex": "#7EC4CF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

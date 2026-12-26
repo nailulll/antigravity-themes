@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+  <style>
+    .cloud-a { animation: cloudDriftA 34s steps(40, end) infinite; }
+    .cloud-b { animation: cloudDriftB 44s steps(48, end) -16s infinite; }
+    .petal-a { animation: petalFloatA 12s steps(28, end) infinite; }
+    .petal-b { animation: petalFloatB 15s steps(32, end) -5.0s infinite; }
+    .petal-c { animation: petalFloatA 18s steps(36, end) -10.5s infinite; }
+    @keyframes cloudDriftA {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(24px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes cloudDriftB {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(-20px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes petalFloatA {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      10% { opacity: 0.92; }
+      85% { opacity: 0.85; }
+      100% { transform: translate(52px, 104px); opacity: 0; }
+    }
+    @keyframes petalFloatB {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      12% { opacity: 0.88; }
+      82% { opacity: 0.80; }
+      100% { transform: translate(-44px, 98px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cloud-a, .cloud-b, .petal-a, .petal-b, .petal-c {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Airy warm-washi morning sky bands -->
+  <rect x="0" y="0" width="320" height="28" fill="#EFE7D8"/>
+  <rect x="0" y="28" width="320" height="36" fill="#F6F2E9"/>
+  <rect x="0" y="64" width="320" height="34" fill="#FAF6EE"/>
+  <rect x="0" y="98" width="320" height="30" fill="#F7ECE0"/>
+  <rect x="0" y="128" width="320" height="52" fill="#F6F2E9"/>
+
+  <!-- Subtle 16-bit ordered dither transitions -->
+  <g fill="#F6F2E9">
+    <rect x="0" y="26" width="8" height="1"/><rect x="16" y="26" width="8" height="1"/><rect x="32" y="26" width="8" height="1"/><rect x="48" y="26" width="8" height="1"/>
+    <rect x="64" y="26" width="8" height="1"/><rect x="80" y="26" width="8" height="1"/><rect x="96" y="26" width="8" height="1"/><rect x="112" y="26" width="8" height="1"/>
+    <rect x="128" y="26" width="8" height="1"/><rect x="144" y="26" width="8" height="1"/><rect x="160" y="26" width="8" height="1"/><rect x="176" y="26" width="8" height="1"/>
+    <rect x="192" y="26" width="8" height="1"/><rect x="208" y="26" width="8" height="1"/><rect x="224" y="26" width="8" height="1"/><rect x="240" y="26" width="8" height="1"/>
+    <rect x="256" y="26" width="8" height="1"/><rect x="272" y="26" width="8" height="1"/><rect x="288" y="26" width="8" height="1"/><rect x="304" y="26" width="8" height="1"/>
+  </g>
+  <g fill="#FAF6EE">
+    <rect x="4" y="62" width="10" height="1"/><rect x="24" y="62" width="10" height="1"/><rect x="44" y="62" width="10" height="1"/><rect x="64" y="62" width="10" height="1"/>
+    <rect x="84" y="62" width="10" height="1"/><rect x="104" y="62" width="10" height="1"/><rect x="124" y="62" width="10" height="1"/><rect x="144" y="62" width="10" height="1"/>
+    <rect x="164" y="62" width="10" height="1"/><rect x="184" y="62" width="10" height="1"/><rect x="204" y="62" width="10" height="1"/><rect x="224" y="62" width="10" height="1"/>
+    <rect x="244" y="62" width="10" height="1"/><rect x="264" y="62" width="10" height="1"/><rect x="284" y="62" width="10" height="1"/><rect x="304" y="62" width="10" height="1"/>
+  </g>
+
+  <!-- Soft stepped pixel morning sun -->
+  <g fill="#FDF7E8">
+    <rect x="114" y="22" width="12" height="16"/>
+    <rect x="112" y="24" width="16" height="12"/>
+  </g>
+  <g fill="#FFFDF8">
+    <rect x="116" y="24" width="8" height="12"/>
+    <rect x="114" y="26" width="12" height="8"/>
+  </g>
+
+  <!-- Slow-drifting stepped pixel clouds -->
+  <g class="cloud-a">
+    <!-- Left-center cloud -->
+    <rect x="92" y="42" width="38" height="2" fill="#E6DCCB"/>
+    <rect x="88" y="39" width="46" height="3" fill="#FFFDF8"/>
+    <rect x="94" y="36" width="30" height="3" fill="#FFFDF8"/>
+    <rect x="100" y="34" width="16" height="2" fill="#FFFDF8"/>
+    <!-- Right-side distant cloud -->
+    <rect x="234" y="54" width="34" height="2" fill="#E6DCCB"/>
+    <rect x="230" y="51" width="42" height="3" fill="#FFFDF8"/>
+    <rect x="238" y="49" width="24" height="2" fill="#FFFDF8"/>
+  </g>
+  <g class="cloud-b">
+    <!-- Upper-right cloud -->
+    <rect x="174" y="28" width="42" height="2" fill="#E5DACA"/>
+    <rect x="168" y="25" width="54" height="3" fill="#FFFDF8"/>
+    <rect x="176" y="22" width="36" height="3" fill="#FFFDF8"/>
+    <rect x="186" y="20" width="18" height="2" fill="#FFFDF8"/>
+    <!-- Lower-left soft haze cloud -->
+    <rect x="28" y="62" width="34" height="2" fill="#EAE0CE"/>
+    <rect x="24" y="59" width="42" height="3" fill="#FFFDF8"/>
+    <rect x="32" y="57" width="24" height="2" fill="#FFFDF8"/>
+  </g>
+
+  <!-- Soft distant Kyoto hills & pine shrine grove along the lower horizon -->
+  <g fill="#E5DCCD">
+    <rect x="0" y="114" width="320" height="22"/>
+    <rect x="0" y="108" width="96" height="6"/>
+    <rect x="16" y="103" width="64" height="5"/>
+    <rect x="220" y="106" width="100" height="8"/>
+    <rect x="240" y="101" width="68" height="5"/>
+    <rect x="108" y="111" width="104" height="3"/>
+  </g>
+  <!-- Stepped temple pine silhouettes flanking the torii horizon -->
+  <g fill="#B9C4B4">
+    <!-- Left grove -->
+    <rect x="10" y="106" width="8" height="2"/>
+    <rect x="8" y="108" width="12" height="3"/>
+    <rect x="6" y="111" width="16" height="6"/>
+    <rect x="36" y="102" width="6" height="2"/>
+    <rect x="33" y="104" width="12" height="3"/>
+    <rect x="30" y="107" width="18" height="4"/>
+    <rect x="28" y="111" width="22" height="8"/>
+    <rect x="74" y="109" width="8" height="2"/>
+    <rect x="71" y="111" width="14" height="8"/>
+    <!-- Right grove -->
+    <rect x="234" y="107" width="8" height="2"/>
+    <rect x="231" y="109" width="14" height="10"/>
+    <rect x="266" y="100" width="6" height="2"/>
+    <rect x="263" y="102" width="12" height="3"/>
+    <rect x="260" y="105" width="18" height="4"/>
+    <rect x="258" y="109" width="22" height="10"/>
+    <rect x="296" y="106" width="8" height="2"/>
+    <rect x="293" y="108" width="14" height="10"/>
+  </g>
+  <g fill="#9AA997">
+    <rect x="34" y="108" width="10" height="3"/>
+    <rect x="32" y="111" width="14" height="5"/>
+    <rect x="264" y="106" width="10" height="3"/>
+    <rect x="262" y="109" width="14" height="6"/>
+  </g>
+
+  <!-- Understated stepped vermilion pixel Torii gate silhouette along the lower horizon -->
+  <g>
+    <!-- Kasagi top upturned beam: sumi-ink cap -->
+    <rect x="122" y="76" width="4" height="2" fill="#3B343A"/>
+    <rect x="194" y="76" width="4" height="2" fill="#3B343A"/>
+    <rect x="126" y="78" width="68" height="2" fill="#3B343A"/>
+    <!-- Kasagi & shimaki vermilion beam -->
+    <rect x="124" y="78" width="4" height="2" fill="#C4412D"/>
+    <rect x="192" y="78" width="4" height="2" fill="#C4412D"/>
+    <rect x="128" y="80" width="64" height="3" fill="#C4412D"/>
+    <rect x="130" y="80" width="60" height="1" fill="#D95B44"/>
+    <rect x="134" y="83" width="52" height="2" fill="#A33322"/>
+    <!-- Nuki lower tie beam -->
+    <rect x="132" y="90" width="56" height="3" fill="#C4412D"/>
+    <rect x="134" y="90" width="52" height="1" fill="#D95B44"/>
+    <rect x="132" y="93" width="56" height="1" fill="#9E3121"/>
+    <!-- Central gakuzuka tablet -->
+    <rect x="157" y="84" width="6" height="8" fill="#3B343A"/>
+    <rect x="159" y="86" width="2" height="4" fill="#E3B354"/>
+    <!-- Pillar wedges (kusabi) -->
+    <rect x="140" y="89" width="6" height="1" fill="#3B343A"/>
+    <rect x="174" y="89" width="6" height="1" fill="#3B343A"/>
+    <!-- Vermilion hashira pillars -->
+    <rect x="141" y="85" width="4" height="42" fill="#C4412D"/>
+    <rect x="141" y="85" width="1" height="42" fill="#D95B44"/>
+    <rect x="144" y="85" width="1" height="42" fill="#9E3121"/>
+    <rect x="175" y="85" width="4" height="42" fill="#C4412D"/>
+    <rect x="175" y="85" width="1" height="42" fill="#D95B44"/>
+    <rect x="178" y="85" width="1" height="42" fill="#9E3121"/>
+    <!-- Stone pillar bases (nemaki) -->
+    <rect x="140" y="123" width="6" height="6" fill="#4E4A52"/>
+    <rect x="141" y="123" width="2" height="6" fill="#6D6973"/>
+    <rect x="174" y="123" width="6" height="6" fill="#4E4A52"/>
+    <rect x="175" y="123" width="2" height="6" fill="#6D6973"/>
+  </g>
+
+  <!-- Subtle shrine stone steps & warm washi horizon mist veil -->
+  <g fill="#DCD2C2">
+    <rect x="134" y="129" width="52" height="2"/>
+    <rect x="128" y="132" width="64" height="2"/>
+    <rect x="122" y="135" width="76" height="2"/>
+  </g>
+  <g fill="#F6F2E9">
+    <rect x="0" y="128" width="122" height="10" opacity="0.65"/>
+    <rect x="198" y="128" width="122" height="10" opacity="0.65"/>
+    <rect x="0" y="136" width="320" height="10" opacity="0.8"/>
+  </g>
+
+  <!-- Delicate pixel sakura branch cluster: Top-Left outer corner -->
+  <g fill="#4E3839">
+    <rect x="0" y="4" width="18" height="4"/>
+    <rect x="16" y="7" width="16" height="3"/>
+    <rect x="30" y="9" width="18" height="3"/>
+    <rect x="46" y="12" width="14" height="2"/>
+    <rect x="58" y="14" width="14" height="2"/>
+    <rect x="70" y="16" width="10" height="1"/>
+    <rect x="24" y="10" width="3" height="12"/>
+    <rect x="26" y="20" width="12" height="2"/>
+    <rect x="36" y="22" width="10" height="2"/>
+    <rect x="8" y="8" width="3" height="18"/>
+    <rect x="10" y="24" width="10" height="2"/>
+    <rect x="44" y="14" width="2" height="10"/>
+    <rect x="46" y="22" width="10" height="2"/>
+  </g>
+  <g fill="#6E5153">
+    <rect x="2" y="4" width="14" height="1"/>
+    <rect x="18" y="7" width="12" height="1"/>
+    <rect x="32" y="9" width="14" height="1"/>
+  </g>
+  <!-- Top-left sakura blossoms (layered pixel clusters) -->
+  <g fill="#E588A4">
+    <rect x="2" y="12" width="12" height="8"/><rect x="14" y="2" width="16" height="10"/><rect x="30" y="0" width="20" height="10"/>
+    <rect x="48" y="4" width="18" height="10"/><rect x="64" y="8" width="16" height="10"/><rect x="78" y="12" width="12" height="8"/>
+    <rect x="16" y="18" width="16" height="10"/><rect x="34" y="18" width="18" height="10"/><rect x="50" y="20" width="14" height="8"/>
+    <rect x="4" y="26" width="16" height="10"/><rect x="22" y="28" width="12" height="8"/><rect x="0" y="38" width="10" height="8"/>
+  </g>
+  <g fill="#F2AFC3">
+    <rect x="4" y="13" width="8" height="6"/><rect x="16" y="3" width="12" height="7"/><rect x="33" y="2" width="14" height="6"/>
+    <rect x="50" y="6" width="14" height="6"/><rect x="66" y="10" width="12" height="6"/><rect x="80" y="14" width="8" height="4"/>
+    <rect x="18" y="20" width="12" height="6"/><rect x="36" y="20" width="14" height="6"/><rect x="52" y="22" width="10" height="4"/>
+    <rect x="6" y="28" width="12" height="6"/><rect x="24" y="30" width="8" height="4"/><rect x="2" y="40" width="6" height="4"/>
+  </g>
+  <g fill="#FAD8E3">
+    <rect x="18" y="4" width="6" height="4"/><rect x="36" y="3" width="8" height="4"/><rect x="54" y="7" width="6" height="4"/>
+    <rect x="68" y="11" width="6" height="4"/><rect x="20" y="21" width="6" height="4"/><rect x="40" y="21" width="6" height="4"/>
+    <rect x="8" y="29" width="6" height="4"/><rect x="82" y="15" width="4" height="2"/>
+  </g>
+  <g fill="#FFF7FA">
+    <rect x="20" y="5" width="2" height="2"/><rect x="38" y="4" width="3" height="2"/><rect x="56" y="8" width="2" height="2"/>
+    <rect x="70" y="12" width="2" height="2"/><rect x="22" y="22" width="2" height="2"/><rect x="10" y="30" width="2" height="2"/>
+  </g>
+
+  <!-- Delicate pixel sakura branch cluster: Top-Right outer corner -->
+  <g fill="#4E3839">
+    <rect x="298" y="3" width="22" height="4"/>
+    <rect x="282" y="6" width="18" height="3"/>
+    <rect x="264" y="9" width="20" height="3"/>
+    <rect x="248" y="12" width="18" height="2"/>
+    <rect x="234" y="15" width="16" height="2"/>
+    <rect x="224" y="17" width="12" height="1"/>
+    <rect x="290" y="9" width="3" height="16"/>
+    <rect x="276" y="23" width="16" height="2"/>
+    <rect x="266" y="25" width="12" height="2"/>
+    <rect x="308" y="7" width="3" height="24"/>
+    <rect x="296" y="29" width="14" height="2"/>
+    <rect x="268" y="12" width="2" height="10"/>
+  </g>
+  <g fill="#6E5153">
+    <rect x="300" y="3" width="16" height="1"/>
+    <rect x="284" y="6" width="14" height="1"/>
+    <rect x="266" y="9" width="14" height="1"/>
+  </g>
+  <!-- Top-right sakura blossoms -->
+  <g fill="#E588A4">
+    <rect x="290" y="0" width="20" height="10"/><rect x="268" y="2" width="20" height="10"/><rect x="248" y="6" width="18" height="10"/>
+    <rect x="230" y="10" width="16" height="10"/><rect x="218" y="14" width="12" height="8"/><rect x="304" y="12" width="16" height="10"/>
+    <rect x="280" y="18" width="18" height="10"/><rect x="260" y="20" width="18" height="10"/><rect x="296" y="26" width="20" height="10"/>
+    <rect x="278" y="30" width="14" height="8"/><rect x="306" y="38" width="14" height="10"/>
+  </g>
+  <g fill="#F2AFC3">
+    <rect x="293" y="2" width="14" height="6"/><rect x="271" y="4" width="14" height="6"/><rect x="251" y="8" width="12" height="6"/>
+    <rect x="233" y="12" width="10" height="6"/><rect x="220" y="16" width="8" height="4"/><rect x="306" y="14" width="12" height="6"/>
+    <rect x="283" y="20" width="12" height="6"/><rect x="263" y="22" width="12" height="6"/><rect x="299" y="28" width="14" height="6"/>
+    <rect x="280" y="32" width="10" height="4"/><rect x="308" y="40" width="10" height="6"/>
+  </g>
+  <g fill="#FAD8E3">
+    <rect x="296" y="3" width="8" height="4"/><rect x="274" y="5" width="8" height="4"/><rect x="254" y="9" width="6" height="4"/>
+    <rect x="236" y="13" width="5" height="4"/><rect x="286" y="21" width="6" height="4"/><rect x="266" y="23" width="6" height="4"/>
+    <rect x="302" y="29" width="8" height="4"/><rect x="310" y="41" width="6" height="4"/>
+  </g>
+  <g fill="#FFF7FA">
+    <rect x="298" y="4" width="3" height="2"/><rect x="276" y="6" width="2" height="2"/><rect x="256" y="10" width="2" height="2"/>
+    <rect x="288" y="22" width="2" height="2"/><rect x="304" y="30" width="3" height="2"/>
+  </g>
+
+  <!-- Sparse floating 2x2 pixel sakura petals -->
+  <g class="petal-a">
+    <rect x="62" y="24" width="2" height="2" fill="#E382A0"/>
+    <rect x="62" y="24" width="1" height="1" fill="#FADCE6"/>
+    <rect x="194" y="18" width="2" height="2" fill="#E382A0"/>
+    <rect x="194" y="18" width="1" height="1" fill="#FADCE6"/>
+  </g>
+  <g class="petal-b">
+    <rect x="246" y="28" width="2" height="2" fill="#E382A0"/>
+    <rect x="246" y="28" width="1" height="1" fill="#F9D5E1"/>
+    <rect x="128" y="16" width="2" height="2" fill="#E382A0"/>
+    <rect x="128" y="16" width="1" height="1" fill="#F9D5E1"/>
+  </g>
+  <g class="petal-c">
+    <rect x="28" y="46" width="2" height="2" fill="#E382A0"/>
+    <rect x="28" y="46" width="1" height="1" fill="#FADCE6"/>
+    <rect x="276" y="44" width="2" height="2" fill="#E382A0"/>
+    <rect x="276" y="44" width="1" height="1" fill="#FADCE6"/>
+  </g>
+</svg>

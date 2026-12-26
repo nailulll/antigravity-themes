@@ -1,0 +1,62 @@
+{
+  "id": "cyber-rain-light",
+  "label": "Cyber Rain Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F1F5F8",
+    "foreground": "#151C2B",
+    "primary": "#0C7490",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#095D75",
+    "sidebar": "#E3EBF2",
+    "card": "#F9FBFD",
+    "homeGlow": "#0C74901A",
+    "border": "#151C2B26",
+    "cardBorder": "#151C2B30",
+    "link": "#C82864",
+    "success": "#117A4B",
+    "warning": "#A85D00",
+    "error": "#C41E3A",
+    "sidebarStrong": "#D7E3ED",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#151C2B4A",
+    "cardBorderStrong": "#151C2B5C"
+  },
+  "syntax": {
+    "comment": "#52627A",
+    "punctuation": "#47576E",
+    "property": "#09647D",
+    "deleted": "#C41E3A",
+    "inserted": "#117A4B",
+    "tag": "#C82864",
+    "constant": "#A85D00",
+    "number": "#A85D00",
+    "string": "#117A4B",
+    "attrName": "#7C3AED",
+    "builtin": "#0C7490",
+    "operator": "#B4235A",
+    "variable": "#151C2B",
+    "attrValue": "#117A4B",
+    "keyword": "#C82864",
+    "function": "#09647D",
+    "className": "#7C3AED",
+    "regex": "#A85D00"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

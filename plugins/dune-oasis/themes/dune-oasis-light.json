@@ -1,0 +1,62 @@
+{
+  "id": "dune-oasis-light",
+  "label": "Dune Oasis Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF4E8",
+    "foreground": "#2A1F18",
+    "primary": "#B8531E",
+    "primaryForeground": "#FFFBF4",
+    "codeForeground": "#8C3B16",
+    "sidebar": "#F1E6D2",
+    "card": "#FFFBF3",
+    "homeGlow": "#E5A24C26",
+    "border": "#6E4B2D2E",
+    "cardBorder": "#6E4B2D3D",
+    "link": "#11747A",
+    "success": "#166E56",
+    "warning": "#94540A",
+    "error": "#B83524",
+    "sidebarStrong": "#E9DBC2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#5A3B2059",
+    "cardBorderStrong": "#5A3B206E"
+  },
+  "syntax": {
+    "comment": "#6D5B4E",
+    "punctuation": "#5E4D40",
+    "property": "#8C4912",
+    "deleted": "#B83524",
+    "inserted": "#166E56",
+    "tag": "#AD4B19",
+    "constant": "#963F16",
+    "number": "#963F16",
+    "string": "#11747A",
+    "attrName": "#8F5008",
+    "builtin": "#0E667A",
+    "operator": "#6E4E37",
+    "variable": "#2A1F18",
+    "attrValue": "#11747A",
+    "keyword": "#6D3B9E",
+    "function": "#964D0C",
+    "className": "#7D3B82",
+    "regex": "#9C2F5D"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

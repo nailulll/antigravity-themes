@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128" shape-rendering="crispEdges">
+  <!-- Minimalist 16-bit neon skyscraper spire & pixel rain icon -->
+  <!-- Antenna spire -->
+  <rect x="15" y="3" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="15" y="4" width="2" height="3" fill="#8DA4C2"/>
+  <rect x="16" y="4" width="1" height="3" fill="#5E7494"/>
+  <!-- Upper crown -->
+  <rect x="13" y="7" width="6" height="4" fill="#131B2E"/>
+  <rect x="13" y="7" width="1" height="4" fill="#2A3B61"/>
+  <rect x="18" y="7" width="1" height="4" fill="#0B0E17"/>
+  <rect x="14" y="8" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="17" y="9" width="1" height="1" fill="#FF4D8D"/>
+  <!-- Mid stepped tier -->
+  <rect x="11" y="11" width="10" height="6" fill="#111624"/>
+  <rect x="11" y="11" width="1" height="6" fill="#2A3B61"/>
+  <rect x="20" y="11" width="1" height="6" fill="#090C14"/>
+  <rect x="12" y="11" width="8" height="1" fill="#223152"/>
+  <!-- Mid tier neon windows -->
+  <rect x="13" y="13" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="16" y="13" width="1" height="1" fill="#2EE6FF"/>
+  <rect x="18" y="13" width="1" height="1" fill="#FF4D8D"/>
+  <rect x="13" y="15" width="1" height="1" fill="#FF4D8D"/>
+  <rect x="15" y="15" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="18" y="15" width="1" height="1" fill="#FFB84D"/>
+  <!-- Lower main tower body -->
+  <rect x="9" y="17" width="14" height="10" fill="#0E1320"/>
+  <rect x="9" y="17" width="1" height="10" fill="#263659"/>
+  <rect x="22" y="17" width="1" height="10" fill="#080B12"/>
+  <rect x="10" y="17" width="12" height="1" fill="#1E2C4A"/>
+  <!-- Left & right side wings -->
+  <rect x="6" y="21" width="3" height="6" fill="#131B2E"/>
+  <rect x="6" y="21" width="1" height="6" fill="#2A3B61"/>
+  <rect x="7" y="22" width="1" height="1" fill="#2EE6FF"/>
+  <rect x="7" y="24" width="1" height="1" fill="#FF4D8D"/>
+  <rect x="23" y="19" width="3" height="8" fill="#131B2E"/>
+  <rect x="25" y="19" width="1" height="8" fill="#090C14"/>
+  <rect x="24" y="20" width="1" height="1" fill="#FF4D8D"/>
+  <rect x="24" y="22" width="1" height="1" fill="#2EE6FF"/>
+  <rect x="24" y="24" width="1" height="1" fill="#2EE6FF"/>
+  <!-- Main tower neon window grid & vertical magenta sign -->
+  <rect x="11" y="19" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="14" y="19" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="17" y="19" width="1" height="1" fill="#FFB84D"/>
+  <rect x="20" y="19" width="1" height="5" fill="#FF4D8D"/>
+  <rect x="11" y="21" width="1" height="1" fill="#FF4D8D"/>
+  <rect x="13" y="21" width="3" height="1" fill="#2EE6FF"/>
+  <rect x="17" y="21" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="11" y="23" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="15" y="23" width="1" height="1" fill="#FF4D8D"/>
+  <rect x="17" y="23" width="2" height="1" fill="#2EE6FF"/>
+  <rect x="12" y="25" width="3" height="1" fill="#2EE6FF"/>
+  <rect x="16" y="25" width="2" height="1" fill="#FF4D8D"/>
+  <rect x="19" y="25" width="2" height="1" fill="#2EE6FF"/>
+  <!-- Wet neon horizon reflection base -->
+  <rect x="6" y="27" width="20" height="1" fill="#0C7490"/>
+  <rect x="9" y="27" width="6" height="1" fill="#2EE6FF"/>
+  <rect x="17" y="27" width="5" height="1" fill="#FF4D8D"/>
+  <rect x="10" y="28" width="4" height="1" fill="#0C7490"/>
+  <rect x="18" y="28" width="3" height="1" fill="#C82864"/>
+  <!-- Crisp 1-pixel rain streaks flanking the spire -->
+  <rect x="5" y="6" width="1" height="3" fill="#2EE6FF"/>
+  <rect x="8" y="10" width="1" height="2" fill="#0C7490"/>
+  <rect x="4" y="14" width="1" height="3" fill="#2EE6FF"/>
+  <rect x="7" y="16" width="1" height="2" fill="#2EE6FF"/>
+  <rect x="24" y="6" width="1" height="2" fill="#2EE6FF"/>
+  <rect x="27" y="9" width="1" height="3" fill="#0C7490"/>
+  <rect x="25" y="13" width="1" height="3" fill="#2EE6FF"/>
+  <rect x="27" y="17" width="1" height="2" fill="#FF4D8D"/>
+  <rect x="4" y="23" width="1" height="2" fill="#0C7490"/>
+  <rect x="27" y="23" width="1" height="3" fill="#2EE6FF"/>
+</svg>

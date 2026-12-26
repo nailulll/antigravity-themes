@@ -1,0 +1,7 @@
+{
+  "name": "clockwork-spire",
+  "displayName": "Clockwork Spire",
+  "description": "Paired 16-bit pixel-art horology UI themes: a nocturnal brass steampunk clocktower (Dark) and an antique bronze drafting parchment (Light), with animated pixel-art cogwheel and escapement wallpapers.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}

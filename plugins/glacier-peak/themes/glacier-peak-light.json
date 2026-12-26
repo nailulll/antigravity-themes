@@ -1,0 +1,62 @@
+{
+  "id": "glacier-peak-light",
+  "label": "Glacier Peak Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F7FC",
+    "foreground": "#162235",
+    "primary": "#1D5EA8",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0E5A73",
+    "sidebar": "#E4EEF8",
+    "card": "#FAFCFF",
+    "homeGlow": "#4DA3E824",
+    "border": "#1D4E8929",
+    "cardBorder": "#1D4E8936",
+    "link": "#C93B5B",
+    "success": "#0E6F56",
+    "warning": "#945600",
+    "error": "#C93B5B",
+    "sidebarStrong": "#D8E6F4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#1D4E8959",
+    "cardBorderStrong": "#1D4E896B"
+  },
+  "syntax": {
+    "comment": "#4D6682",
+    "punctuation": "#405873",
+    "property": "#0E607D",
+    "deleted": "#C93B5B",
+    "inserted": "#0E6F56",
+    "tag": "#C93B5B",
+    "constant": "#945600",
+    "number": "#945600",
+    "string": "#0E6F56",
+    "attrName": "#8A4F00",
+    "builtin": "#0E607D",
+    "operator": "#1D5EA8",
+    "variable": "#162235",
+    "attrValue": "#0E6F56",
+    "keyword": "#673AB7",
+    "function": "#1D5EA8",
+    "className": "#945600",
+    "regex": "#B03E29"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "pixel-kyoto-light",
+  "label": "Pixel Kyoto Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F2E9",
+    "foreground": "#1E222E",
+    "primary": "#C4412D",
+    "primaryForeground": "#FFFDF8",
+    "codeForeground": "#962E20",
+    "sidebar": "#ECE5D7",
+    "card": "#FAF8F2",
+    "homeGlow": "#C4412D1C",
+    "border": "#1E222E2E",
+    "cardBorder": "#1E222E3D",
+    "link": "#325288",
+    "success": "#236B43",
+    "warning": "#995B00",
+    "error": "#B82E25",
+    "sidebarStrong": "#E3DAC8",
+    "cardStrong": "#FFFDF9",
+    "borderStrong": "#1E222E59",
+    "cardBorderStrong": "#1E222E6E"
+  },
+  "syntax": {
+    "comment": "#656B7A",
+    "punctuation": "#525868",
+    "property": "#1E607A",
+    "deleted": "#B82E25",
+    "inserted": "#236B43",
+    "tag": "#A63458",
+    "constant": "#9E4B16",
+    "number": "#9E4B16",
+    "string": "#236B43",
+    "attrName": "#8A4F12",
+    "builtin": "#1E607A",
+    "operator": "#6B3FA0",
+    "variable": "#1E222E",
+    "attrValue": "#236B43",
+    "keyword": "#C4412D",
+    "function": "#325288",
+    "className": "#8B3A62",
+    "regex": "#9C3D18"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

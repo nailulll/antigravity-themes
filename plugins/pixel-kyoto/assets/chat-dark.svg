@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+  <style>
+    .rain-a { animation: cRain 2.1s steps(18, end) infinite; }
+    .rain-b { animation: cRain 2.7s steps(22, end) -1.1s infinite; }
+    .glow-a { animation: cLantern 3.8s steps(3, end) infinite; }
+    .glow-b { animation: cLantern 4.4s steps(3, end) -1.9s infinite; }
+    @keyframes cRain {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(180px); }
+    }
+    @keyframes cLantern {
+      0%, 100% { opacity: 0.92; }
+      50% { opacity: 0.68; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rain-a, .rain-b, .glow-a, .glow-b {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Completely clean, matte midnight reading canvas -->
+  <rect x="0" y="0" width="320" height="180" fill="#111420"/>
+
+  <!-- Subtle outer side-rail indigo timber edge strips (strictly x=0..8 and x=312..320) -->
+  <g fill="#151929">
+    <rect x="0" y="0" width="6" height="180"/>
+    <rect x="314" y="0" width="6" height="180"/>
+  </g>
+  <g fill="#1E253D">
+    <rect x="6" y="0" width="1" height="180"/>
+    <rect x="313" y="0" width="1" height="180"/>
+    <!-- Subtle lattice rail notches -->
+    <rect x="2" y="24" width="4" height="1"/><rect x="2" y="68" width="4" height="1"/>
+    <rect x="2" y="112" width="4" height="1"/><rect x="2" y="156" width="4" height="1"/>
+    <rect x="314" y="24" width="4" height="1"/><rect x="314" y="68" width="4" height="1"/>
+    <rect x="314" y="112" width="4" height="1"/><rect x="314" y="156" width="4" height="1"/>
+  </g>
+
+  <!-- Tiny glowing pixel lantern accents on far left & right rails -->
+  <g class="glow-a">
+    <!-- Left upper micro lantern -->
+    <rect x="10" y="20" width="11" height="15" fill="#F4A93B" opacity="0.08"/>
+    <rect x="15" y="18" width="1" height="5" fill="#2A324D"/>
+    <rect x="13" y="23" width="5" height="1" fill="#261A1D"/>
+    <rect x="13" y="24" width="5" height="7" fill="#D97426"/>
+    <rect x="14" y="25" width="3" height="5" fill="#F4A93B"/>
+    <rect x="15" y="26" width="1" height="3" fill="#FFF3C4"/>
+    <rect x="13" y="31" width="5" height="1" fill="#261A1D"/>
+    <rect x="15" y="32" width="1" height="2" fill="#C4412D"/>
+    <!-- Right lower micro lantern -->
+    <rect x="299" y="122" width="11" height="15" fill="#F4A93B" opacity="0.08"/>
+    <rect x="304" y="120" width="1" height="5" fill="#2A324D"/>
+    <rect x="302" y="125" width="5" height="1" fill="#261A1D"/>
+    <rect x="302" y="126" width="5" height="7" fill="#D97426"/>
+    <rect x="303" y="127" width="3" height="5" fill="#F4A93B"/>
+    <rect x="304" y="128" width="1" height="3" fill="#FFF3C4"/>
+    <rect x="302" y="133" width="5" height="1" fill="#261A1D"/>
+    <rect x="304" y="134" width="1" height="2" fill="#C4412D"/>
+  </g>
+  <g class="glow-b">
+    <!-- Left lower micro lantern -->
+    <rect x="14" y="128" width="9" height="12" fill="#F4A93B" opacity="0.07"/>
+    <rect x="18" y="126" width="1" height="4" fill="#2A324D"/>
+    <rect x="17" y="130" width="3" height="6" fill="#F4A93B"/>
+    <rect x="18" y="131" width="1" height="4" fill="#FFE699"/>
+    <!-- Right upper micro lantern -->
+    <rect x="297" y="34" width="9" height="12" fill="#F4A93B" opacity="0.07"/>
+    <rect x="301" y="32" width="1" height="4" fill="#2A324D"/>
+    <rect x="300" y="36" width="3" height="6" fill="#F4A93B"/>
+    <rect x="301" y="37" width="1" height="4" fill="#FFE699"/>
+  </g>
+
+  <!-- Subtle falling 1-pixel rain pips confined strictly to outer side rails -->
+  <g class="rain-a" fill="#62C8DF" opacity="0.24">
+    <!-- Left rail x=9..36 -->
+    <rect x="10" y="48" width="1" height="5"/><rect x="22" y="14" width="1" height="4"/><rect x="30" y="96" width="1" height="5"/>
+    <rect x="14" y="148" width="1" height="4"/><rect x="35" y="132" width="1" height="4"/>
+    <!-- Right rail x=284..311 -->
+    <rect x="286" y="28" width="1" height="4"/><rect x="294" y="84" width="1" height="5"/><rect x="308" y="54" width="1" height="5"/>
+    <rect x="288" y="144" width="1" height="4"/><rect x="305" y="162" width="1" height="4"/>
+    <!-- Seamless wrap (-180) -->
+    <rect x="10" y="-132" width="1" height="5"/><rect x="22" y="-166" width="1" height="4"/><rect x="30" y="-84" width="1" height="5"/>
+    <rect x="14" y="-32" width="1" height="4"/><rect x="35" y="-48" width="1" height="4"/>
+    <rect x="286" y="-152" width="1" height="4"/><rect x="294" y="-96" width="1" height="5"/><rect x="308" y="-126" width="1" height="5"/>
+    <rect x="288" y="-36" width="1" height="4"/><rect x="305" y="-18" width="1" height="4"/>
+  </g>
+  <g class="rain-b" fill="#8AA3CC" opacity="0.18">
+    <rect x="18" y="72" width="1" height="4"/><rect x="26" y="116" width="1" height="4"/><rect x="34" y="34" width="1" height="4"/>
+    <rect x="284" y="106" width="1" height="4"/><rect x="296" y="16" width="1" height="4"/><rect x="306" y="94" width="1" height="4"/>
+    <rect x="18" y="-108" width="1" height="4"/><rect x="26" y="-64" width="1" height="4"/><rect x="34" y="-146" width="1" height="4"/>
+    <rect x="284" y="-74" width="1" height="4"/><rect x="296" y="-164" width="1" height="4"/><rect x="306" y="-86" width="1" height="4"/>
+  </g>
+</svg>

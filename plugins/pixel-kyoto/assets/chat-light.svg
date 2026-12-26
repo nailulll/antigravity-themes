@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+  <style>
+    .petal-l { animation: cPetalL 15s steps(30, end) infinite; }
+    .petal-r { animation: cPetalR 17s steps(32, end) -6.5s infinite; }
+    @keyframes cPetalL {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      10% { opacity: 0.72; }
+      85% { opacity: 0.65; }
+      100% { transform: translate(10px, 120px); opacity: 0; }
+    }
+    @keyframes cPetalR {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      10% { opacity: 0.72; }
+      85% { opacity: 0.65; }
+      100% { transform: translate(-10px, 120px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .petal-l, .petal-r {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Completely clean, matte warm washi-paper reading canvas -->
+  <rect x="0" y="0" width="320" height="180" fill="#F6F2E9"/>
+
+  <!-- Minimalist wooden-lattice pixel margin rails on far outer edges -->
+  <g fill="#ECE5D7">
+    <rect x="0" y="0" width="6" height="180"/>
+    <rect x="314" y="0" width="6" height="180"/>
+  </g>
+  <g fill="#D5CBB8">
+    <rect x="6" y="0" width="1" height="180"/>
+    <rect x="313" y="0" width="1" height="180"/>
+    <!-- Shoji wooden lattice cross-ticks -->
+    <rect x="2" y="20" width="6" height="1"/><rect x="2" y="52" width="4" height="1"/>
+    <rect x="2" y="84" width="6" height="1"/><rect x="2" y="116" width="4" height="1"/>
+    <rect x="2" y="148" width="6" height="1"/>
+    <rect x="312" y="20" width="6" height="1"/><rect x="314" y="52" width="4" height="1"/>
+    <rect x="312" y="84" width="6" height="1"/><rect x="314" y="116" width="4" height="1"/>
+    <rect x="312" y="148" width="6" height="1"/>
+  </g>
+  <g fill="#C4B69F">
+    <rect x="9" y="20" width="1" height="1"/><rect x="9" y="84" width="1" height="1"/><rect x="9" y="148" width="1" height="1"/>
+    <rect x="310" y="20" width="1" height="1"/><rect x="310" y="84" width="1" height="1"/><rect x="310" y="148" width="1" height="1"/>
+  </g>
+  <!-- Subtle vermilion seal pips on outer lattice margins -->
+  <g fill="#C4412D" opacity="0.32">
+    <rect x="3" y="83" width="2" height="3"/>
+    <rect x="315" y="83" width="2" height="3"/>
+  </g>
+
+  <!-- Sparse drifting 2x2 pixel sakura petals strictly on outer side rails -->
+  <g class="petal-l">
+    <rect x="14" y="16" width="2" height="2" fill="#E38CA6"/>
+    <rect x="14" y="16" width="1" height="1" fill="#F8D2DE"/>
+    <rect x="26" y="52" width="2" height="2" fill="#E38CA6"/>
+    <rect x="26" y="52" width="1" height="1" fill="#F8D2DE"/>
+  </g>
+  <g class="petal-r">
+    <rect x="302" y="22" width="2" height="2" fill="#E38CA6"/>
+    <rect x="302" y="22" width="1" height="1" fill="#F8D2DE"/>
+    <rect x="290" y="56" width="2" height="2" fill="#E38CA6"/>
+    <rect x="290" y="56" width="1" height="1" fill="#F8D2DE"/>
+  </g>
+</svg>

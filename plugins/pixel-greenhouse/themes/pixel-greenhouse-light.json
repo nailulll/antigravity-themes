@@ -1,0 +1,62 @@
+{
+  "id": "pixel-greenhouse-light",
+  "label": "Pixel Greenhouse Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F8F1",
+    "foreground": "#1B291E",
+    "primary": "#2B7A4B",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1E603B",
+    "sidebar": "#E9EFE0",
+    "card": "#FCFDF9",
+    "homeGlow": "#2B7A4B14",
+    "border": "#2C473524",
+    "cardBorder": "#2C47352E",
+    "sidebarStrong": "#E0E8D4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#2C473552",
+    "cardBorderStrong": "#2C473566",
+    "link": "#B85A2A",
+    "success": "#237042",
+    "warning": "#945E08",
+    "error": "#B83B2E"
+  },
+  "syntax": {
+    "comment": "#576E5D",
+    "punctuation": "#4C6152",
+    "property": "#1A6E82",
+    "deleted": "#B83B2E",
+    "inserted": "#237042",
+    "tag": "#B85A2A",
+    "constant": "#8F5B08",
+    "number": "#B85A2A",
+    "string": "#237042",
+    "attrName": "#8F5B08",
+    "builtin": "#1A6E82",
+    "operator": "#3B5241",
+    "variable": "#1B291E",
+    "attrValue": "#237042",
+    "keyword": "#6F44A8",
+    "function": "#8F5B08",
+    "className": "#1A6E82",
+    "regex": "#B85A2A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

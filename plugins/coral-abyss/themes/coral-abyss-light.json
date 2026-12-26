@@ -1,0 +1,62 @@
+{
+  "id": "coral-abyss-light",
+  "label": "Coral Abyss Light",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFF8FA",
+    "foreground": "#102630",
+    "primary": "#0D6E7A",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#095661",
+    "sidebar": "#E0F0F4",
+    "card": "#F8FCFD",
+    "sidebarStrong": "#D3E7ED",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#149EB022",
+    "border": "#1026301F",
+    "cardBorder": "#0D6E7A26",
+    "borderStrong": "#1026303D",
+    "cardBorderStrong": "#0D6E7A47",
+    "link": "#C84B31",
+    "success": "#156E44",
+    "warning": "#945005",
+    "error": "#BC2C3B"
+  },
+  "syntax": {
+    "comment": "#4A6B77",
+    "punctuation": "#385764",
+    "property": "#0D6E7A",
+    "deleted": "#BC2C3B",
+    "inserted": "#156E44",
+    "tag": "#BD442B",
+    "constant": "#945005",
+    "number": "#B54522",
+    "string": "#156E44",
+    "attrName": "#0A5E73",
+    "builtin": "#0D6E7A",
+    "operator": "#0D6274",
+    "variable": "#102630",
+    "attrValue": "#146B4E",
+    "keyword": "#6B3FA0",
+    "function": "#0B5C78",
+    "className": "#8B4A07",
+    "regex": "#B53B28"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

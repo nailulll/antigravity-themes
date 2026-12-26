@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" shape-rendering="crispEdges">
+  <style>
+    .p-col-l { animation: colPetalL 14s steps(24, end) infinite; }
+    .p-col-r { animation: colPetalR 16s steps(26, end) -7.0s infinite; }
+    @keyframes colPetalL {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      12% { opacity: 0.72; }
+      85% { opacity: 0.62; }
+      100% { transform: translate(4px, 140px); opacity: 0; }
+    }
+    @keyframes colPetalR {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      12% { opacity: 0.72; }
+      85% { opacity: 0.62; }
+      100% { transform: translate(-4px, 140px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .p-col-l, .p-col-r {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Left reading-column outer rail (anchored to left edge, center stays 100% clear) -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 36 480" preserveAspectRatio="xMinYMid meet">
+    <!-- Minimalist wooden-lattice pixel margin ticks -->
+    <g fill="#D4C9B6">
+      <rect x="2" y="32" width="5" height="1"/>
+      <rect x="2" y="80" width="3" height="1"/>
+      <rect x="2" y="128" width="5" height="1"/>
+      <rect x="2" y="176" width="3" height="1"/>
+      <rect x="2" y="224" width="5" height="1"/>
+      <rect x="2" y="272" width="3" height="1"/>
+      <rect x="2" y="320" width="5" height="1"/>
+      <rect x="2" y="368" width="3" height="1"/>
+      <rect x="2" y="416" width="5" height="1"/>
+      <!-- Vertical kumiko rail pegs -->
+      <rect x="2" y="30" width="1" height="5"/>
+      <rect x="2" y="222" width="1" height="5"/>
+      <rect x="2" y="414" width="1" height="5"/>
+    </g>
+    <g fill="#BCAE96">
+      <rect x="8" y="32" width="1" height="1"/>
+      <rect x="8" y="128" width="1" height="1"/>
+      <rect x="8" y="224" width="1" height="1"/>
+      <rect x="8" y="320" width="1" height="1"/>
+      <rect x="8" y="416" width="1" height="1"/>
+    </g>
+    <!-- Subtle torii vermilion margin accent pip -->
+    <rect x="4" y="223" width="2" height="3" fill="#C4412D" opacity="0.32"/>
+
+    <!-- Sparse drifting 2x2 pixel sakura petals -->
+    <g class="p-col-l">
+      <rect x="7" y="56" width="2" height="2" fill="#E38CA6"/>
+      <rect x="7" y="56" width="1" height="1" fill="#F8D2DE"/>
+      <rect x="9" y="268" width="2" height="2" fill="#E38CA6"/>
+      <rect x="9" y="268" width="1" height="1" fill="#F8D2DE"/>
+    </g>
+  </svg>
+
+  <!-- Right reading-column outer rail (anchored to right edge, center stays 100% clear) -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 36 480" preserveAspectRatio="xMaxYMid meet">
+    <g fill="#D4C9B6">
+      <rect x="29" y="32" width="5" height="1"/>
+      <rect x="31" y="80" width="3" height="1"/>
+      <rect x="29" y="128" width="5" height="1"/>
+      <rect x="31" y="176" width="3" height="1"/>
+      <rect x="29" y="224" width="5" height="1"/>
+      <rect x="31" y="272" width="3" height="1"/>
+      <rect x="29" y="320" width="5" height="1"/>
+      <rect x="31" y="368" width="3" height="1"/>
+      <rect x="29" y="416" width="5" height="1"/>
+      <rect x="33" y="30" width="1" height="5"/>
+      <rect x="33" y="222" width="1" height="5"/>
+      <rect x="33" y="414" width="1" height="5"/>
+    </g>
+    <g fill="#BCAE96">
+      <rect x="27" y="32" width="1" height="1"/>
+      <rect x="27" y="128" width="1" height="1"/>
+      <rect x="27" y="224" width="1" height="1"/>
+      <rect x="27" y="320" width="1" height="1"/>
+      <rect x="27" y="416" width="1" height="1"/>
+    </g>
+    <rect x="30" y="223" width="2" height="3" fill="#C4412D" opacity="0.32"/>
+
+    <!-- Sparse drifting 2x2 pixel sakura petals -->
+    <g class="p-col-r">
+      <rect x="27" y="108" width="2" height="2" fill="#E38CA6"/>
+      <rect x="27" y="108" width="1" height="1" fill="#F8D2DE"/>
+      <rect x="25" y="312" width="2" height="2" fill="#E38CA6"/>
+      <rect x="25" y="312" width="1" height="1" fill="#F8D2DE"/>
+    </g>
+  </svg>
+</svg>

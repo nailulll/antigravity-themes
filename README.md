@@ -93,21 +93,25 @@ antigravity-themes/
 │   │   ├── plugin.json
 │   │   ├── themes/
 │   │   └── assets/
-│   └── event-horizon/
-│       ├── plugin.json
-│       ├── themes/
-│       └── assets/
+│   ├── event-horizon/
+│   │   ├── plugin.json
+│   │   ├── themes/
+│   │   └── assets/
+│   └── ...
 ├── previews/
 │   ├── starbit-odyssey-dark.png
 │   ├── starbit-odyssey-light.png
-│   ├── event-horizon-dark.png
-│   └── event-horizon-light.png
+│   └── ...
+├── site/
 ├── scripts/
+│   ├── build_site.py
 │   └── validate.py
 ├── .github/workflows/
-│   └── validate.yml
+│   ├── validate.yml
+│   └── pages.yml
 ├── CONTRIBUTING.md
-└── LICENSE
+├── LICENSE
+└── README.md
 ```
 
 ## Contributing
